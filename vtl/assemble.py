@@ -156,6 +156,7 @@ def build(script, work: Path, narration: Path, words, out_mp4: Path):
     # photos of the person also used on screen when beats were already rendered in an earlier (failed) run
     script["photo_credits"] = people.credits() or [f"Photo: {p['artist']}, {p['license']}, via Wikimedia Commons "
                                                     f"({p['page']})" for p in people.photos[:4]]
+    script["photo_credits"] += list(dict.fromkeys(stock.credits))
     thumb = out_mp4.with_name("thumbnail.jpg")
     try:
         from . import thumbs

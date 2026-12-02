@@ -22,13 +22,28 @@ class Stock:
         self.cache = cache
         self.cache.mkdir(parents=True, exist_ok=True)
         self.used = set()
-        raw = config.env("PIXABAY_API_KEY")
+        raw = config.env("PIXABAY_API_KEY", required=False)
         m = re.search(r"key=([^&\s]+)", raw)
         self.key = m.group(1) if m else raw  # accepts a bare key or a pasted API URL
+        if not self.key:
+            print("  no PIXABAY_API_KEY: B-roll comes from Wikimedia Commons (free licenses, credited)")
         self._results = {}
+        self.credits = []
 
     def _search(self, kind, query):
         k = (kind, query)
+        if not self.key:
+            if kind == "video":
+                return []
+            if k not in self._results:
+                from . import sources
+                try:
+                    self._results[k] = [dict(id=c["file"], largeImageURL=c["url"], credit=c)
+                                        for c in sources.commons_search(query)]
+                except Exception as e:
+                    print("  commons error", query, e)
+                    self._results[k] = []
+            return self._results[k]
         if k not in self._results:
             url = "https://pixabay.com/api/videos/" if kind == "video" else "https://pixabay.com/api/"
             params = {"key": self.key, "q": query[:90], "per_page": 30, "safesearch": "true"}
@@ -85,6 +100,9 @@ class Stock:
                     url = hit.get("largeImageURL")
                     if url:
                         self.used.add(hid)
+                        if hit.get("credit"):
+                            c = hit["credit"]
+                            self.credits.append(f"Image: {c['artist']}, {c['license']}, via Wikimedia Commons ({c['page']})")
                         return self._download(url, ".jpg"), "photo"
         raise RuntimeError(f"No stock media found for '{query}'")
 

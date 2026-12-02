@@ -128,6 +128,38 @@ def _strip(s):
     return re.sub(r"<[^>]+>", "", html.unescape(s or "")).strip()
 
 
+def _imageinfo(t):
+    r = _get(COMMONS, params={"action": "query", "titles": t, "prop": "imageinfo", "format": "json",
+                              "iiprop": "url|extmetadata|size", "iiurlwidth": 1920})
+    info = next(iter(r.json()["query"]["pages"].values()))["imageinfo"][0]
+    meta = info.get("extmetadata", {})
+    lic = _strip(meta.get("LicenseShortName", {}).get("value", ""))
+    if not any(k in lic.lower() for k in OK_LICENSES) or "nc" in lic.lower().replace("-", " ").split():
+        return None
+    return {"file": t, "url": info.get("thumburl") or info["url"], "page": info.get("descriptionurl", ""),
+            "artist": _strip(meta.get("Artist", {}).get("value", ""))[:80] or "Unknown",
+            "license": lic, "width": info.get("width", 0), "height": info.get("height", 0)}
+
+
+def commons_search(query, n=6):
+    """Generic B-roll photos (landscape, large, free license) when there is no Pixabay key."""
+    r = _get(COMMONS, params={"action": "query", "list": "search", "srsearch": f"{query} filetype:bitmap",
+                              "srnamespace": 6, "srlimit": 20, "format": "json"})
+    out = []
+    for h in r.json()["query"]["search"]:
+        if not h["title"].lower().endswith((".jpg", ".jpeg")):
+            continue
+        try:
+            c = _imageinfo(h["title"])
+        except Exception:
+            continue
+        if c and c["width"] >= 1600 and c["width"] > c.get("height", 0):
+            out.append(c)
+        if len(out) >= n:
+            break
+    return out
+
+
 def commons_photos(name, wiki_title=None, n=8):
     """Freely licensed photos of a person from Wikimedia Commons with attribution data."""
     titles = []
