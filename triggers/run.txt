@@ -1,2 +1,1 @@
-DIAGNOSE
 # First line = optional person name (or TREND / SAMPLES / DIAGNOSE). Edit and commit this file to start a run.
