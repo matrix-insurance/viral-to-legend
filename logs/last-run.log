@@ -1,0 +1,174 @@
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+MODELS: ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview', 'gemini-3-flash-preview', 'gemini-2.5-pro', 'gemini-2.5-flash']
+--- gemini-3.8-flash HTTP 503
+{
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+--- gemini-3.7-flash HTTP 503
+{
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+--- gemini-3.6-flash HTTP 200
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "OK",
+            "thoughtSignature": "EsYDCsMDAVjVB3uwDqNvBnmzIhfhvCNFMbWnN7D2Zs2xzIWVlxASbfxsvuj3etkz7cgFmXFiALbvWLL5U8X2YBQ0CeHJrqFYLwV+fq66h/xqYJE8R4auYnEcOAxXnSfMSIlHr2H81DDL17Uxfv9Dy5kMbE5L50QKPNFNSi4LnhZ78ZDSjfu0doEIXPl9P/oTtBXoVm+rM4YxO1tHDEjsuxdAflE8s872cXGCv3n+rbrXPJC9fPqbI+Mejxlq/mOQblEt2HkS4gsXzQ9LUniF9pOdj5C7o2au5UTLmE79nu3Kt7Uzj4QbKKupcxZ2fsjoNZvngdCe5cZSAEc95vjWGiuSTqX0mmdnM5mv8wFwDnGkF48zl2JPL2UMkjyCUBNsFT45S19mCBOknfZ5sJSyv0lWlnrlIl7KqOIVsjbgJHG9d1OJASi8SOmPHjwRaPutYdizvCixMVlN9cU8neQJNAxTwqdRjr2WXvj3VK3KfyBwnkLLymjZ992nlL9NWgLn7gSmudyT1jqmUbR8rzxNmxigUlpVBtAkI2t3poySQwZy95prksWhl0sT+Qk9mBVpBCqh1FC4tSV5O8AqQAdZYixRu9jSysbbiA=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 7,
+    "candidatesTokenCount": 1,
+    "totalTokenCount": 81,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7
+      }
+    ],
+    "thoughtsTokenCount": 73,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "XYoQa5gf_bmq2w-L6KKhBw"
+}
+
+--- gemini-3.5-flash HTTP 200
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "OK",
+            "thoughtSignature": "EvMDCvADAVjVB3u0s2E1PCS0jRu3EDCAfB5ZBaiIUg9BBRwYTL2kSrOIm5RG5fW/Y9F6uirPgpDXg5pP53WVn5jdYfwLBUtJF+8DAR4sQQqZ3U0RGdWSoe+GdqL+6LlRLa1L3ncmJFZQvhubVBJnAppw0DZO0Llhzp2gN33sTn0w6TQ7lHzNmKc9RN85QGxdrQcsyskZQTFYdcycZaD0KlM5/LcnM8d09dLkUUnJicmTAs/TIi0KoLew0kQW30kODQE/Rkx35ynnG8EjGI7vmUOz8XJuYgaA4HPYY/kTsFCGQ1DcfsHmvhGM5bYJtpmtx/mhJhhRhrv4piZq8mYUN4GX7OT07xnXx7V+RHN3iPixHweQJ9a1UiJwvAhNKWooYN+ygGZs4x7F5NnvAZGo3ofvTPPg7hHDMPI9kwL6fem4F7661huLNzKviEWDPHfTjhy4JMfZOkLlR4BdIqM9mAVEuTs6QXTtlAq4vpKiiD6wPFADtsNLl4dWPG23Al10pgdoZHak4stpbvJO2RblR9I6ilmSyQhlSGXT8HAiOsJLDh66tR6GxOAawW8++ETKFHPwgiHWph6+exrcpxp6KxaBJ9xOtgl9n/kzPxUO/DLwHiFNceV/6gtP5tPuiPvm8j5fnbDAnW0t4stW9eDT4dgvfMXo6w=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 7,
+    "candidatesTokenCount": 1,
+    "totalTokenCount": 89,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7
+      }
+    ],
+    "thoughtsTokenCount": 81,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "YYoQa9OxN9uHz7IPw7nGkQg"
+}
+
+--- gemini-3.1-pro-preview-customtools HTTP 429
+{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 10h42m59.725100834s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": 
+--- gemini-3.1-pro-preview HTTP 429
+{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 10h42m59.627945691s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": 
+--- gemini-3-flash-preview HTTP 503
+{
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+--- gemini-2.5-pro HTTP 404
+{
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).",
+    "status": "NOT_FOUND"
+  }
+}
+
+--- gemini-2.5-flash HTTP 404
+{
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).",
+    "status": "NOT_FOUND"
+  }
+}
+
+--- SEARCH gemini-3.6-flash HTTP 429
+{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://aistudio.google.com/docs/rate-limits"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+result: success | Wed Dec  2 21:17:01 UTC 2026
