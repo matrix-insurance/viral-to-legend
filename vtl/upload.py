@@ -1,0 +1,106 @@
+"""Upload to YouTube through Zernio as a scheduled (private until release) video."""
+import os
+import time
+
+import requests
+
+from . import config
+
+API = "https://zernio.com/api/v1"
+
+
+def _h(json_body=True):
+    h = {"Authorization": f"Bearer {config.env('ZERNIO_API_KEY')}"}
+    if json_body:
+        h["Content-Type"] = "application/json"
+    return h
+
+
+def youtube_account_id():
+    forced = config.env("ZERNIO_YOUTUBE_ACCOUNT_ID", required=False)
+    if forced:
+        return forced
+    r = requests.get(f"{API}/accounts", headers=_h(), timeout=60)
+    r.raise_for_status()
+    data = r.json()
+    accounts = data.get("accounts", data) if isinstance(data, dict) else data
+    yt = [a for a in accounts if a.get("platform") == "youtube"]
+    if not yt:
+        raise SystemExit("No YouTube channel connected in Zernio. Connect it in the Zernio dashboard first.")
+    for a in yt:
+        name = (a.get("displayName") or a.get("username") or a.get("name") or "").lower()
+        if any(h in name for h in config.CHANNEL_HINTS):
+            return a.get("_id") or a.get("id")
+    return yt[0].get("_id") or yt[0].get("id")
+
+
+def _put(path, content_type):
+    r = requests.post(f"{API}/media/presign", headers=_h(),
+                      json={"filename": os.path.basename(path), "contentType": content_type}, timeout=60)
+    r.raise_for_status()
+    pre = r.json()
+    with open(path, "rb") as f:
+        up = requests.put(pre["uploadUrl"], data=f, headers={"Content-Type": content_type}, timeout=3600)
+    up.raise_for_status()
+    return pre["publicUrl"]
+
+
+def upload(video, thumb, title, description, tags, scheduled_for=None):
+    account = youtube_account_id()
+    print("Uploading media to Zernio")
+    video_url = _put(video, "video/mp4")
+    thumb_url = _put(thumb, "image/jpeg")
+    body = {
+        "content": description[:5000],
+        "tags": _tags(tags),
+        "mediaItems": [{"type": "video", "url": video_url, "thumbnail": thumb_url}],
+        "platforms": [{
+            "platform": "youtube",
+            "accountId": account,
+            "platformSpecificData": {
+                "title": title[:100],
+                "visibility": os.environ.get("YT_VISIBILITY", "private"),
+                "categoryId": "24",  # Entertainment
+                "madeForKids": False,
+                "containsSyntheticMedia": False,  # real photos + stock footage, AI narration only
+            },
+        }],
+    }
+    if scheduled_for:  # uploaded early as private, YouTube releases it publicly at this time
+        body["scheduledFor"] = scheduled_for
+        body["timezone"] = "America/New_York"
+        body["platforms"][0]["platformSpecificData"]["visibility"] = "public"
+    else:
+        body["publishNow"] = True
+    r = requests.post(f"{API}/posts", headers=_h(), json=body, timeout=120)
+    if r.status_code >= 300:
+        raise RuntimeError(f"Zernio post failed: {r.status_code} {r.text[:500]}")
+    post = r.json().get("post", r.json())
+    post_id = post.get("_id") or post.get("id")
+    print("Zernio post:", post_id)
+    url = None
+    for _ in range(15 if scheduled_for else 60):  # wait for YouTube processing
+        time.sleep(20)
+        g = requests.get(f"{API}/posts/{post_id}", headers=_h(), timeout=60)
+        if g.status_code != 200:
+            continue
+        p = g.json().get("post", g.json())
+        plats = p.get("platforms", [])
+        url = next((x.get("platformPostUrl") for x in plats if x.get("platformPostUrl")), None)
+        status = p.get("status")
+        errs = [x.get("errorMessage") or x.get("error") for x in plats if x.get("status") == "failed"]
+        if url or status in ("failed", "error") or any(errs):
+            if errs and not url:
+                raise RuntimeError(f"YouTube upload failed: {errs}")
+            break
+    return post_id, url
+
+
+def _tags(tags):
+    out, total = [], 0
+    for t in tags:
+        t = t.strip()[:100]
+        if t and total + len(t) <= 480:
+            out.append(t)
+            total += len(t)
+    return out

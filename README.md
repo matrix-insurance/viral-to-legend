@@ -1,0 +1,40 @@
+# Viral to Legend: automatic biography documentary pipeline
+
+Sirf **abhi trending** personalities par 12–20 minute ki cinematic, motivational English documentaries aur har video se 3 Shorts. Sab kuch GitHub Actions par chalta hai: Gemini (research + script + awaaz), Wikipedia/Wikimedia Commons (facts + free-license photos), Google Trends + Google News RSS (trend scan), Pixabay (B-roll), FFmpeg (editing), Zernio (YouTube scheduling). **Claude ke credits nahi lagte.**
+
+## Hafte ka schedule (khud chalta hai)
+| Kab (Pakistan time) | Kya hota hai |
+|---|---|
+| Rozana 3:30 PM | **TREND research**: Wikipedia most-read + Google Trends (US, UK, CA, AU) se 10 trending log, har ek 2+ news outlets se verify, score, report `research/trends-<date>.md`. Top 2 naye log `topics.csv` ke upar. |
+| Itwar, Mangal, Jumeraat, Hafta 8:30 PM | **Documentary**: queue ka sab se naya trending shakhs → research → script (hooks scored) → awaaz → video → 3 Shorts → YouTube par scheduled. |
+
+- Long video agle din **12 PM US Eastern** (10 PM Pakistan) par public hoti hai. Is se pehle kam az kam 18 ghante aapke review ke liye hain.
+- Shorts us ke baad 9 AM / 5 PM US Eastern slots par ek ek kar ke.
+- 10 din se purana pending shakhs `stale` ho jata hai (sirf jo abhi trending hai).
+
+## Review
+- `output/<date>-<person>/REVIEW.md`: title, release time, description, poori script
+- `research.md`: har fact ka source tag. **VERIFY** list wali koi baat video mein nahi honi chahiye.
+- Video download: Actions run > Artifacts > `video` (14 din)
+- Pasand nahi? Release time se pehle YouTube Studio mein delete kar dein.
+
+## Secrets (Settings > Secrets and variables > Actions > New repository secret)
+| Secret | Kahan se |
+|---|---|
+| `ZERNIO_API_KEY` | Zernio dashboard > API keys |
+| `GEMINI_API_KEY` | aistudio.google.com > Get API key. **Naye project mein nayi key banayein** taake American Money Crisis ka free quota alag rahe. |
+| `PIXABAY_API_KEY` | pixabay.com/api/docs (wahi key jo finance channel mein hai, chal jayegi) |
+
+Optional variables (Variables tab): `ZERNIO_YOUTUBE_ACCOUNT_ID` (agar Zernio mein ek se zyada channel hain), `GEMINI_VOICE` (default `Charon`), `VOICE` (edge-tts fallback), `GEMINI_MODEL`.
+
+Zernio mein YouTube channel **Viral to Legend** connect hona chahiye (naam mein "viral" ya "legend" ho to pipeline khud dhoond leti hai).
+
+## Manual chalana
+- GitHub > Actions > **Viral to Legend** > Run workflow: person ka naam likhein, ya khali chhorein (queue ka agla), ya `TREND` / `SAMPLES` (awaaz ke samples) / `DIAGNOSE`.
+- Ya `triggers/run.txt` ki pehli line mein naam likh kar commit karein.
+
+## Copyright
+- Person ki photos sirf Wikimedia Commons se, free licenses (CC BY, CC BY-SA, CC0, public domain), credits description mein khud lagte hain.
+- B-roll Pixabay (free commercial use), music `assets/music` (original, generated).
+- Match footage, movie clips, TV ya doosre YouTubers ki videos use nahi hoti.
+- 18 saal se kam umar walon par sirf career-only story.

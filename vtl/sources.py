@@ -1,0 +1,179 @@
+"""Free, key-less fact sources: Wikipedia, Wikimedia Commons, Google Trends RSS, Google News RSS.
+Every fact the script uses has to come from here (or from Gemini's Google Search grounding when available)."""
+import hashlib
+import html
+import re
+import xml.etree.ElementTree as ET
+from datetime import date, datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from urllib.parse import quote
+
+import requests
+
+from . import config
+
+WIKI = "https://en.wikipedia.org"
+COMMONS = "https://commons.wikimedia.org/w/api.php"
+OK_LICENSES = ("cc by", "cc-by", "cc0", "public domain", "pd", "cc by-sa", "cc-by-sa", "attribution")
+
+
+def _get(url, **kw):
+    kw.setdefault("timeout", 40)
+    kw.setdefault("headers", config.UA)
+    r = requests.get(url, **kw)
+    r.raise_for_status()
+    return r
+
+
+# ---------- trend signals ----------
+
+def wiki_top_articles(days_back=1, limit=120):
+    """Most-read English Wikipedia articles for a day (real audience interest, worldwide)."""
+    d = date.today() - timedelta(days=days_back)
+    url = (f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/"
+           f"{d:%Y/%m/%d}")
+    try:
+        items = _get(url).json()["items"][0]["articles"]
+    except Exception as e:
+        print("  wiki top failed:", e)
+        return []
+    skip = ("Main_Page", "Special:", "Wikipedia:", "Portal:", "File:", "Help:", "Talk:", "Category:")
+    out = []
+    for a in items:
+        t = a["article"]
+        if t.startswith(skip) or t in ("-", "Deaths_in_2026", "Deaths_in_2027"):
+            continue
+        out.append({"title": t.replace("_", " "), "views": a["views"], "date": str(d)})
+        if len(out) >= limit:
+            break
+    return out
+
+
+def google_trends(geo):
+    """Google Trends 'trending now' RSS for one country (US, GB, CA, AU)."""
+    try:
+        root = ET.fromstring(_get(f"https://trends.google.com/trending/rss?geo={geo}").content)
+    except Exception as e:
+        print("  trends rss failed", geo, e)
+        return []
+    ns = {"ht": "https://trends.google.com/trending/rss"}
+    out = []
+    for it in root.iter("item"):
+        news = [n.findtext("ht:news_item_title", default="", namespaces=ns) for n in it.findall("ht:news_item", ns)]
+        out.append({"query": it.findtext("title", ""), "traffic": it.findtext("ht:approx_traffic", "", ns),
+                    "geo": geo, "news": [html.unescape(n) for n in news if n][:3]})
+    return out
+
+
+def google_news(query, days=10, limit=15):
+    """Recent headlines about a query: title, outlet, date, link."""
+    url = f"https://news.google.com/rss/search?q={quote(query)}+when:{days}d&hl=en-US&gl=US&ceid=US:en"
+    try:
+        root = ET.fromstring(_get(url).content)
+    except Exception as e:
+        print("  news rss failed", query, e)
+        return []
+    out = []
+    for it in root.iter("item"):
+        src = it.find("source")
+        try:
+            dt = parsedate_to_datetime(it.findtext("pubDate", ""))
+        except Exception:
+            dt = datetime.now(timezone.utc)
+        out.append({"title": html.unescape(it.findtext("title", "")), "source": src.text if src is not None else "",
+                    "date": dt.strftime("%Y-%m-%d"), "link": it.findtext("link", "")})
+        if len(out) >= limit:
+            break
+    return out
+
+
+# ---------- biography facts ----------
+
+def wiki_search(name):
+    """Best matching English Wikipedia article title for a person name, or None."""
+    try:
+        r = _get(f"{WIKI}/w/api.php", params={"action": "query", "list": "search", "srsearch": name,
+                                                 "srlimit": 3, "format": "json"})
+        hits = r.json()["query"]["search"]
+        return hits[0]["title"] if hits else None
+    except Exception as e:
+        print("  wiki search failed:", e)
+        return None
+
+
+def wiki_article(title, max_chars=60000):
+    """Plain-text article (all sections) plus the page URL."""
+    try:
+        r = _get(f"{WIKI}/w/api.php", params={"action": "query", "prop": "extracts|info", "explaintext": 1,
+                                                 "inprop": "url", "titles": title, "redirects": 1,
+                                                 "format": "json"})
+        page = next(iter(r.json()["query"]["pages"].values()))
+        return page.get("extract", "")[:max_chars], page.get("fullurl", f"{WIKI}/wiki/{quote(title)}")
+    except Exception as e:
+        print("  wiki article failed:", e)
+        return "", ""
+
+
+def wiki_description(title):
+    try:
+        r = _get(f"{WIKI}/api/rest_v1/page/summary/{quote(title.replace(' ', '_'))}")
+        j = r.json()
+        return j.get("description", ""), j.get("extract", "")
+    except Exception:
+        return "", ""
+
+
+def _strip(s):
+    return re.sub(r"<[^>]+>", "", html.unescape(s or "")).strip()
+
+
+def commons_photos(name, wiki_title=None, n=8):
+    """Freely licensed photos of a person from Wikimedia Commons with attribution data."""
+    titles = []
+    try:
+        if wiki_title:  # images used on the person's own Wikipedia article first
+            r = _get(f"{WIKI}/w/api.php", params={"action": "query", "prop": "images", "titles": wiki_title,
+                                                     "imlimit": 50, "format": "json", "redirects": 1})
+            page = next(iter(r.json()["query"]["pages"].values()))
+            titles += [i["title"] for i in page.get("images", [])]
+        r = _get(COMMONS, params={"action": "query", "list": "search", "srsearch": f'"{name}"', "srnamespace": 6,
+                                  "srlimit": 30, "format": "json"})
+        titles += [h["title"] for h in r.json()["query"]["search"]]
+    except Exception as e:
+        print("  commons search failed:", e)
+    seen, out = set(), []
+    last = name.split()[-1].lower()
+    for t in titles:
+        low = t.lower()
+        if t in seen or not low.endswith((".jpg", ".jpeg", ".png")) or last not in low:
+            continue
+        if any(b in low for b in ("logo", "signature", "flag", "map", "icon", "crest", "kit", "badge")):
+            continue
+        seen.add(t)
+        try:
+            r = _get(COMMONS, params={"action": "query", "titles": t, "prop": "imageinfo", "format": "json",
+                                      "iiprop": "url|extmetadata|size", "iiurlwidth": 1920})
+            info = next(iter(r.json()["query"]["pages"].values()))["imageinfo"][0]
+        except Exception:
+            continue
+        meta = info.get("extmetadata", {})
+        lic = _strip(meta.get("LicenseShortName", {}).get("value", ""))
+        if not any(k in lic.lower() for k in OK_LICENSES) or "nc" in lic.lower().split():
+            continue
+        if info.get("width", 0) < 500:
+            continue
+        out.append({"file": t, "url": info.get("thumburl") or info["url"], "page": info.get("descriptionurl", ""),
+                    "artist": _strip(meta.get("Artist", {}).get("value", ""))[:80] or "Unknown",
+                    "license": lic, "width": info.get("width", 0)})
+        if len(out) >= n:
+            break
+    return out
+
+
+def download(url, folder: Path, suffix=".jpg"):
+    folder.mkdir(parents=True, exist_ok=True)
+    p = folder / (hashlib.md5(url.encode()).hexdigest() + suffix)
+    if not p.exists():
+        p.write_bytes(_get(url, timeout=120).content)
+    return p

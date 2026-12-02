@@ -1,0 +1,89 @@
+name: Viral to Legend
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Person name (blank = newest trending person in topics.csv). Or: TREND, SAMPLES, DIAGNOSE"
+        required: false
+        default: ""
+      upload:
+        description: "Schedule on YouTube through Zernio"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ["triggers/run.txt"]   # edit this file to start a run (first line = optional person / command)
+  schedule:
+    - cron: "30 10 * * *"         # TREND research: every day 3:30 PM Pakistan
+    - cron: "30 15 * * 0,2,4,6"   # documentary: Sun, Tue, Thu, Sat 8:30 PM Pakistan (public next day 12 PM US Eastern)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: viral-to-legend
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System packages and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          mkdir -p ~/.fonts
+          curl -sSL -o ~/.fonts/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
+          fc-cache -f
+
+      - run: pip install -r requirements.txt
+
+      - name: Run pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          ZERNIO_YOUTUBE_ACCOUNT_ID: ${{ vars.ZERNIO_YOUTUBE_ACCOUNT_ID }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          VOICE: ${{ vars.VOICE || 'en-US-AndrewMultilingualNeural' }}
+          GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Charon' }}
+          TTS_ENGINE: ${{ vars.TTS_ENGINE || 'gemini' }}
+          UPLOAD: ${{ github.event_name != 'workflow_dispatch' && 'true' || inputs.upload }}
+        run: |
+          set -o pipefail
+          mkdir -p logs
+          TOPIC="${{ inputs.topic }}"
+          if [ "${{ github.event_name }}" = "push" ]; then TOPIC="$(head -n1 triggers/run.txt | sed 's/^#.*//')"; fi
+          if [ "${{ github.event.schedule }}" = "30 10 * * *" ]; then TOPIC="TREND"; fi
+          python -u -m vtl.main --topic "$TOPIC" 2>&1 | tee logs/last-run.log
+
+      - name: Keep the video for 14 days (download from this run)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: |
+            work/*/video.mp4
+            work/*/shorts/*.mp4
+            work/*/thumbnail.jpg
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Save review files, research and log
+        if: always()
+        run: |
+          echo "result: ${{ job.status }} | $(date -u)" >> logs/last-run.log || true
+          git config user.name "vtl-bot"
+          git config user.email "vtl-bot@users.noreply.github.com"
+          for p in output topics.csv logs cache samples thumbs research; do [ -e "$p" ] && git add "$p"; done
+          git commit -m "Run: ${{ github.event.schedule == '30 10 * * *' && 'trend research' || 'documentary' }} $(date -u +%F)" || echo "nothing to commit"
+          git pull --rebase -q && git push
