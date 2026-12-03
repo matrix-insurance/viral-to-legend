@@ -114,6 +114,115 @@
           "type": "stock",
           "query": "alabama small town"
         }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/curry-barker/voice/s00.wav",
+      "start": 0.0,
+      "duration": 99.741667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The $500 Million No",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "stock",
+          "query": "coffee shop barista working",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "person",
+          "note": "Curry Barker portrait",
+          "dur": 5.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "phone vibrating on table",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stat",
+          "big": "10M+",
+          "label": "Views on The Chair",
+          "source": "Wikipedia",
+          "dur": 4.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "shaking head no",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "hollywood red carpet 2026",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stat",
+          "big": "$524M",
+          "label": "Obsession Box Office",
+          "source": "N5",
+          "dur": 4.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "time magazine cover",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "alabama small town",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "coffee shop barista working",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "phone vibrating on table",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "shaking head no",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "hollywood red carpet 2026",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "time magazine cover",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "alabama small town",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "coffee shop barista working",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "phone vibrating on table",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "shaking head no",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "hollywood red carpet 2026",
+          "dur": 5.199999999999989
+        }
       ]
     },
     {
@@ -166,6 +275,147 @@
           "type": "stock",
           "query": "three brothers together"
         }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/curry-barker/voice/s01.wav",
+      "start": 99.741667,
+      "duration": 134.671667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Alabama C-Student",
+          "dur": 2.966666666666667
+        },
+        {
+          "type": "stat",
+          "big": "1999",
+          "label": "Born in Mobile, AL",
+          "source": "Wikipedia",
+          "dur": 4.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "high school marching band",
+          "dur": 5.4
+        },
+        {
+          "type": "stat",
+          "big": "C & D",
+          "label": "Average Grades",
+          "source": "Wikipedia",
+          "dur": 4.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "texas chainsaw massacre 2003",
+          "dur": 5.4
+        },
+        {
+          "type": "stat",
+          "big": "AGE 11",
+          "label": "Found his passion",
+          "source": "Wikipedia",
+          "dur": 4.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "teenagers filming with old camera",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "graphic design studio",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "psychiatric hospital hallway",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "three brothers together",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "high school marching band",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "texas chainsaw massacre 2003",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "teenagers filming with old camera",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "graphic design studio",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "psychiatric hospital hallway",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "three brothers together",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "high school marching band",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "texas chainsaw massacre 2003",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "teenagers filming with old camera",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "graphic design studio",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "psychiatric hospital hallway",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "three brothers together",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "high school marching band",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "texas chainsaw massacre 2003",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "teenagers filming with old camera",
+          "dur": 5.4
+        },
+        {
+          "type": "stock",
+          "query": "graphic design studio",
+          "dur": 5.299999999999983
+        }
       ]
     },
     {
@@ -209,6 +459,98 @@
         {
           "type": "stock",
           "query": "struggling artist apartment"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/curry-barker/voice/s02.wav",
+      "start": 234.41333400000002,
+      "duration": 86.921667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "That's A Bad Idea",
+          "dur": 2.9
+        },
+        {
+          "type": "stat",
+          "big": "AGE 18",
+          "label": "Moved to Los Angeles",
+          "source": "Wikipedia",
+          "dur": 4.2
+        },
+        {
+          "type": "person",
+          "note": "Curry Barker and Cooper Tomlinson",
+          "dur": 6.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "sketch comedy performance",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "college dropout silhouette",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "starbucks barista pouring milk",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "video editing software timeline",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "it's always sunny in philadelphia title",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "struggling artist apartment",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "sketch comedy performance",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "college dropout silhouette",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "starbucks barista pouring milk",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "video editing software timeline",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "it's always sunny in philadelphia title",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "struggling artist apartment",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "sketch comedy performance",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "college dropout silhouette",
+          "dur": 5.300000000000011
         }
       ]
     },
@@ -254,6 +596,97 @@
           "type": "stock",
           "query": "talent agency office"
         }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/curry-barker/voice/s03.wav",
+      "start": 321.33500100000003,
+      "duration": 82.561667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The $800 Breakthrough",
+          "dur": 3.033333333333333
+        },
+        {
+          "type": "stat",
+          "big": "2024",
+          "label": "Released Milk & Serial",
+          "source": "Wikipedia",
+          "dur": 4.433333333333334
+        },
+        {
+          "type": "stock",
+          "query": "found footage camera perspective",
+          "dur": 5.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "rejected email notification",
+          "dur": 5.533333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$800",
+          "label": "Total Film Budget",
+          "source": "N3",
+          "dur": 4.433333333333334
+        },
+        {
+          "type": "stock",
+          "query": "youtube video views climbing",
+          "dur": 5.533333333333333
+        },
+        {
+          "type": "stat",
+          "big": "2025",
+          "label": "Signed with UTA",
+          "source": "Wikipedia",
+          "dur": 4.433333333333334
+        },
+        {
+          "type": "stock",
+          "query": "talent agency office",
+          "dur": 5.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "found footage camera perspective",
+          "dur": 5.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "rejected email notification",
+          "dur": 5.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "youtube video views climbing",
+          "dur": 5.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "talent agency office",
+          "dur": 5.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "found footage camera perspective",
+          "dur": 5.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "rejected email notification",
+          "dur": 5.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "youtube video views climbing",
+          "dur": 5.533333333333333
+        },
+        {
+          "type": "stock",
+          "query": "talent agency office",
+          "dur": 5.36666666666666
+        }
       ]
     },
     {
@@ -298,6 +731,107 @@
           "type": "stock",
           "query": "breaking through a wall"
         }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/curry-barker/voice/s04.wav",
+      "start": 403.89666800000003,
+      "duration": 90.641667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Obsession Phenomenon",
+          "dur": 2.933333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$750,000",
+          "label": "Obsession Budget",
+          "source": "Wikipedia",
+          "dur": 4.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "film set micro budget",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "audience laughing and screaming",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stat",
+          "big": "$524M",
+          "label": "Global Box Office",
+          "source": "N5",
+          "dur": 4.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "independent film success",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stat",
+          "big": "2026",
+          "label": "TIME 100 Next",
+          "source": "Wikipedia",
+          "dur": 4.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "breaking through a wall",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "film set micro budget",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "audience laughing and screaming",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "independent film success",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "breaking through a wall",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "film set micro budget",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "audience laughing and screaming",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "independent film success",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "breaking through a wall",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "film set micro budget",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "audience laughing and screaming",
+          "dur": 5.566666666666677
+        }
       ]
     },
     {
@@ -338,6 +872,93 @@
           "type": "stock",
           "query": "sundance film festival 1980s"
         }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/curry-barker/voice/s05.wav",
+      "start": 494.538335,
+      "duration": 82.611667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The New Master of Horror",
+          "dur": 2.933333333333333
+        },
+        {
+          "type": "stock",
+          "query": "a24 logo",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stat",
+          "big": "APRIL 2026",
+          "label": "Texas Chainsaw Deal",
+          "source": "Wikipedia",
+          "dur": 4.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "chainsaw silhouette",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "universal pictures logo",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "person",
+          "note": "James Wan and Jason Blum",
+          "dur": 6.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "rian johnson director",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "sundance film festival 1980s",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "a24 logo",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "chainsaw silhouette",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "universal pictures logo",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "rian johnson director",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "sundance film festival 1980s",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "a24 logo",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "chainsaw silhouette",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "universal pictures logo",
+          "dur": 5.266666666666666
+        }
       ]
     },
     {
@@ -377,6 +998,88 @@
         {
           "type": "stock",
           "query": "filmmaker directing on set"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/curry-barker/voice/s06.wav",
+      "start": 577.150002,
+      "duration": 73.671667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Anything But Ghosts",
+          "dur": 2.7333333333333334
+        },
+        {
+          "type": "person",
+          "note": "Matthew Lillard",
+          "dur": 5.733333333333333
+        },
+        {
+          "type": "person",
+          "note": "Aaron Paul",
+          "dur": 5.733333333333333
+        },
+        {
+          "type": "person",
+          "note": "Bryce Dallas Howard",
+          "dur": 5.733333333333333
+        },
+        {
+          "type": "stat",
+          "big": "MAY 7, 2027",
+          "label": "Next Film Release",
+          "source": "N18",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "top secret folder",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "indiana jones style adventure",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "filmmaker directing on set",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "top secret folder",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "indiana jones style adventure",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "filmmaker directing on set",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "top secret folder",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "indiana jones style adventure",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "filmmaker directing on set",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "top secret folder",
+          "dur": 5.066666666666677
         }
       ]
     },
@@ -422,6 +1125,88 @@
           "type": "stock",
           "query": "fast car racing movie"
         }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/curry-barker/voice/s07.wav",
+      "start": 650.8216689999999,
+      "duration": 77.881667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Legend's Lessons",
+          "dur": 2.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "blueprint on table",
+          "dur": 5.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "lightbulb glowing",
+          "dur": 5.366666666666666
+        },
+        {
+          "type": "stat",
+          "big": "$800",
+          "label": "All you need to start",
+          "source": "N3",
+          "dur": 4.3
+        },
+        {
+          "type": "stock",
+          "query": "smartphone filming video",
+          "dur": 5.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "starbucks storefront",
+          "dur": 5.366666666666666
+        },
+        {
+          "type": "person",
+          "note": "Curry Barker smiling",
+          "dur": 6.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "comment section icon",
+          "dur": 5.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "fast car racing movie",
+          "dur": 5.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "blueprint on table",
+          "dur": 5.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "lightbulb glowing",
+          "dur": 5.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "smartphone filming video",
+          "dur": 5.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "starbucks storefront",
+          "dur": 5.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "comment section icon",
+          "dur": 5.366666666666666
+        },
+        {
+          "type": "stock",
+          "query": "fast car racing movie",
+          "dur": 5.3999999999999915
+        }
       ]
     }
   ],
@@ -457,5 +1242,14 @@
     "Curry Barker story",
     "how Curry Barker made Milk and Serial",
     "Curry Barker biography"
+  ],
+  "photo_credits": [
+    "Photo: JoshPopov, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:TIFF-2026-OBSESSION-CURRY-BARKER-01_(cropped_3x4).png)",
+    "Photo: Kevin Payravi, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Curry_Barker_at_the_2025_Toronto_International_Film_Festival_peace_sign.jpg)",
+    "Photo: Kevin Payravi, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Curry_Barker_at_the_2025_Toronto_International_Film_Festival.jpg)",
+    "Photo: JoshPopov, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:TIFF-2026-OBSESSION-CURRY-BARKER-01.png)",
+    "Photo: JoshPopov, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:TIFF-2026-OBSESSION-CURRY-BARKER-01_(cropped).png)",
+    "Photo: Kevin Payravi, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Curry_Barker_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg)",
+    "Photo: Nguyk, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Curry_Barker_2026_Century_City.jpg)"
   ]
 }
