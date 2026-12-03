@@ -11,8 +11,31 @@ BASE = "https://generativelanguage.googleapis.com/v1beta"
 _MODELS = None
 
 
+def gemini_keys():
+    """GEMINI_API_KEY plus optional GEMINI_API_KEY_2/_3 (separate free projects = separate quotas)."""
+    import os
+    keys = [os.environ.get(n, "").strip() for n in ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3")]
+    keys = [k for k in keys if k]
+    if not keys:
+        raise SystemExit("Missing secret/env: GEMINI_API_KEY")
+    return keys
+
+
+_key = {"i": 0}
+
+
 def _headers():
-    return {"x-goog-api-key": config.env("GEMINI_API_KEY"), "Content-Type": "application/json"}
+    keys = gemini_keys()
+    return {"x-goog-api-key": keys[_key["i"] % len(keys)], "Content-Type": "application/json"}
+
+
+def _next_key():
+    """Switch to the next key after a quota error; False when every key has been tried for this call."""
+    if len(gemini_keys()) < 2:
+        return False
+    _key["i"] += 1
+    print(f"  [gemini] quota hit, switching to key #{_key['i'] % len(gemini_keys()) + 1}")
+    return True
 
 
 def _candidate_models():
@@ -45,6 +68,43 @@ def _candidate_models():
     return _MODELS
 
 
+def _call(model, body, quick):
+    """One model, current key, with retries. Returns (text, sources) or (None, last_error, quota_hit)."""
+    last = None
+    for attempt in range(1 if quick else 3):
+        try:
+            r = requests.post(f"{BASE}/models/{model}:generateContent", headers=_headers(), json=body, timeout=480)
+        except requests.RequestException as e:
+            last = f"{model}: network/timeout {e}"
+            print("  [gemini]", last[:200])
+            time.sleep(10)
+            continue
+        if r.status_code == 200:
+            data = r.json()
+            cands = data.get("candidates") or []
+            if not cands:
+                return None, f"{model}: empty response {data}", False
+            parts = cands[0].get("content", {}).get("parts", [])
+            text = "".join(p.get("text", "") for p in parts).strip()
+            if not text:
+                return None, f"{model}: no text ({cands[0].get('finishReason')})", False
+            sources = []
+            for ch in cands[0].get("groundingMetadata", {}).get("groundingChunks", []) or []:
+                web = ch.get("web") or {}
+                if web.get("title"):
+                    sources.append(web["title"])
+            print(f"  [gemini] {model} ok ({len(text)} chars)")
+            return (text, sorted(set(sources))), None, False
+        last = f"{model}: HTTP {r.status_code} {r.text[:600]}"
+        if r.status_code == 429 and ("RESOURCE_EXHAUSTED" in r.text or "limit: 0" in r.text):
+            return None, last, True  # quota for this key: try the next key, do not burn retries
+        if r.status_code in (500, 503) and attempt < 2:
+            time.sleep(30 * (attempt + 1))
+            continue
+        break
+    return None, last, False
+
+
 def generate(prompt, search=False, json_mode=False, temperature=0.8, quick=False):
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -57,41 +117,13 @@ def generate(prompt, search=False, json_mode=False, temperature=0.8, quick=False
     last = None
     models = _candidate_models()[:2] if quick else _candidate_models()
     for model in models:
-        for attempt in range(1 if quick else 3):
-            try:
-                r = requests.post(f"{BASE}/models/{model}:generateContent", headers=_headers(), json=body,
-                                  timeout=480)
-            except requests.RequestException as e:
-                last = f"{model}: network/timeout {e}"
-                print("  [gemini]", last[:200])
-                time.sleep(10)
-                continue
-            if r.status_code == 200:
-                data = r.json()
-                cands = data.get("candidates") or []
-                if not cands:
-                    last = f"{model}: empty response {data}"
-                    break
-                parts = cands[0].get("content", {}).get("parts", [])
-                text = "".join(p.get("text", "") for p in parts).strip()
-                if not text:
-                    last = f"{model}: no text ({cands[0].get('finishReason')})"
-                    break
-                sources = []
-                for ch in cands[0].get("groundingMetadata", {}).get("groundingChunks", []) or []:
-                    web = ch.get("web") or {}
-                    if web.get("title"):
-                        sources.append(web["title"])
-                print(f"  [gemini] {model} ok ({len(text)} chars)")
-                return text, sorted(set(sources))
-            last = f"{model}: HTTP {r.status_code} {r.text[:1500]}"
-            if "limit: 0" in r.text or "free_tier" in r.text.lower() and r.status_code == 429:
-                break  # this model has no quota for the key; do not waste requests retrying
-            if r.status_code in (429, 500, 503) and attempt < 2:
-                time.sleep(30 * (attempt + 1))
-                continue
-            break  # 400/403/404 or exhausted retries -> next model
-        print("  [gemini] fallback:", last)
+        for _ in range(len(gemini_keys())):
+            res, last, quota = _call(model, body, quick)
+            if res:
+                return res
+            if not (quota and _next_key()):
+                break
+        print("  [gemini] fallback:", (last or "")[:300])
     raise RuntimeError(f"All Gemini models failed. Last error: {last}")
 
 

@@ -104,6 +104,13 @@ class Stock:
                             c = hit["credit"]
                             self.credits.append(f"Image: {c['artist']}, {c['license']}, via Wikimedia Commons ({c['page']})")
                         return self._download(url, ".jpg"), "photo"
+        # nothing new found (rate limit or no results): reuse media already downloaded in this video
+        old = sorted(self.cache.glob("*.mp4")) + sorted(self.cache.glob("*.jpg"))
+        if old:
+            self._reuse = getattr(self, "_reuse", 0) + 1
+            f = old[self._reuse % len(old)]
+            print(f"  no new media for '{query}', reusing {f.name}")
+            return f, "video" if f.suffix == ".mp4" else "photo"
         raise RuntimeError(f"No stock media found for '{query}'")
 
 

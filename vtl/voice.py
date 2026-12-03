@@ -35,12 +35,14 @@ def duration(path):
 
 
 def _gemini(text, out_wav):
-    key = config.env("GEMINI_API_KEY")
+    from .script import gemini_keys
+    keys = gemini_keys()
     body = {"contents": [{"parts": [{"text": NOTES + text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}
     last = None
     for attempt in range(7):
+        key = keys[attempt % len(keys)]  # a quota hit on one free key moves to the next
         for model in TTS_MODELS:
             try:
                 r = requests.post(f"{BASE}/models/{model}:generateContent", json=body, timeout=400,

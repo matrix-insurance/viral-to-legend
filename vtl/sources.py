@@ -18,10 +18,29 @@ COMMONS = "https://commons.wikimedia.org/w/api.php"
 OK_LICENSES = ("cc by", "cc-by", "cc0", "public domain", "pd", "cc by-sa", "cc-by-sa", "attribution")
 
 
+_last = {"t": 0.0}
+
+
 def _get(url, **kw):
+    """GET with polite pacing for Wikimedia and backoff on HTTP 429."""
+    import time
     kw.setdefault("timeout", 40)
     kw.setdefault("headers", config.UA)
-    r = requests.get(url, **kw)
+    wiki = "wikimedia.org" in url or "wikipedia.org" in url
+    for attempt in range(4):
+        if wiki:
+            gap = time.time() - _last["t"]
+            if gap < 1.0:
+                time.sleep(1.0 - gap)
+            _last["t"] = time.time()
+        r = requests.get(url, **kw)
+        if r.status_code == 429 and attempt < 3:
+            wait = int(r.headers.get("Retry-After", "0") or 0) or 10 * (attempt + 1)
+            print(f"  rate limited ({url[:60]}...), waiting {min(wait, 60)}s")
+            time.sleep(min(wait, 60))
+            continue
+        r.raise_for_status()
+        return r
     r.raise_for_status()
     return r
 
@@ -179,18 +198,28 @@ def _imageinfo(t):
             "license": lic, "width": info.get("width", 0), "height": info.get("height", 0)}
 
 
+def _info_from(t, info):
+    meta = info.get("extmetadata", {})
+    lic = _strip(meta.get("LicenseShortName", {}).get("value", ""))
+    if not any(k in lic.lower() for k in OK_LICENSES) or "nc" in lic.lower().replace("-", " ").split():
+        return None
+    return {"file": t, "url": info.get("thumburl") or info["url"], "page": info.get("descriptionurl", ""),
+            "artist": _strip(meta.get("Artist", {}).get("value", ""))[:80] or "Unknown",
+            "license": lic, "width": info.get("width", 0), "height": info.get("height", 0)}
+
+
 def commons_search(query, n=6):
-    """Generic B-roll photos (landscape, large, free license) when there is no Pixabay key."""
-    r = _get(COMMONS, params={"action": "query", "list": "search", "srsearch": f"{query} filetype:bitmap",
-                              "srnamespace": 6, "srlimit": 20, "format": "json"})
+    """Generic B-roll photos (landscape, large, free license) when there is no Pixabay key. One API call."""
+    r = _get(COMMONS, params={"action": "query", "generator": "search", "gsrsearch": f"{query} filetype:bitmap",
+                              "gsrnamespace": 6, "gsrlimit": 20, "prop": "imageinfo", "format": "json",
+                              "iiprop": "url|extmetadata|size", "iiurlwidth": 1920})
+    pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     out = []
-    for h in r.json()["query"]["search"]:
-        if not h["title"].lower().endswith((".jpg", ".jpeg")):
+    for p in pages:
+        t = p.get("title", "")
+        if not t.lower().endswith((".jpg", ".jpeg")) or not p.get("imageinfo"):
             continue
-        try:
-            c = _imageinfo(h["title"])
-        except Exception:
-            continue
+        c = _info_from(t, p["imageinfo"][0])
         if c and c["width"] >= 1600 and c["width"] > c.get("height", 0):
             out.append(c)
         if len(out) >= n:
