@@ -1,2 +1,2 @@
-Curry Barker | replace 6b116ab8cb788158dd42fc2b | now
-# First line = optional person name (or TREND / SAMPLES / DIAGNOSE / ACCOUNTS / STATUS <post id>). "Name | replace [post id] | now" re-renders, replaces older scheduled posts about that person, and publishes immediately.
+Inde Navarrette | date 2026-12-04
+# First line = optional person name (or TREND / SAMPLES / DIAGNOSE / ACCOUNTS / STATUS <post id>). Options: "Name | replace [post id] | now | date YYYY-MM-DD".
