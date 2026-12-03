@@ -162,3 +162,17 @@ def pending_posts_about(person, keep=()):
             if person.lower() in _j.dumps(p).lower():
                 out.append(pid)
     return out
+
+
+def reschedule(post_id, when):
+    """Move a scheduled post. when = 'now' or 'YYYY-MM-DDTHH:MM' (US Eastern)."""
+    from datetime import datetime, timedelta, timezone
+    if when == "now":
+        body = {"scheduledFor": (datetime.now(timezone.utc) + timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M"),
+                "timezone": "UTC"}
+    else:
+        body = {"scheduledFor": when, "timezone": "America/New_York"}
+    r = requests.put(f"{API}/posts/{post_id}", headers=_h(), json=body, timeout=60)
+    print("  reschedule", post_id, "->", when, r.status_code, r.text[:300])
+    r.raise_for_status()
+    status(post_id)

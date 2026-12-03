@@ -102,6 +102,16 @@ def main():
         from . import samples
         samples.run()
         raise SystemExit(0)
+    if cmd.startswith("RESCHEDULE"):  # RESCHEDULE <id>=now <id>=2026-12-04T17:00 ...
+        bad = 0
+        for pair in a.topic.split()[1:]:
+            pid, when = pair.split("=", 1)
+            try:
+                upload.reschedule(pid, when)
+            except Exception as e:
+                bad += 1
+                print("  reschedule failed:", pid, str(e)[:200])
+        raise SystemExit(1 if bad else 0)
     if cmd.startswith("STATUS"):
         upload.status(a.topic.split()[-1])
         raise SystemExit(0)
