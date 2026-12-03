@@ -1,0 +1,461 @@
+{
+  "title": "The Curry Barker Story: How He Made a $500M Movie",
+  "thumbnail_text": "FROM STARBUCKS TO LEGEND",
+  "thumbnail_query": "hollywood lights red carpet",
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "FROM"
+      },
+      {
+        "text": "STARBUCKS",
+        "box": "gold"
+      },
+      {
+        "text": "TO LEGEND"
+      }
+    ],
+    "badge": "TRENDING",
+    "arrow": "up",
+    "accent": "gold"
+  },
+  "description": "Discover the complete Curry Barker story and how he became a filmmaker after dropping out of school.\nThis documentary explores how Curry Barker made Milk and Serial and changed indie cinema forever.\n\nDiscover the incredible journey of Curry Barker, the filmmaker who went from a Starbucks employee to a Hollywood titan. From his $800 viral hit to a half-billion-dollar box office phenomenon, this is how he redefined independent cinema.",
+  "tags": [
+    "Curry Barker",
+    "Milk and Serial",
+    "The Chair short film",
+    "that's a bad idea",
+    "Curry Barker biography",
+    "Curry Barker story",
+    "how Curry Barker became a filmmaker",
+    "Milk and Serial director",
+    "Curry Barker horror",
+    "Cooper Tomlinson",
+    "indie filmmaking",
+    "YouTube filmmakers",
+    "Curry Barker net worth",
+    "found footage horror"
+  ],
+  "hashtags": [
+    "CurryBarker",
+    "IndieHorror",
+    "SuccessStory",
+    "Obsession",
+    "A24"
+  ],
+  "comment_question": "If you had $800 to make a movie, what kind of story would you tell?",
+  "sources": [
+    "Wikipedia",
+    "N1",
+    "N5",
+    "N11",
+    "N17",
+    "N20",
+    "Wikipedia: https://en.wikipedia.org/wiki/Curry_Barker",
+    "Deadline (2026-11-16): Curry Barker's 'Anything But Ghosts' Casts Matthew Lillard (EXCLUSIVE) - Deadline",
+    "IndieWire (2026-11-20): Curry Barker Would Have Completely Reshot \u2018Obsession\u2019 If He Could - IndieWire",
+    "TheWrap (2026-11-20): How Curry Barker Slayed Hollywood With His Tiny-Budget Horror Hit \u2018Obsession\u2019 - TheWrap",
+    "Forbes (2026-11-30): Curry Barker - Forbes",
+    "People.com (2026-11-08): Curry Barker Admits \u2018Obsession\u2019 Mega Success Still Feels Unreal as Awards Season Approaches (Exclusive) - People.com",
+    "PHANTASMAG (2026-11-16): Matthew Lillard Joins Curry Barker\u2019s 'Obsession' Follow-Up 'Anything But Ghosts' - PHANTASMAG",
+    "Gold Derby (2026-11-17): Matthew Lillard joins \u2018Anything But Ghosts,\u2019 Curry Barker\u2019s \u2018Obsession\u2019 follow-up - Gold Derby",
+    "Los Angeles Times (2026-11-23): The idea for the \u2018Obsession\u2019 sequel is ready. But first, about that ending... - Los Angeles Times",
+    "ScreenRant (2026-11-27): Obsession 2 Plans Get Bold New Update From Curry Barker After $524M Success - ScreenRant",
+    "Dread Central (2026-11-04): This Is the \u2018Obsession\u2019 Clip You Need to Watch: Curry Barker Reveals the Reshoot That Changed Everything - Dread Central",
+    "Variety (2026-11-22): Rian Johnson Cites Curry Barker as Reason to Be Optimistic About Future of Indie Filmmaking: \u2018Youtube Is Just What Sundance Was in the \u201980s\u2019 - Variety",
+    "The Publish Press (2026-11-06): What Curry Barker\u2019s Short Film with Windows Signals About Creator Hollywood - The Publish Press"
+  ],
+  "sections": [
+    {
+      "heading": "The $500 Million No",
+      "narration": "It is a humid afternoon in 2023. A young man in a green apron is steaming milk at a Los Angeles Starbucks. His name is Curry Barker. His phone vibrates in his pocket. It is a call that every aspiring filmmaker in this city would kill for. A major producer is on the line. They have seen his horror short, The Chair, which just exploded for ten million views on YouTube. They want to give him a deal. They want to turn that short into a feature film. It is the golden ticket. The guaranteed paycheck. The foot in the door. But Curry looks at the offer and does something unthinkable. He says no. He walks away from the safe bet to gamble on a story that does not even have a script yet. Fast forward to late 2026. The name Curry Barker is the only thing Hollywood is talking about. He is no longer making lattes. He is a force of nature. He is a fixture of the 2026 awards season. His indie film, Obsession, just did the impossible. On a tiny budget, it hauled in five hundred and twenty four million dollars at the global box office. He is on the TIME 100 Next list. He is the man who proved the system is broken. But how did a straight C and D student from Alabama bypass every gatekeeper in the industry? And what did he see in an eight hundred dollar YouTube movie that the studios missed? This is the story of how Curry Barker turned a bad idea into a half billion dollar empire. It is a journey from the marching bands of Mobile to the top of the box office. And it all started with a refusal to play by the rules.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The $500 Million No"
+        },
+        {
+          "type": "stock",
+          "query": "coffee shop barista working"
+        },
+        {
+          "type": "person",
+          "note": "Curry Barker portrait"
+        },
+        {
+          "type": "stock",
+          "query": "phone vibrating on table"
+        },
+        {
+          "type": "stat",
+          "big": "10M+",
+          "label": "Views on The Chair",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "stock",
+          "query": "shaking head no"
+        },
+        {
+          "type": "stock",
+          "query": "hollywood red carpet 2026"
+        },
+        {
+          "type": "stat",
+          "big": "$524M",
+          "label": "Obsession Box Office",
+          "source": "N5"
+        },
+        {
+          "type": "stock",
+          "query": "time magazine cover"
+        },
+        {
+          "type": "stock",
+          "query": "alabama small town"
+        }
+      ]
+    },
+    {
+      "heading": "The Alabama C-Student",
+      "narration": "Curry Barker was born on September 22, 1999, in Mobile, Alabama. Growing up in the South, his life was not about film sets or red carpets. It was about the marching band at Baker High School. It was about running his own rock band and trying to find a way to stand out. In the classroom, Curry was not the star. He describes himself as a straight C and D student. The textbooks did not hold his attention. But the screen did. At age eleven, he watched the 2003 remake of The Texas Chainsaw Massacre. Most eleven year olds would be traumatized. Curry was inspired. He felt a specific rush. He wanted to chase the feeling of being shocked. He wanted to know how a director could reach through a screen and grab an audience by the throat. He started a YouTube channel with his friends while still in high school. They were just kids with cameras. They were making mistakes in the Alabama heat. But they were learning the language of the lens. His family background provided a unique spark. His mother worked as a graphic designer, giving him an eye for visuals. His father was a psychiatric nurse practitioner, but he eventually made a radical pivot. He transitioned into professional screenwriting. The idea that you could change your life through a script was not a fantasy in the Barker house. It was a career path. Curry had two brothers, Riley and Jeffrey. They became his first collaborators. They were the crew for his early projects. They were the ones who saw the vision before there was a single dollar of funding. But Mobile was a long way from the industry. To make it real, he had to leave.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Alabama C-Student"
+        },
+        {
+          "type": "stat",
+          "big": "1999",
+          "label": "Born in Mobile, AL",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "stock",
+          "query": "high school marching band"
+        },
+        {
+          "type": "stat",
+          "big": "C & D",
+          "label": "Average Grades",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "stock",
+          "query": "texas chainsaw massacre 2003"
+        },
+        {
+          "type": "stat",
+          "big": "AGE 11",
+          "label": "Found his passion",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "stock",
+          "query": "teenagers filming with old camera"
+        },
+        {
+          "type": "stock",
+          "query": "graphic design studio"
+        },
+        {
+          "type": "stock",
+          "query": "psychiatric hospital hallway"
+        },
+        {
+          "type": "stock",
+          "query": "three brothers together"
+        }
+      ]
+    },
+    {
+      "heading": "That's A Bad Idea",
+      "narration": "At eighteen, Curry moved to Los Angeles to study at the New York Film Academy. This was supposed to be the traditional route. But the classroom felt slow. During his first week at the academy, he met Cooper Tomlinson. It was a meeting of minds that would change everything. They did not want to wait for a degree to start creating. They formed a sketch comedy duo and called it 'that's a bad idea.' It was a joke, but it was also a manifesto. They decided to use YouTube as their film school outside of film school. They were not waiting for assignments. They were giving themselves deadlines. They realized very quickly that the real education was happening on the streets of LA, not in a lecture hall. They dropped out. It was a massive risk. Now, Curry was a dropout in the most expensive city in the country. He took a job at Starbucks to keep the lights on. He was wearing the green apron by day and editing sketches by night. He was grinding. He managed to secure minor guest spots on shows like Dave and It's Always Sunny in Philadelphia in 2023. It was small progress. But he was still the guy making lattes for the people he wanted to be. He was stuck in the cycle of the struggle. He was making short films with almost no mainstream recognition. For years, he and Cooper pushed content into the void. They were building a library of work that nobody was watching. But they were sharpening their tools. They were waiting for the one idea that would break the dam.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "That's A Bad Idea"
+        },
+        {
+          "type": "stat",
+          "big": "AGE 18",
+          "label": "Moved to Los Angeles",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "person",
+          "note": "Curry Barker and Cooper Tomlinson"
+        },
+        {
+          "type": "stock",
+          "query": "sketch comedy performance"
+        },
+        {
+          "type": "stock",
+          "query": "college dropout silhouette"
+        },
+        {
+          "type": "stock",
+          "query": "starbucks barista pouring milk"
+        },
+        {
+          "type": "stock",
+          "query": "video editing software timeline"
+        },
+        {
+          "type": "stock",
+          "query": "it's always sunny in philadelphia title"
+        },
+        {
+          "type": "stock",
+          "query": "struggling artist apartment"
+        }
+      ]
+    },
+    {
+      "heading": "The $800 Breakthrough",
+      "narration": "In 2024, Curry finished a film called Milk and Serial. It was a found footage horror movie. It was raw. It was visceral. He spent an entire year trying to find a distributor. He took the meetings. He sent the emails. He heard the word no more times than he could count. The industry gatekeepers looked at the project and saw nothing. They saw a tiny film with no stars and no budget. After twelve months of failure, Curry reached a breaking point. He decided to stop asking for permission. He gave up on traditional distribution and released Milk and Serial for free on YouTube. The total budget for the film was only eight hundred dollars. That is less than the price of a high end smartphone. But the audience did not care about the price tag. They cared about the tension. The film went viral. It was terrifying in a way that big studio movies rarely are. Suddenly, the phone that had been silent for a year started ringing. The viral success of that eight hundred dollar upload led to a deal with United Talent Agency in early 2025. He had bypassed the middleman. He had proven that the platform is the new gatekeeper. He was no longer a guy with a camera. He was a filmmaker with a proven audience. The industry that ignored him was now desperate to work with him. But Curry was not about to take the first deal that came his way. He had a bigger plan.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The $800 Breakthrough"
+        },
+        {
+          "type": "stat",
+          "big": "2024",
+          "label": "Released Milk & Serial",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "stock",
+          "query": "found footage camera perspective"
+        },
+        {
+          "type": "stock",
+          "query": "rejected email notification"
+        },
+        {
+          "type": "stat",
+          "big": "$800",
+          "label": "Total Film Budget",
+          "source": "N3"
+        },
+        {
+          "type": "stock",
+          "query": "youtube video views climbing"
+        },
+        {
+          "type": "stat",
+          "big": "2025",
+          "label": "Signed with UTA",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "stock",
+          "query": "talent agency office"
+        }
+      ]
+    },
+    {
+      "heading": "The Obsession Phenomenon",
+      "narration": "When producer James Harris of Tea Shop Productions offered to adapt Curry's short film The Chair, Curry saw a fork in the road. He could take the safe path and make a feature version of something people already liked. Or he could bet on himself. He turned down the offer. He pitched an original story instead. That story was Obsession. He got the green light, but the budget was still modest. He had seven hundred and fifty thousand dollars. In the world of Hollywood blockbusters, that is a rounding error. It is a micro budget. But Curry knew how to stretch a dollar. He had spent years making sketches for zero dollars. He knew that tone was more important than expensive CGI. He described the tone of Obsession as having more laughs than people expected. It was a horror film that understood the rhythm of the audience. It was released in 2025. What happened next was a seismic shift in the industry. Obsession did not just perform well. It became a global phenomenon. It grossed over five hundred and twenty four million dollars worldwide. The return on investment was staggering. It became one of the highest grossing independent films in history. Curry Barker was no longer the guy in the green apron. He was the guy who made a half billion dollars out of thin air. He was named to the TIME 100 Next list for 2026. He was a rising star who did not just join the system. He broke it and rebuilt it in his own image. He proved that a good story, told with conviction, is worth more than a hundred million dollar marketing budget.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Obsession Phenomenon"
+        },
+        {
+          "type": "stat",
+          "big": "$750,000",
+          "label": "Obsession Budget",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "stock",
+          "query": "film set micro budget"
+        },
+        {
+          "type": "stock",
+          "query": "audience laughing and screaming"
+        },
+        {
+          "type": "stat",
+          "big": "$524M",
+          "label": "Global Box Office",
+          "source": "N5"
+        },
+        {
+          "type": "stock",
+          "query": "independent film success"
+        },
+        {
+          "type": "stat",
+          "big": "2026",
+          "label": "TIME 100 Next",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "stock",
+          "query": "breaking through a wall"
+        }
+      ]
+    },
+    {
+      "heading": "The New Master of Horror",
+      "narration": "With the massive success of Obsession, every studio in town wanted a piece of Curry Barker. But he stayed true to the genre that raised him. In April 2026, he signed a massive deal with A24. His mission? To write and direct a reboot of the film that started it all for him: The Texas Chain Saw Massacre. It was a full circle moment. The boy who was shocked at age eleven was now the man in charge of the legacy. But he was not stopping there. He signed with Universal Pictures to write, direct, and produce an original horror film. This project is being produced by the kings of the modern genre: James Wan and Jason Blum. He established his own production company, That's A Bad Idea, LLC. He was no longer just a director for hire. He was a mogul. Director Rian Johnson publicly praised him, citing Barker as a reason to be optimistic about the future of indie film. Johnson compared YouTube today to what Sundance was in the 1980s. It is a place where raw talent can bypass the noise. Curry is the living proof that if you have a camera and a story, you can reach the world. He has become a beacon for a new generation of filmmakers who are tired of waiting for a seat at the table. He did not wait for an invitation. He built his own house.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The New Master of Horror"
+        },
+        {
+          "type": "stock",
+          "query": "a24 logo"
+        },
+        {
+          "type": "stat",
+          "big": "APRIL 2026",
+          "label": "Texas Chainsaw Deal",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "stock",
+          "query": "chainsaw silhouette"
+        },
+        {
+          "type": "stock",
+          "query": "universal pictures logo"
+        },
+        {
+          "type": "person",
+          "note": "James Wan and Jason Blum"
+        },
+        {
+          "type": "stock",
+          "query": "rian johnson director"
+        },
+        {
+          "type": "stock",
+          "query": "sundance film festival 1980s"
+        }
+      ]
+    },
+    {
+      "heading": "Anything But Ghosts",
+      "narration": "Today, the momentum is only growing. Curry is currently in additional photography for his third feature, Anything but Ghosts. The cast is a testament to his new status in the industry. Matthew Lillard, Aaron Paul, and Bryce Dallas Howard are all on set. The film is set for release through Focus Features on May 7, 2027. While details of Matthew Lillard's character are being kept strictly under wraps, the anticipation is already at a fever pitch. But even with these massive stars, Curry keeps his circle tight. His creative partner Cooper Tomlinson and actress Violet McGraw are part of the journey. And the fans are already asking about what comes next. Curry has confirmed that a sequel to Obsession is already in development. He says the story is ready. But he is also looking beyond the horror genre. He has expressed a desire to make an R-rated Indiana Jones style adventure. He is not afraid to dream big. He is not afraid to fail. He knows that the only bad idea is the one you never try. From the marching band in Alabama to the top of the box office, he has kept the same spirit. He is still chasing that feeling of being shocked. And now, he is the one shocking the world with every new project he touches.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Anything But Ghosts"
+        },
+        {
+          "type": "person",
+          "note": "Matthew Lillard"
+        },
+        {
+          "type": "person",
+          "note": "Aaron Paul"
+        },
+        {
+          "type": "person",
+          "note": "Bryce Dallas Howard"
+        },
+        {
+          "type": "stat",
+          "big": "MAY 7, 2027",
+          "label": "Next Film Release",
+          "source": "N18"
+        },
+        {
+          "type": "stock",
+          "query": "top secret folder"
+        },
+        {
+          "type": "stock",
+          "query": "indiana jones style adventure"
+        },
+        {
+          "type": "stock",
+          "query": "filmmaker directing on set"
+        }
+      ]
+    },
+    {
+      "heading": "The Legend's Lessons",
+      "narration": "The journey of Curry Barker is more than just a success story. It is a blueprint for the modern creator. First, bet on your new ideas, not just your past successes. Curry could have made a safe version of The Chair. He chose to pitch Obsession instead. That choice turned a minor win into a half billion dollar victory. Second, remember that budget is not a barrier to entry. If you have eight hundred dollars and a story, you have enough to start. The industry might ignore you, but the audience will find you if the work is honest. Third, the platform is the new gatekeeper. You do not need permission from a studio to release your work. You can build your own empire on YouTube just like Curry and Cooper did. Think back to that Starbucks in 2023. The man behind the counter was a legend in waiting. He just had not told the world yet. He walked away from the safe deal because he knew his worth. You have a camera in your pocket. You have a story in your head. What is stopping you from starting your own bad idea? If a C-student from Alabama can become a TIME 100 filmmaker, your story is just getting started. What kind of movie would you make with eight hundred dollars? Let us know in the comments. Next, we look at the director who turned a simple car chase into a multi billion dollar franchise.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Legend's Lessons"
+        },
+        {
+          "type": "stock",
+          "query": "blueprint on table"
+        },
+        {
+          "type": "stock",
+          "query": "lightbulb glowing"
+        },
+        {
+          "type": "stat",
+          "big": "$800",
+          "label": "All you need to start",
+          "source": "N3"
+        },
+        {
+          "type": "stock",
+          "query": "smartphone filming video"
+        },
+        {
+          "type": "stock",
+          "query": "starbucks storefront"
+        },
+        {
+          "type": "person",
+          "note": "Curry Barker smiling"
+        },
+        {
+          "type": "stock",
+          "query": "comment section icon"
+        },
+        {
+          "type": "stock",
+          "query": "fast car racing movie"
+        }
+      ]
+    }
+  ],
+  "topic": "Curry Barker",
+  "person": "Curry Barker",
+  "wiki_title": "Curry Barker",
+  "minor": false,
+  "research": "TRENDING NOW:\nAs of late November and early December 2026, Curry Barker is trending due to the massive casting news for his upcoming film \"Anything but Ghosts,\" specifically the addition of Matthew Lillard to a cast that already includes Aaron Paul and Bryce Dallas Howard [N1, N20]. He is also a major fixture in the 2026 awards season conversation following the unprecedented $524 million global box office of his $750,000 indie hit \"Obsession\" [N5, N17].\nTAGS: #CurryBarker #Obsession #AnythingButGhosts #MatthewLillard #IndieHorror #A24 #Blumhouse #TIME100Next\n\nCHILDHOOD AND EARLY LIFE:\n* Born September 22, 1999, in Mobile, Alabama [W].\n* Developed an interest in horror at age 11 after watching the 2003 \"The Texas Chainsaw Massacre,\" which sparked a desire to \"chase the feeling of being shocked\" [W].\n* Attended Baker High School where he was a member of the marching band and ran his own rock band [W].\n* Described himself as a \"straight-C and -D student\" during his school years [W].\n* Ran a YouTube channel with friends while still in high school [W].\n\nFAMILY BACKGROUND:\n* Mother is a graphic designer [W].\n* Father was a psychiatric nurse practitioner who later transitioned into professional screenwriting [W].\n* Has two brothers, Riley and Jeffrey, who have both collaborated on his film projects [W].\n\nCAREER BEGINNING:\n* Moved to Los Angeles at age 18 to study at the New York Film Academy (NYFA) [W].\n* Met creative partner Cooper Tomlinson during his first week at NYFA [W].\n* Formed the sketch comedy duo \"that's a bad idea\" with Tomlinson, using YouTube as their \"film school outside of film school\" [W].\n* Worked at Starbucks to support himself while publishing comedy sketches and short films on YouTube and TikTok [W].\n* Secured minor acting guest spots on \"Dave\" and \"It's Always Sunny in Philadelphia\" in 2023 [W].\n\nSTRUGGLES AND FAILURES:\n* Dropped out of film school shortly after starting to pursue content creation independently [W].\n* Spent several years working on short films with little mainstream recognition [W].\n* Spent an entire year unsuccessfully trying to find a distributor for his film \"Milk & Serial\" (2024) before giving up and releasing it for free on YouTube [W].\n\nFIRST BREAKTHROUGH:\n* In 2023, wrote and directed the horror short \"The Chair,\" which garnered over 10 million views on YouTube [W].\n* The success of \"The Chair\" led producer James Harris (Tea Shop Productions) to contact him about a feature adaptation [W].\n\nTURNING POINT:\n* Barker refused the offer to adapt \"The Chair\" into a feature, instead pitching an original story that became \"Obsession\" [W].\n* Released the $800 found-footage film \"Milk & Serial\" on YouTube in 2024; its viral success led to a deal with United Talent Agency (UTA) in early 2025 [W].\n\nRISE TO FAME:\n* Directed and wrote \"Obsession\" (2025) on a micro-budget of $750,000 [W].\n* \"Obsession\" became a global phenomenon, grossing over $524 million worldwide and becoming one of the highest-grossing independent films in history [W, N9].\n* Named to the \"TIME100 Next 2026: The World's Most Influential Rising Stars\" list in September 2026 [W].\n\nMAJOR ACHIEVEMENTS:\n* Signed a deal with A24 to write and direct a reboot of \"The Texas Chain Saw Massacre\" (announced April 2026) [W, N15].\n* Signed with Universal Pictures to write, direct, and produce an original horror film produced by James Wan and Jason Blum [W].\n* Established \"That's A Bad Idea, LLC\" as a production company [W].\n* Received public praise from director Rian Johnson, who cited Barker as a reason to be optimistic about indie film, comparing YouTube to \"what Sundance was in the \u201980s\" [N11].\n\nCURRENT SUCCESS:\n* Currently in additional photography for his third feature, \"Anything but Ghosts,\" set for release by Focus Features on May 7, 2027 [W, N18].\n* \"Anything but Ghosts\" features a high-profile cast including Matthew Lillard, Aaron Paul, Bryce Dallas Howard, Cooper Tomlinson, and Violet McGraw [N20].\n* Confirmed that a sequel to \"Obsession\" is in development with the story already \"ready\" [N8, N9].\n* Exploring high-concept pitches, including a desire to make an \"R-rated Indiana Jones-style adventure\" [N19, N21, N23].\n\nLIFE LESSONS:\n* **Bet on your new ideas, not just your past successes:** Barker turned down a \"safe\" deal to adapt his viral short \"The Chair\" to pitch \"Obsession,\" which eventually grossed half a billion dollars [W].\n* **Budget is not a barrier to entry:** He proved that a $800 film (\"Milk & Serial\") can lead to a major agency deal, and a $750,000 film (\"Obsession\") can compete with Hollywood blockbusters [W, N3].\n* **The platform is the new gatekeeper:** By releasing his work on YouTube when traditional distribution failed, Barker bypassed the industry \"middlemen\" to build a massive audience directly [W, N11, N13].\n\nQUOTES:\n* \"our film school outside of film school\" [W]\n* \"straight-C and -D student\" [W]\n* \"Youtube Is Just What Sundance Was in the \u201980s\" (Rian Johnson regarding Barker) [N11]\n* \"more laughs\" (Barker describing the tone of \"Obsession\") [N17]\n\nVERIFY:\n* One source [N14] lists \"Obsession\" as a 2026 film, while Wikipedia and most other sources [W, N2, N3] list it as 2025. Given the 2026 news refers to it in the past tense as a massive hit, 2025 is the likely release year.\n* Character details for Matthew Lillard in \"Anything but Ghosts\" are explicitly \"kept under wraps\" [N20].\n\nNOT FOUND:\n* Specific details regarding Barker's romantic life or relationship status.\n* The specific plot or title of the \"original horror film\" for Universal Pictures.\n* The specific reason Barker and Tomlinson dropped out of NYFA beyond pursuing their YouTube channel.",
+  "grounding_sources": [],
+  "title_candidates": [
+    {
+      "title": "The Curry Barker Story: How He Made a $500M Movie",
+      "score": 108
+    },
+    {
+      "title": "How Curry Barker Made Milk and Serial for $800",
+      "score": 108
+    },
+    {
+      "title": "Curry Barker: The 2026 Box Office REVOLUTION",
+      "score": 104
+    },
+    {
+      "title": "How Curry Barker Built a $524M Empire by 2026",
+      "score": 104
+    },
+    {
+      "title": "Curry Barker Story: The Making of Milk and Serial",
+      "score": 90
+    }
+  ],
+  "search_queries": [
+    "Curry Barker story",
+    "how Curry Barker made Milk and Serial",
+    "Curry Barker biography"
+  ]
+}
