@@ -112,13 +112,15 @@ def main():
         scriptmod.diagnose()
         raise SystemExit(0)
 
-    replace_id, replace_all, now = None, False, False
+    replace_id, replace_all, now, fixed_date = None, False, False, None
     if "|" in a.topic:  # "Person Name | replace [post id] | now"
         a.topic, extra = a.topic.split("|", 1)
         m = re.search(r"replace\s+([0-9a-f]{24})", extra)
         replace_id = m.group(1) if m else None
         replace_all = "replace" in extra.lower()
         now = bool(re.search(r"\bnow\b", extra.lower()))
+        md = re.search(r"date\s+(\d{4}-\d{2}-\d{2})", extra)
+        fixed_date = md.group(1) if md else None
     if a.topic.strip():
         person, angle, why = a.topic.strip(), "motivational", ""
         for r in trends.read_topics():
@@ -179,6 +181,12 @@ def main():
             if when:
                 release = datetime.fromisoformat(when.replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York"))
                 print("  replacing post", replace_id, "keeping its release time", release)
+        if fixed_date and not now:  # "| date 2026-12-04": release that day at RELEASE_HOUR_ET
+            from zoneinfo import ZoneInfo
+            release = datetime.fromisoformat(f"{fixed_date}T{config.RELEASE_HOUR_ET:02d}:00").replace(
+                tzinfo=ZoneInfo("America/New_York"))
+            with open(_slots_file("release_dates.txt"), "a") as fh:
+                fh.write(fixed_date + "\n")
         if now:
             from zoneinfo import ZoneInfo
             release = datetime.now(ZoneInfo("America/New_York"))
