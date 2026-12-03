@@ -1,63 +1,30 @@
-  voice s0: gemini gemini-3.8-flash-lite-tts (Charon)
-  voice s0: 110.2s
-  voice s1: gemini gemini-3.8-flash-lite-tts (Charon)
-  voice s1: 98.9s
-  voice s2: gemini gemini-3.8-flash-tts (Charon)
-  voice s2: 89.5s
-  voice s3: gemini gemini-3.8-flash-tts (Charon)
-  voice s3: 85.8s
-  voice s4: gemini gemini-3.8-flash-tts (Charon)
-  voice s4: 99.5s
-  voice s5: gemini gemini-3.1-flash-tts-preview (Charon)
-  voice s5: 96.2s
-  voice s6: gemini gemini-3.8-flash-tts (Charon)
-  voice s6: 70.2s
-  voice s7: gemini gemini-3.8-flash-tts (Charon)
-  voice s7: 82.4s
-  aligning captions (whisper)
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  captions aligned: 95% of script words matched the audio
-  captions aligned: 99% of script words matched the audio
-  captions aligned: 100% of script words matched the audio
-  captions aligned: 97% of script words matched the audio
-  captions aligned: 95% of script words matched the audio
-  captions aligned: 92% of script words matched the audio
-  captions aligned: 100% of script words matched the audio
-  captions aligned: 97% of script words matched the audio
-  person photos available: 8
-  visuals s0: 22 beats
-  visuals s1: 20 beats
-  visuals s2: 18 beats
-  visuals s3: 17 beats
-  visuals s4: 20 beats
-  visuals s5: 19 beats
-  visuals s6: 14 beats
-  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/f6/Curry_Ba...), waiting 10s
-  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/f6/Curry_Ba...), waiting 10s
-  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/f6/Curry_Ba...), waiting 10s
-  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Curry_Barker_2026_Century_City_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-  visuals s7: 16 beats
-[0;93m2026-12-03 16:08:27.243542438 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
-  0%|                                               | 0.00/179M [00:00<?, ?B/s]  6%|██▏                                    | 10.1M/179M [00:00<00:01, 101MB/s] 12%|████▊                                  | 22.2M/179M [00:00<00:01, 113MB/s] 19%|███████▍                               | 34.3M/179M [00:00<00:01, 116MB/s] 26%|██████████▏                            | 46.4M/179M [00:00<00:01, 118MB/s] 33%|████████████▊                          | 58.5M/179M [00:00<00:01, 119MB/s] 39%|██████████████▉                       | 70.4M/179M [00:00<00:01, 84.7MB/s] 46%|█████████████████▌                    | 82.7M/179M [00:00<00:01, 94.4MB/s] 53%|████████████████████▋                  | 94.8M/179M [00:00<00:00, 102MB/s] 60%|███████████████████████▉                | 107M/179M [00:01<00:00, 107MB/s] 67%|██████████████████████████▋             | 119M/179M [00:01<00:00, 111MB/s] 74%|█████████████████████████████▍          | 131M/179M [00:01<00:00, 115MB/s] 80%|████████████████████████████████▏       | 144M/179M [00:01<00:00, 117MB/s] 87%|██████████████████████████████████▊     | 156M/179M [00:01<00:00, 118MB/s] 94%|█████████████████████████████████████▌  | 168M/179M [00:01<00:00, 119MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.06TB/s]
+Researching: Inde Navarrette
 Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
   [gemini] quota hit, switching to key #2
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  Google Search grounding not available on this key. Using Wikipedia + news only.
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
   [gemini] fallback: gemini-3.6-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -66,6 +33,7 @@ Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-f
   }
 }
 
+  [gemini] quota hit, switching to key #2
   [gemini] fallback: gemini-3.5-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -86,26 +54,241 @@ Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-f
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.
-  [gemini] gemini-3-flash-preview ok (843 chars)
-  short 21-51s hook=41 Why This Filmmaker Said No to a Major Deal
-  short 325-363s hook=39 From $800 Budget to Hollywood Agent
-  short 543-579s hook=42 Why YouTube is the New Film School
-  short0: 39.2s
-  short1: 46.5s
-  short2: 44.8s
-  replacing post 6b116ab8cb788158dd42fc2b keeping its release time 2026-12-04 12:00:00-05:00
+  [gemini] gemini-3-flash-preview ok (5023 chars)
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.6-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.5-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.1-pro-preview-customtools: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to:
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.1-pro-preview: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.
+  [gemini] gemini-3-flash-preview ok (1074 chars)
+  hook  57 [The Question] First she was walking dogs, now she is Rogue; how did Inde Navarrette go Viral to Legend before you even noticed?
+  hook  54 [The Question] 5.2 million people watched Inde Navarrette on SNL, but how did she go Viral to Legend after walking dogs for you?
+  hook  52 [The Question] This $524 million box office receipt proves Inde Navarrette is Viral to Legend, but can you explain her eighteen-month career drought?
+Writing script
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] gemini-3.6-flash: network/timeout HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=480)
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.6-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.5-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.1-pro-preview-customtools: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to:
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.1-pro-preview: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.
+  [gemini] gemini-3-flash-preview ok (21732 chars)
+Review pass 1 (words=1665)
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.6-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.5-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.1-pro-preview-customtools: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to:
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.1-pro-preview: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.
+  [gemini] gemini-3-flash-preview ok (23412 chars)
+  [gemini] quota hit, switching to key #1
+  [gemini] gemini-3.8-flash: network/timeout HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=480)
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] quota hit, switching to key #2
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #1
+  [gemini] gemini-3.6-flash ok (1394 chars)
+  title  90 The Inde Navarrette Story: 13 Reasons Why to 2026  issues=['mobile', 'thumb-length']
+  title  90 Inde Navarrette Story: 7 Kids, 11 Schools, 1 Star  issues=['mobile', 'thumb-length']
+  title  88 How Inde Navarrette Survived Hollywood After 2023  issues=['mobile', 'thumb-length']
+Final words: 2335 sections: 8
+  voice s0: gemini gemini-3.8-flash-tts (Charon)
+  voice s0: 95.2s
+  voice s1: gemini gemini-3.8-flash-tts (Charon)
+  voice s1: 114.8s
+  voice s2: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s2: 147.3s
+  voice s3: gemini gemini-3.8-flash-tts (Charon)
+  voice s3: 104.9s
+  voice s4: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s4: 107.1s
+  voice s5: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s5: 90.3s
+  voice s6: gemini gemini-3.8-flash-tts (Charon)
+  voice s6: 92.2s
+  voice s7: gemini gemini-3.8-flash-tts (Charon)
+  voice s7: 84.3s
+  aligning captions (whisper)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  captions aligned: 92% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  rate limited (https://commons.wikimedia.org/w/api.php...), waiting 31s
+  person photos available: 8
+  visuals s0: 19 beats
+  visuals s1: 23 beats
+  visuals s2: 29 beats
+  visuals s3: 21 beats
+  visuals s4: 21 beats
+  visuals s5: 18 beats
+  visuals s6: 18 beats
+  visuals s7: 17 beats
+[0;93m2026-12-03 18:13:49.777607172 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]  6%|██▎                                    | 10.5M/179M [00:00<00:01, 105MB/s] 15%|█████▊                                 | 26.6M/179M [00:00<00:01, 138MB/s] 24%|█████████▎                             | 42.7M/179M [00:00<00:00, 149MB/s] 33%|████████████▊                          | 58.4M/179M [00:00<00:00, 152MB/s] 42%|████████████████▎                      | 74.7M/179M [00:00<00:00, 156MB/s] 51%|███████████████████▊                   | 91.0M/179M [00:00<00:00, 158MB/s] 60%|███████████████████████▉                | 107M/179M [00:00<00:00, 157MB/s] 69%|███████████████████████████▌            | 123M/179M [00:00<00:00, 158MB/s] 78%|███████████████████████████████         | 139M/179M [00:00<00:00, 159MB/s] 87%|██████████████████████████████████▋     | 155M/179M [00:01<00:00, 159MB/s] 96%|██████████████████████████████████████▏ | 171M/179M [00:01<00:00, 159MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.03TB/s]
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.6-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.5-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.1-pro-preview-customtools: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to:
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.1-pro-preview: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.
+  [gemini] gemini-3-flash-preview: network/timeout HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=480)
+  [gemini] gemini-3-flash-preview ok (848 chars)
+  short 0-45s hook=42 From Walking Dogs to Hosting SNL
+  short 357-400s hook=39 The Secret Struggle of a Netflix Star
+  short 563-595s hook=40 Inde Navarrette Joins the X-Men
+  short0: 53.2s
+  short1: 50.9s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  short2: 38.8s
   zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
 Uploading media to Zernio
-Zernio post: 6b1196e4b901cf184bd5f879
-  deleted old Zernio post 6b116ab8cb788158dd42fc2b 200 {"message":"Post deleted successfully"}
+Zernio post: 6b11b50f00889b43afb06757
   zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
 Uploading media to Zernio
-Zernio post: 6b11982f0733b987a58c7b91
+Zernio post: 6b11b654a311d19318e2e281
   zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
 Uploading media to Zernio
-Zernio post: 6b11996444278218ba020a13
+Zernio post: 6b11b78b9161bb3c4ab047fe
   zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
 Uploading media to Zernio
-Zernio post: 6b119a9ca8485e3e7bff23c7
-DONE The Curry Barker Story: How He Made a $500M Movie None
-result: success | Thu Dec  3 16:42:03 UTC 2026
+Zernio post: 6b11b8c3769bfbccc6985691
+DONE The Inde Navarrette Story: 13 Reasons Why to 2026 None
+result: success | Thu Dec  3 18:50:41 UTC 2026
