@@ -102,6 +102,9 @@ def main():
         from . import samples
         samples.run()
         raise SystemExit(0)
+    if cmd.startswith("STATUS"):
+        upload.status(a.topic.split()[-1])
+        raise SystemExit(0)
     if cmd.startswith("ACCOUNTS"):
         upload.youtube_account_id()
         raise SystemExit(0)
@@ -155,6 +158,7 @@ def main():
         release = release_time()
         post_id, url = upload.upload(str(video), str(thumb), s["title"], desc, s.get("tags", []),
                                      scheduled_for=release.isoformat(timespec="minutes"))
+        mark_topic(person, "scheduled", url or str(post_id))
         for i, (sh, f, t) in enumerate(short_files):
             when = short_slot(release)
             sdesc = (f"{sh['title']}\n\nFull documentary on the channel: {s['title']}\n"

@@ -93,7 +93,11 @@ def upload(video, thumb, title, description, tags, scheduled_for=None):
     url = None
     for _ in range(15 if scheduled_for else 60):  # wait for YouTube processing
         time.sleep(20)
-        g = requests.get(f"{API}/posts/{post_id}", headers=_h(), timeout=60)
+        try:
+            g = requests.get(f"{API}/posts/{post_id}", headers=_h(), timeout=60)
+        except requests.RequestException as e:  # the post exists already; a status check must never fail the run
+            print("  status check error (ignored):", str(e)[:120])
+            continue
         if g.status_code != 200:
             continue
         p = g.json().get("post", g.json())
@@ -116,3 +120,11 @@ def _tags(tags):
             out.append(t)
             total += len(t)
     return out
+
+
+def status(post_id):
+    g = requests.get(f"{API}/posts/{post_id}", headers=_h(), timeout=60)
+    p = g.json().get("post", g.json())
+    print("  status:", p.get("status"), "| scheduledFor:", p.get("scheduledFor"))
+    for x in p.get("platforms", []):
+        print("  platform:", x.get("platform"), x.get("status"), x.get("platformPostUrl"), x.get("errorMessage"))
