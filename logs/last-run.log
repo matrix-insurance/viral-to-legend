@@ -1,111 +1,3 @@
-  voice s0: gemini gemini-3.8-flash-tts (Charon)
-  voice s0: 99.7s
-  voice s1: gemini gemini-3.8-flash-lite-tts (Charon)
-  voice s1: 134.7s
-  voice s2: gemini gemini-3.8-flash-lite-tts (Charon)
-  voice s2: 86.9s
-  voice s3: gemini gemini-3.8-flash-lite-tts (Charon)
-  voice s3: 82.6s
-  voice s4: gemini gemini-3.8-flash-tts (Charon)
-  voice s4: 90.6s
-  voice s5: gemini gemini-3.8-flash-lite-tts (Charon)
-  voice s5: 82.6s
-  voice s6: gemini gemini-3.8-flash-lite-tts (Charon)
-  voice s6: 73.7s
-  voice s7: gemini gemini-3.8-flash-lite-tts (Charon)
-  voice s7: 77.9s
-  aligning captions (whisper)
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  person photos available: 8
-  download failed, next: HTTPSConnectionPool(host='cdn.pixabay.com', port=443): Read timed out. (read timeout=120)
-  pixabay error phone vibrating on table HTTPSConnectionPool(host='pixabay.com', port=443): Read timed out. (read timeout=40)
-  pixabay error time magazine cover HTTPSConnectionPool(host='pixabay.com', port=443): Read timed out. (read timeout=40)
-  pixabay error time magazine cover HTTPSConnectionPool(host='pixabay.com', port=443): Read timed out. (read timeout=40)
-  visuals s0: 20 beats
-  download failed, next: HTTPSConnectionPool(host='cdn.pixabay.com', port=443): Read timed out. (read timeout=120)
-  download failed, next: HTTPSConnectionPool(host='cdn.pixabay.com', port=443): Read timed out. (read timeout=120)
-  download failed, next: HTTPSConnectionPool(host='cdn.pixabay.com', port=443): Read timed out. (read timeout=120)
-  visuals s1: 26 beats
-  visuals s2: 17 beats
-  visuals s3: 16 beats
-  visuals s4: 18 beats
-  visuals s5: 16 beats
-  visuals s6: 15 beats
-  visuals s7: 15 beats
-  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/f6/Curry_Ba...), waiting 10s
-  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/f6/Curry_Ba...), waiting 10s
-  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/f6/Curry_Ba...), waiting 10s
-  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Curry_Barker_2026_Century_City_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-[0;93m2026-12-03 12:04:07.214463756 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
-  0%|                                               | 0.00/179M [00:00<?, ?B/s]  5%|█▊                                    | 8.36M/179M [00:00<00:02, 83.6MB/s] 14%|█████▎                                 | 24.1M/179M [00:00<00:01, 127MB/s] 22%|████████▋                              | 39.7M/179M [00:00<00:00, 140MB/s] 31%|███████████▉                           | 54.7M/179M [00:00<00:00, 144MB/s] 39%|███████████████▎                       | 70.4M/179M [00:00<00:00, 149MB/s] 48%|██████████████████▊                    | 86.1M/179M [00:00<00:00, 152MB/s] 57%|██████████████████████▋                 | 101M/179M [00:00<00:00, 135MB/s] 64%|█████████████████████████▊              | 115M/179M [00:00<00:00, 126MB/s] 73%|█████████████████████████████▏          | 131M/179M [00:00<00:00, 134MB/s] 82%|████████████████████████████████▋       | 146M/179M [00:01<00:00, 140MB/s] 91%|████████████████████████████████████▏   | 162M/179M [00:01<00:00, 145MB/s]100%|███████████████████████████████████████▉| 178M/179M [00:01<00:00, 151MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.31TB/s]
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] quota hit, switching to key #2
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.6-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.5-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] quota hit, switching to key #1
-  [gemini] quota hit, switching to key #2
-  [gemini] fallback: gemini-3.1-pro-preview-customtools: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to:
-  [gemini] quota hit, switching to key #1
-  [gemini] quota hit, switching to key #2
-  [gemini] fallback: gemini-3.1-pro-preview: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.
-  [gemini] gemini-3-flash-preview ok (835 chars)
-  short 0-45s hook=41 The Barista Who Said No to Hollywood
-  short 75-99s hook=39 From C-Student to Half Billion Dollar Empire
-  short 322-364s hook=41 The $800 Movie No One Wanted
-  short0: 53.3s
-   gemini-3.1-flash-tts-preview: suspicious pace 110 wpm
-  short1: 31.0s
-   gemini-3.1-flash-tts-preview: suspicious pace 107 wpm
-   gemini-3.8-flash-lite-tts: suspicious pace 22 wpm
-  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 22 wpm
-  short2: 50.1s
-Uploading media to Zernio
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/viral-to-legend/viral-to-legend/vtl/main.py", line 199, in <module>
-    main()
-  File "/home/runner/work/viral-to-legend/viral-to-legend/vtl/main.py", line 153, in main
-    post_id, url = upload.upload(str(video), str(thumb), s["title"], desc, s.get("tags", []),
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/viral-to-legend/viral-to-legend/vtl/upload.py", line 77, in upload
-    raise RuntimeError(f"Zernio post failed: {r.status_code} {r.text[:500]}")
-RuntimeError: Zernio post failed: 404 {"error":"One or more accounts do not belong to this user: 6b1085134a275338d2dfe9b1. No account with this ID exists: it was deleted, or reconnected under a new ID. Refresh your account IDs from GET /v1/accounts.","code":"account_not_found"}
-result: failure | Thu Dec  3 12:22:49 UTC 2026
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+  ZERNIO_YOUTUBE_ACCOUNT_ID 6b1085134a275338d2dfe9b1 is not in this API key's accounts; matching by channel name
+result: success | Thu Dec  3 12:38:12 UTC 2026
