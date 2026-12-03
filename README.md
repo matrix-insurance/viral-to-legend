@@ -16,7 +16,7 @@ Sirf **abhi trending** personalities par 12–20 minute ki cinematic, motivation
 - `output/<date>-<person>/REVIEW.md`: title, release time, description, poori script
 - `research.md`: har fact ka source tag. **VERIFY** list wali koi baat video mein nahi honi chahiye.
 - Video download: Actions run > Artifacts > `video` (14 din)
-- Pasand nahi? Release time se pehle YouTube Studio mein delete kar dein.
+- Video release time tak Zernio dashboard (Scheduled posts) mein rehti hai, YouTube par tab hi jati hai. Pasand nahi? Release se pehle Zernio mein delete kar dein.
 
 ## Secrets (Settings > Secrets and variables > Actions > New repository secret)
 | Secret | Kahan se |
