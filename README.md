@@ -38,3 +38,6 @@ Zernio mein YouTube channel **Viral to Legend** connect hona chahiye (naam mein 
 - B-roll Pixabay (free commercial use), music `assets/music` (original, generated).
 - Match footage, movie clips, TV ya doosre YouTubers ki videos use nahi hoti.
 - 18 saal se kam umar walon par sirf career-only story.
+
+## Captions
+Har section ki awaaz alag se Whisper (small.en) se suni jaati hai aur script ke apne words un timings par lagte hain, is liye captions awaaz se aage peeche nahi hote. Captions band karne hon to Settings > Secrets and variables > Actions > **Variables** > `CAPTIONS` = `off`.

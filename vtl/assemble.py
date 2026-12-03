@@ -1,5 +1,6 @@
 """Plans visual beats against the narration, renders them, burns captions, mixes music."""
 import math
+import os
 import random
 import subprocess
 from pathlib import Path
@@ -149,7 +150,8 @@ def build(script, work: Path, narration: Path, words, out_mp4: Path):
     else:
         parts.append("[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]")
     afilter = ";".join(parts)
-    cmd += ["-filter_complex", f"[0:v]ass={ass}[v];{afilter}", "-map", "[v]", "-map", "[a]",
+    vfilt = f"[0:v]ass={ass}[v]" if os.environ.get("CAPTIONS", "on").lower() != "off" else "[0:v]null[v]"
+    cmd += ["-filter_complex", f"{vfilt};{afilter}", "-map", "[v]", "-map", "[a]",
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(out_mp4)]
     subprocess.run(cmd, check=True)

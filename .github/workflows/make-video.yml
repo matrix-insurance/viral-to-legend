@@ -58,6 +58,7 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           VOICE: ${{ vars.VOICE || 'en-US-AndrewMultilingualNeural' }}
           GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Charon' }}
+          CAPTIONS: ${{ vars.CAPTIONS || 'on' }}
           TTS_ENGINE: ${{ vars.TTS_ENGINE || 'gemini' }}
           UPLOAD: ${{ github.event_name != 'workflow_dispatch' && 'true' || inputs.upload }}
         run: |
