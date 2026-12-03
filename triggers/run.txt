@@ -1,1 +1,2 @@
-# First line = optional person name (or TREND / SAMPLES / DIAGNOSE / ACCOUNTS / STATUS <post id>). Edit and commit this file to start a run.
+Curry Barker | replace 6b116ab8cb788158dd42fc2b
+# First line = optional person name (or TREND / SAMPLES / DIAGNOSE / ACCOUNTS / STATUS <post id>). "Name | replace <post id>" re-renders and replaces a scheduled post.

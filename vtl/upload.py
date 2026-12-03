@@ -128,3 +128,16 @@ def status(post_id):
     print("  status:", p.get("status"), "| scheduledFor:", p.get("scheduledFor"))
     for x in p.get("platforms", []):
         print("  platform:", x.get("platform"), x.get("status"), x.get("platformPostUrl"), x.get("errorMessage"))
+
+
+def get_post(post_id):
+    g = requests.get(f"{API}/posts/{post_id}", headers=_h(), timeout=60)
+    g.raise_for_status()
+    return g.json().get("post", g.json())
+
+
+def delete_post(post_id):
+    """Delete a draft/scheduled Zernio post (used only when it is being replaced by a new render)."""
+    r = requests.delete(f"{API}/posts/{post_id}", headers=_h(), timeout=60)
+    print("  deleted old Zernio post", post_id, r.status_code, r.text[:200])
+    r.raise_for_status()

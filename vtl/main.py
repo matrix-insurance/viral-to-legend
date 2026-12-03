@@ -112,8 +112,16 @@ def main():
         scriptmod.diagnose()
         raise SystemExit(0)
 
+    replace_id = None
+    if "|" in a.topic:  # "Person Name | replace <zernio post id>": re-render and take over that post's slot
+        a.topic, extra = a.topic.split("|", 1)
+        m = re.search(r"replace\s+([0-9a-f]{24})", extra)
+        replace_id = m.group(1) if m else None
     if a.topic.strip():
         person, angle, why = a.topic.strip(), "motivational", ""
+        for r in trends.read_topics():
+            if r["title"].strip().lower() == person.lower():
+                angle, why = r.get("angle") or angle, r.get("why", "")
     else:
         row = next_topic()
         person, angle, why = row["title"].strip(), row.get("angle") or "motivational", row.get("why", "")
@@ -155,10 +163,22 @@ def main():
     post_id, url, release = None, None, None
     short_urls = []
     if not a.no_upload and os.environ.get("UPLOAD", "true").lower() == "true":
-        release = release_time()
+        release = None
+        if replace_id:
+            from zoneinfo import ZoneInfo
+            old = upload.get_post(replace_id)
+            if old.get("status") in ("published", "publishing"):
+                raise SystemExit(f"Old post {replace_id} is already {old.get('status')}; not replacing it.")
+            when = old.get("scheduledFor")
+            if when:
+                release = datetime.fromisoformat(when.replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York"))
+                print("  replacing post", replace_id, "keeping its release time", release)
+        release = release or release_time()
         post_id, url = upload.upload(str(video), str(thumb), s["title"], desc, s.get("tags", []),
                                      scheduled_for=release.isoformat(timespec="minutes"))
         mark_topic(person, "scheduled", url or str(post_id))
+        if replace_id:
+            upload.delete_post(replace_id)
         for i, (sh, f, t) in enumerate(short_files):
             when = short_slot(release)
             sdesc = (f"{sh['title']}\n\nFull documentary on the channel: {s['title']}\n"
