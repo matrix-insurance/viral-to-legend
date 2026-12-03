@@ -102,6 +102,9 @@ def main():
         from . import samples
         samples.run()
         raise SystemExit(0)
+    if cmd.startswith("ACCOUNTS"):
+        upload.youtube_account_id()
+        raise SystemExit(0)
     if cmd.startswith("DIAGNOSE"):
         scriptmod.diagnose()
         raise SystemExit(0)

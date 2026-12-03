@@ -16,22 +16,34 @@ def _h(json_body=True):
     return h
 
 
-def youtube_account_id():
-    forced = config.env("ZERNIO_YOUTUBE_ACCOUNT_ID", required=False)
-    if forced:
-        return forced
+def list_accounts():
     r = requests.get(f"{API}/accounts", headers=_h(), timeout=60)
     r.raise_for_status()
     data = r.json()
     accounts = data.get("accounts", data) if isinstance(data, dict) else data
+    for a in accounts:
+        print(f"  zernio account: {a.get('platform')} | {a.get('displayName') or a.get('username') or a.get('name')} "
+              f"| id={a.get('_id') or a.get('id')}")
+    return accounts
+
+
+def youtube_account_id():
+    accounts = list_accounts()
     yt = [a for a in accounts if a.get("platform") == "youtube"]
+    ids = {a.get("_id") or a.get("id") for a in yt}
+    forced = config.env("ZERNIO_YOUTUBE_ACCOUNT_ID", required=False)
+    if forced and forced in ids:
+        return forced
+    if forced:
+        print(f"  ZERNIO_YOUTUBE_ACCOUNT_ID {forced} is not in this API key's accounts; matching by channel name")
     if not yt:
-        raise SystemExit("No YouTube channel connected in Zernio. Connect it in the Zernio dashboard first.")
+        raise SystemExit("No YouTube channel is connected to the Zernio account of this ZERNIO_API_KEY.")
     for a in yt:
         name = (a.get("displayName") or a.get("username") or a.get("name") or "").lower()
         if any(h in name for h in config.CHANNEL_HINTS):
             return a.get("_id") or a.get("id")
-    return yt[0].get("_id") or yt[0].get("id")
+    names = [a.get("displayName") or a.get("username") for a in yt]
+    raise SystemExit(f"No 'Viral to Legend' YouTube channel in this Zernio account (found: {names}).")
 
 
 def _put(path, content_type):
