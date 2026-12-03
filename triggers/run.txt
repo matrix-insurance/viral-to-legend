@@ -1,2 +1,2 @@
-RESCHEDULE 6b1196e4b901cf184bd5f879=now 6b11982f0733b987a58c7b91=now 6b11996444278218ba020a13=now 6b119a9ca8485e3e7bff23c7=now 6b11b654a311d19318e2e281=2026-12-04T17:00 6b11b78b9161bb3c4ab047fe=2026-12-05T09:00 6b11b8c3769bfbccc6985691=2026-12-05T17:00
-# First line = optional person name (or TREND / SAMPLES / DIAGNOSE / ACCOUNTS / STATUS <id> / RESCHEDULE id=now|YYYY-MM-DDTHH:MM ...). Options: "Name | replace [post id] | now | date YYYY-MM-DD".
+POSTS
+# commands: Person name | TREND | SAMPLES | DIAGNOSE | ACCOUNTS | STATUS <id> | POSTS [text] | RESCHEDULE id=now|YYYY-MM-DDTHH:MM ... Options: "Name | replace [post id] | now | date YYYY-MM-DD".

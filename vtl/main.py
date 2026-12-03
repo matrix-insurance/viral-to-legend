@@ -112,6 +112,9 @@ def main():
                 bad += 1
                 print("  reschedule failed:", pid, str(e)[:200])
         raise SystemExit(1 if bad else 0)
+    if cmd.startswith("POSTS"):
+        upload.list_posts(a.topic[5:].strip())
+        raise SystemExit(0)
     if cmd.startswith("STATUS"):
         upload.status(a.topic.split()[-1])
         raise SystemExit(0)

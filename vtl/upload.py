@@ -176,3 +176,22 @@ def reschedule(post_id, when):
     print("  reschedule", post_id, "->", when, r.status_code, r.text[:300])
     r.raise_for_status()
     status(post_id)
+
+
+def list_posts(term=""):
+    for page in range(1, 4):
+        r = requests.get(f"{API}/posts", headers=_h(), params={"page": page, "limit": 50}, timeout=60)
+        if r.status_code != 200:
+            print("  list failed", r.status_code, r.text[:200])
+            break
+        data = r.json()
+        posts = data.get("posts", data) if isinstance(data, dict) else data
+        if not posts:
+            break
+        import json as _j
+        for p in posts:
+            if term and term.lower() not in _j.dumps(p).lower():
+                continue
+            urls = [x.get("platformPostUrl") for x in p.get("platforms", [])]
+            print(f"  post {p.get('_id')} | {p.get('status')} | {p.get('scheduledFor')} | {p.get('publishedAt')} | "
+                  f"{(p.get('content') or '')[:60]!r} | {urls}")
