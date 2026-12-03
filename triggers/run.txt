@@ -1,2 +1,2 @@
-Curry Barker | replace 6b116ab8cb788158dd42fc2b
-# First line = optional person name (or TREND / SAMPLES / DIAGNOSE / ACCOUNTS / STATUS <post id>). "Name | replace <post id>" re-renders and replaces a scheduled post.
+Curry Barker | replace 6b116ab8cb788158dd42fc2b | now
+# First line = optional person name (or TREND / SAMPLES / DIAGNOSE / ACCOUNTS / STATUS <post id>). "Name | replace [post id] | now" re-renders, replaces older scheduled posts about that person, and publishes immediately.

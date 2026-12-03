@@ -112,11 +112,13 @@ def main():
         scriptmod.diagnose()
         raise SystemExit(0)
 
-    replace_id = None
-    if "|" in a.topic:  # "Person Name | replace <zernio post id>": re-render and take over that post's slot
+    replace_id, replace_all, now = None, False, False
+    if "|" in a.topic:  # "Person Name | replace [post id] | now"
         a.topic, extra = a.topic.split("|", 1)
         m = re.search(r"replace\s+([0-9a-f]{24})", extra)
         replace_id = m.group(1) if m else None
+        replace_all = "replace" in extra.lower()
+        now = bool(re.search(r"\bnow\b", extra.lower()))
     if a.topic.strip():
         person, angle, why = a.topic.strip(), "motivational", ""
         for r in trends.read_topics():
@@ -164,32 +166,43 @@ def main():
     short_urls = []
     if not a.no_upload and os.environ.get("UPLOAD", "true").lower() == "true":
         release = None
-        if replace_id:
+        if replace_id and not now:
             from zoneinfo import ZoneInfo
-            old = upload.get_post(replace_id)
+            try:
+                old = upload.get_post(replace_id)
+            except Exception as e:
+                print("  old post not found (already replaced?):", str(e)[:120])
+                old = {}
             if old.get("status") in ("published", "publishing"):
                 raise SystemExit(f"Old post {replace_id} is already {old.get('status')}; not replacing it.")
             when = old.get("scheduledFor")
             if when:
                 release = datetime.fromisoformat(when.replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York"))
                 print("  replacing post", replace_id, "keeping its release time", release)
+        if now:
+            from zoneinfo import ZoneInfo
+            release = datetime.now(ZoneInfo("America/New_York"))
         release = release or release_time()
         post_id, url = upload.upload(str(video), str(thumb), s["title"], desc, s.get("tags", []),
-                                     scheduled_for=release.isoformat(timespec="minutes"))
-        mark_topic(person, "scheduled", url or str(post_id))
-        if replace_id:
-            upload.delete_post(replace_id)
+                                     scheduled_for=None if now else release.isoformat(timespec="minutes"))
+        mark_topic(person, "published" if now else "scheduled", url or str(post_id))
+        if replace_all:
+            for old_id in set(([replace_id] if replace_id else []) + upload.pending_posts_about(person, keep={post_id})):
+                try:
+                    upload.delete_post(old_id)
+                except Exception as e:
+                    print("  could not delete old post", old_id, str(e)[:120])
         for i, (sh, f, t) in enumerate(short_files):
-            when = short_slot(release)
+            when = None if now else short_slot(release)
             sdesc = (f"{sh['title']}\n\nFull documentary on the channel: {s['title']}\n"
                      f"#shorts #{re.sub(r'[^A-Za-z0-9]', '', person)} #motivation")
             try:
-                spid, surl = upload.upload(str(f), str(t), sh["title"][:92] + " #shorts", sdesc,
-                                           s.get("tags", [])[:8], scheduled_for=when.isoformat(timespec="minutes"))
-                short_urls.append((sh["title"], when, surl or spid))
+                spid, surl = upload.upload(str(f), str(t), sh["title"][:92] + " #shorts", sdesc, s.get("tags", [])[:8],
+                                           scheduled_for=when.isoformat(timespec="minutes") if when else None)
+                short_urls.append((sh["title"], when or release, surl or spid))
             except Exception as e:
                 print("  short upload failed:", e)
-        mark_topic(person, "scheduled", url or str(post_id))
+        mark_topic(person, "published" if now else "scheduled", url or str(post_id))
     else:
         mark_topic(person, "rendered", "")
     for i, (sh, f, t) in enumerate(short_files):

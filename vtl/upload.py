@@ -141,3 +141,24 @@ def delete_post(post_id):
     r = requests.delete(f"{API}/posts/{post_id}", headers=_h(), timeout=60)
     print("  deleted old Zernio post", post_id, r.status_code, r.text[:200])
     r.raise_for_status()
+
+
+def pending_posts_about(person, keep=()):
+    """Scheduled/draft Zernio posts that mention this person (older renders to replace)."""
+    import json as _j
+    out = []
+    for page in range(1, 4):
+        r = requests.get(f"{API}/posts", headers=_h(), params={"page": page, "limit": 50}, timeout=60)
+        if r.status_code != 200:
+            break
+        data = r.json()
+        posts = data.get("posts", data) if isinstance(data, dict) else data
+        if not posts:
+            break
+        for p in posts:
+            pid = p.get("_id") or p.get("id")
+            if pid in keep or p.get("status") not in ("scheduled", "draft", "failed"):
+                continue
+            if person.lower() in _j.dumps(p).lower():
+                out.append(pid)
+    return out
