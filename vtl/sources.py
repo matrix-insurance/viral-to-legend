@@ -66,14 +66,52 @@ def google_trends(geo):
     return out
 
 
-def google_news(query, days=10, limit=15):
-    """Recent headlines about a query: title, outlet, date, link."""
-    url = f"https://news.google.com/rss/search?q={quote(query)}+when:{days}d&hl=en-US&gl=US&ceid=US:en"
+def _bing_news(query, days, limit):
+    """Fallback when Google News rate-limits the runner."""
     try:
-        root = ET.fromstring(_get(url).content)
+        root = ET.fromstring(_get(f"https://www.bing.com/news/search?q={quote(query)}&format=rss&qft=sortbydate%3d%221%22",
+                                  headers={"User-Agent": "Mozilla/5.0"}).content)
     except Exception as e:
-        print("  news rss failed", query, e)
+        print("  bing news failed", query, e)
         return []
+    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+    out = []
+    for it in root.iter("item"):
+        try:
+            dt = parsedate_to_datetime(it.findtext("pubDate", ""))
+        except Exception:
+            continue
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        if dt < cutoff:
+            continue
+        src = ""
+        for child in it:
+            if child.tag.endswith("Source"):
+                src = child.text or ""
+        link = it.findtext("link", "")
+        src = src or re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", link)
+        out.append({"title": html.unescape(it.findtext("title", "")), "source": src,
+                    "date": dt.strftime("%Y-%m-%d"), "link": link})
+        if len(out) >= limit:
+            break
+    return out
+
+
+def google_news(query, days=10, limit=15):
+    """Recent headlines about a query: title, outlet, date, link (Google News, Bing News as fallback)."""
+    import time
+    url = f"https://news.google.com/rss/search?q={quote(query)}+when:{days}d&hl=en-US&gl=US&ceid=US:en"
+    root = None
+    for wait in (0, 20):
+        time.sleep(wait)
+        try:
+            root = ET.fromstring(_get(url, headers={"User-Agent": "Mozilla/5.0"}).content)
+            break
+        except Exception as e:
+            print("  news rss failed", query, e)
+    if root is None:
+        return _bing_news(query, days, limit)
     out = []
     for it in root.iter("item"):
         src = it.find("source")

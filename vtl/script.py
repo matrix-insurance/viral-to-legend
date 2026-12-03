@@ -100,7 +100,15 @@ def _json(text):
     text = re.sub(r"^```(?:json)?|```$", "", text, flags=re.M).strip()
     start = text.find("{")
     end = text.rfind("}")
-    return json.loads(text[start:end + 1])
+    try:
+        return json.loads(text[start:end + 1])
+    except json.JSONDecodeError as e:
+        print("  JSON needed repair:", str(e)[:80])
+        from json_repair import repair_json
+        fixed = repair_json(text[start:] if start >= 0 else text, return_objects=True)
+        if not isinstance(fixed, dict) or not fixed:
+            raise
+        return fixed
 
 
 RESEARCH_PROMPT = """You are the lead biography researcher for "Viral to Legend", a YouTube channel of cinematic,
@@ -241,8 +249,21 @@ def make_script(person, today, angle="motivational", why=""):
     wiki_text, wiki_url, news_lines, src, wiki_title = gather(person)
     if len(wiki_text) < 1500 and not news_lines:
         raise SystemExit(f"Not enough verified source material for {person}. Skipping.")
+    rcache = config.ROOT / "cache" / (re.sub(r"[^a-z0-9]+", "-", person.lower()).strip("-")[:60] + "-research.md")
+    rcache.parent.mkdir(exist_ok=True)
     base = dict(today=today, person=person, why=why or "see news", wiki=wiki_text[:45000] or "(no article)",
                 wiki_url=wiki_url or "n/a", news=news_lines or "(none)", minor_note=minor_note)
+    if rcache.exists():
+        research, grounded = rcache.read_text(), []
+        print("  using cached research brief")
+    else:
+        research, grounded = _research(base)
+        rcache.write_text(research)
+    hook_note = ""
+    return _write(person, today, angle, research, grounded, src, wiki_title, minor, minor_note, hook_note)
+
+
+def _research(base):
     try:
         research, grounded = generate(RESEARCH_PROMPT.format(
             search_note=", plus Google Search results from reputable outlets; tag those [S: outlet]", **base),
@@ -251,7 +272,10 @@ def make_script(person, today, angle="motivational", why=""):
         print("  Google Search grounding not available on this key. Using Wikipedia + news only.")
         research, grounded = generate(RESEARCH_PROMPT.format(search_note="", **base), temperature=0.3)
         grounded = []
-    hook_note = ""
+    return research, grounded
+
+
+def _write(person, today, angle, research, grounded, src, wiki_title, minor, minor_note, hook_note):
     try:
         from . import package
         hooks = package.best_hooks(person, research)

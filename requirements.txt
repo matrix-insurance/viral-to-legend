@@ -4,3 +4,4 @@ pillow>=10.0
 numpy>=1.26
 faster-whisper>=1.0
 rembg[cpu]>=2.0.50
+json-repair>=0.30
