@@ -52,7 +52,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
-          ZERNIO_YOUTUBE_ACCOUNT_ID: ${{ vars.ZERNIO_YOUTUBE_ACCOUNT_ID }}
+          ZERNIO_YOUTUBE_ACCOUNT_ID: ${{ vars.ZERNIO_YOUTUBE_ACCOUNT_ID || '6b1085134a275338d2dfe9b1' }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           VOICE: ${{ vars.VOICE || 'en-US-AndrewMultilingualNeural' }}
           GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Charon' }}
