@@ -84,6 +84,7 @@ def upload(video, thumb, title, description, tags, scheduled_for=None):
         body["platforms"][0]["platformSpecificData"]["visibility"] = "public"
     else:
         body["publishNow"] = True
+        body["platforms"][0]["platformSpecificData"]["visibility"] = os.environ.get("YT_VISIBILITY", "public")
     r = requests.post(f"{API}/posts", headers=_h(), json=body, timeout=120)
     if r.status_code >= 300:
         raise RuntimeError(f"Zernio post failed: {r.status_code} {r.text[:500]}")
@@ -193,5 +194,10 @@ def list_posts(term=""):
             if term and term.lower() not in _j.dumps(p).lower():
                 continue
             urls = [x.get("platformPostUrl") for x in p.get("platforms", [])]
+            vis = [(x.get("platformSpecificData") or {}).get("visibility") for x in p.get("platforms", [])]
+            for u in urls:
+                if u:
+                    o = requests.get("https://www.youtube.com/oembed", params={"url": u, "format": "json"}, timeout=30)
+                    vis.append(f"oembed={o.status_code}")
             print(f"  post {p.get('_id')} | {p.get('status')} | {p.get('scheduledFor')} | {p.get('publishedAt')} | "
-                  f"{(p.get('content') or '')[:60]!r} | {urls}")
+                  f"{(p.get('content') or '')[:40]!r} | {urls} | {vis}")
