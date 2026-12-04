@@ -111,12 +111,48 @@ def run():
         verify = min(100, len(outlets) * 12 + (30 if wiki_title else 0))
         score = round(0.30 * spike + 0.20 * recency + 0.20 * arc + 0.15 * low_comp + 0.15 * verify)
         scored.append(dict(p, name=name, wiki=wiki_title, views=views, traffic=traffic, outlets=outlets,
-                           news=news[:5], competition=_level(comp), competition_n=comp, score=score))
+                           news=news[:6], competition=_level(comp), competition_n=comp, score=score))
+    scored = _explain(scored)
     scored.sort(key=lambda x: -x["score"])
     top = scored[:10]
     _report(today, top)
     _queue(today, top)
     return top
+
+
+WHY_PROMPT = """For each person below you get their news headlines from the last 7 days.
+Say WHY they are trending, using ONLY these headlines. Return ONLY JSON:
+{{"people": [{{"name": "...", "why": "one factual line from the headlines, with the date",
+  "event": "few words", "angle": "motivational|tribute|comeback|breakout",
+  "skip": true/false, "skip_reason": "..."}}]}}
+angle "tribute" ONLY if a headline clearly says the person died.
+skip = true if the headlines do not explain the trend, or the news is a crime, arrest, trial, abuse, scandal,
+politics, or a death by violence/accident/suicide.
+
+{people}"""
+
+
+def _explain(scored):
+    """Replace 'unclear' trend reasons with reasons read from each person's own recent headlines."""
+    if not scored:
+        return scored
+    block = "\n\n".join(f"{p['name']}:\n" + "\n".join(f"- {n['source']} ({n['date']}): {n['title']}"
+                                                         for n in p["news"]) for p in scored)
+    try:
+        raw, _ = generate(WHY_PROMPT.format(people=block), json_mode=True, temperature=0.2)
+        info = {x["name"].lower(): x for x in _json(raw).get("people", [])}
+    except Exception as e:
+        print("  why-step failed, dropping unexplained people:", e)
+        info = {}
+    out = []
+    for p in scored:
+        x = info.get(p["name"].lower())
+        if not x or x.get("skip") or "unclear" in x.get("why", "").lower():
+            print(f"  skip {p['name']}: {(x or {}).get('skip_reason', 'trend reason not found in headlines')}")
+            continue
+        p.update(why=x["why"], event=x.get("event", p.get("event", "")), angle=x.get("angle", p.get("angle")))
+        out.append(p)
+    return out
 
 
 def _report(today, top):
