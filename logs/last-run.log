@@ -1,11 +1,14 @@
-  post 6b11b8c3769bfbccc6985691 | scheduled | 2026-12-05T22:00:00.000Z | None | 'Inde Navarrette Joins the X-Men\n\nFull documentary on the cha' | [None]
-  post 6b11b78b9161bb3c4ab047fe | scheduled | 2026-12-05T14:00:00.000Z | None | 'The Secret Struggle of a Netflix Star\n\nFull documentary on t' | [None]
-  post 6b11b654a311d19318e2e281 | scheduled | 2026-12-04T22:00:00.000Z | None | 'From Walking Dogs to Hosting SNL\n\nFull documentary on the ch' | [None]
-  post 6b11b50f00889b43afb06757 | scheduled | 2026-12-04T17:00:00.000Z | None | 'Discover the complete Inde Navarrette story and how she over' | [None]
-  post 6b11a47c233e903fab64fc9d | published | 2026-12-03T17:18:52.291Z | None | 'Why Curry Barker Bet on Himself\n\nFull documentary on the cha' | ['https://www.youtube.com/watch?v=daeWzWKy3Wg']
-  post 6b11a45ab830dee6e7310d10 | published | 2026-12-03T17:18:18.138Z | None | 'How an $800 Movie Beat Hollywood\n\nFull documentary on the ch' | ['https://www.youtube.com/watch?v=n4NtvUzy87M']
-  post 6b11a438d86852dfde5bdb3a | published | 2026-12-03T17:17:44.818Z | None | 'The Barista Who Turned Down Hollywood\n\nFull documentary on t' | ['https://www.youtube.com/watch?v=yHQwPN6Q9ao']
-  post 6b11a3ef233e903fab64fb65 | published | 2026-12-03T17:16:31.879Z | None | 'Discover the complete Curry Barker story and how he became a' | ['https://www.youtube.com/watch?v=4VsxmMl_eNk']
-  post 6b1196e4b901cf184bd5f879 | published | 2026-12-03T17:03:23.176Z | None | 'Discover the complete Curry Barker story and how he became a' | ['https://www.youtube.com/watch?v=37elhPr3jxU']
-  post 6b11982f0733b987a58c7b91 | published | 2026-12-03T16:32:44.501Z | None | 'Why This Filmmaker Said No to a Major Deal\n\nFull documentary' | ['https://www.youtube.com/watch?v=k44m_T2VxLc']
-result: success | Thu Dec  3 19:51:46 UTC 2026
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #2
+  [gemini] gemini-3.7-flash ok (4538 chars)
+  trends: 13 candidates from Gemini
+  rate limited (https://en.wikipedia.org/w/api.php...), waiting 25s
+  trends report: trends-2026-12-04.md
+  queued: ['Michael Caine', 'Warren Buffett']
+result: success | Fri Dec  4 07:18:06 UTC 2026
