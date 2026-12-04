@@ -1,145 +1,8 @@
-Researching: Michael Caine
 Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] quota hit, switching to key #2
-  [gemini] quota hit, switching to key #1
-  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
-  [gemini] quota hit, switching to key #2
-  [gemini] quota hit, switching to key #1
-  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
-  Google Search grounding not available on this key. Using Wikipedia + news only.
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] gemini-3.6-flash ok (11238 chars)
-  [gemini] gemini-3.8-flash ok (1132 chars)
-  hook  73 [The Question] You probably think one breakthrough secures your future, but Michael Caine lost his contract right after 1964—what did he do next?
-  hook  71 [The Question] Before you knew Michael Caine as an Oscar winner, his entire career was born inside a 1954 telephone booth—how did it happen?
-  hook  57 [The Question] If you feel like giving up, Michael Caine spent nine brutal years facing rejection before his breakout—how did he keep going?
-Writing script
-  [gemini] gemini-3.8-flash ok (26682 chars)
-Review pass 1 (words=2115)
-  [gemini] gemini-3.8-flash ok (31550 chars)
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] gemini-3.6-flash ok (1448 chars)
-  title  90 The Michael Caine Story: From 1964 Firing to Hollywood Icon  issues=['mobile', 'thumb-length']
-  title  90 Michael Caine Biography: Sacked in 1964 Before Reaching Fame  issues=['mobile', 'thumb-length']
-  title  90 Michael Caine Story: The 1964 Rejection That Made a Legend  issues=['mobile', 'thumb-length']
-Final words: 2124 sections: 10
-  voice s0: gemini gemini-3.8-flash-tts (Charon)
-  voice s0: 65.1s
-  voice s1: gemini gemini-3.8-flash-tts (Charon)
-  voice s1: 98.7s
-  voice s2: gemini gemini-3.8-flash-tts (Charon)
-  voice s2: 92.3s
-  voice s3: gemini gemini-3.8-flash-tts (Charon)
-  voice s3: 90.7s
-  voice s4: gemini gemini-3.8-flash-tts (Charon)
-  voice s4: 79.7s
-  voice s5: gemini gemini-3.8-flash-tts (Charon)
-  voice s5: 76.4s
-  voice s6: gemini gemini-3.8-flash-tts (Charon)
-  voice s6: 82.7s
-  voice s7: gemini gemini-3.8-flash-tts (Charon)
-  voice s7: 76.6s
-  voice s8: gemini gemini-3.8-flash-tts (Charon)
-  voice s8: 82.1s
-  voice s9: gemini gemini-3.8-flash-tts (Charon)
-  voice s9: 99.9s
-  aligning captions (whisper)
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  captions aligned: 94% of script words matched the audio
-  captions aligned: 96% of script words matched the audio
-  captions aligned: 98% of script words matched the audio
-  captions aligned: 98% of script words matched the audio
-  captions aligned: 92% of script words matched the audio
-  captions aligned: 96% of script words matched the audio
-  captions aligned: 95% of script words matched the audio
-  captions aligned: 97% of script words matched the audio
-  captions aligned: 93% of script words matched the audio
-  captions aligned: 94% of script words matched the audio
-  person photos available: 8
-  visuals s0: 13 beats
-  visuals s1: 19 beats
-  visuals s2: 18 beats
-  visuals s3: 18 beats
-  visuals s4: 16 beats
-  visuals s5: 15 beats
-  visuals s6: 16 beats
-  visuals s7: 15 beats
-  visuals s8: 16 beats
-  visuals s9: 20 beats
-[0;93m2026-12-04 09:25:52.911128199 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
-  0%|                                               | 0.00/179M [00:00<?, ?B/s]  6%|██▎                                    | 10.7M/179M [00:00<00:01, 100MB/s] 12%|████▍                                 | 20.8M/179M [00:00<00:01, 92.3MB/s] 18%|███████                                | 32.5M/179M [00:00<00:01, 103MB/s] 25%|█████████▋                             | 44.5M/179M [00:00<00:01, 109MB/s] 32%|████████████▎                          | 56.4M/179M [00:00<00:01, 113MB/s] 38%|██████████████▉                        | 68.4M/179M [00:00<00:00, 115MB/s] 45%|█████████████████▌                     | 80.3M/179M [00:00<00:00, 116MB/s] 52%|████████████████████▏                  | 92.3M/179M [00:00<00:00, 118MB/s] 58%|███████████████████████▎                | 104M/179M [00:00<00:00, 118MB/s] 65%|██████████████████████████              | 116M/179M [00:01<00:00, 118MB/s] 72%|████████████████████████████▋           | 128M/179M [00:01<00:00, 119MB/s] 78%|███████████████████████████████▎        | 140M/179M [00:01<00:00, 119MB/s] 85%|█████████████████████████████████▉      | 152M/179M [00:01<00:00, 109MB/s] 91%|████████████████████████████████████▍   | 163M/179M [00:01<00:00, 104MB/s] 98%|███████████████████████████████████████▏| 175M/179M [00:01<00:00, 109MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.16TB/s]
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] quota hit, switching to key #2
-  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] gemini-3.6-flash ok (845 chars)
-  short 181-228s hook=46 How War Changed Michael Caine Forever
-  short 294-322s hook=38 How Michael Caine Got His Name
-  short 362-404s hook=40 The Audition That Made Michael Caine
-  short0: 53.4s
-  short1: 36.8s
-  short2: 49.7s
-  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
-Uploading media to Zernio
-Zernio post: 6b1288df192198004a6dc27f
-  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
-Uploading media to Zernio
-Zernio post: 6b128a273dcda2921b2a88ec
-  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
-Uploading media to Zernio
-Zernio post: 6b128b5dd3da36fcf00e3d10
-  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
-Uploading media to Zernio
-Zernio post: 6b128c93d803980622a24a77
-DONE The Michael Caine Story: From 1964 Firing to Hollywood Icon None
-result: success | Fri Dec  4 09:54:36 UTC 2026
+  [gemini] gemini-3.8-flash ok (5446 chars)
+  trends: 15 candidates from Gemini
+  rate limited (https://news.google.com/rss/search?q=%22Haloti%20Ngata%22+wh...), waiting 10s
+  rate limited (https://news.google.com/rss/search?q=%22Haloti%20Ngata%22+wh...), waiting 20s
+  trends report: trends-2026-12-04.md
+  queued: ['Chi McBride', 'David Jason']
+result: success | Fri Dec  4 19:21:42 UTC 2026
