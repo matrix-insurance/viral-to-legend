@@ -1,15 +1,117 @@
-  post 6b128c93d803980622a24a77 | scheduled | 2026-12-08T22:00:00.000Z | None | 'The Audition That Made Michael Caine\n\nFu' | [None] | ['public']
-  post 6b128b5dd3da36fcf00e3d10 | scheduled | 2026-12-08T14:00:00.000Z | None | 'How Michael Caine Got His Name\n\nFull doc' | [None] | ['public']
-  post 6b128a273dcda2921b2a88ec | scheduled | 2026-12-07T22:00:00.000Z | None | 'How War Changed Michael Caine Forever\n\nF' | [None] | ['public']
-  post 6b11b8c3769bfbccc6985691 | scheduled | 2026-12-05T22:00:00.000Z | None | 'Inde Navarrette Joins the X-Men\n\nFull do' | [None] | ['public']
-  post 6b1288df192198004a6dc27f | scheduled | 2026-12-05T17:00:00.000Z | None | 'Discover the full Michael Caine story, f' | [None] | ['public']
-  post 6b11b78b9161bb3c4ab047fe | scheduled | 2026-12-05T14:00:00.000Z | None | 'The Secret Struggle of a Netflix Star\n\nF' | [None] | ['public']
-  post 6b11b654a311d19318e2e281 | published | 2026-12-04T20:30:34.284Z | None | 'From Walking Dogs to Hosting SNL\n\nFull d' | ['https://www.youtube.com/watch?v=EWi0hZOGfts'] | ['public', 'oembed=200']
-  post 6b11b50f00889b43afb06757 | published | 2026-12-04T17:00:00.000Z | None | 'Discover the complete Inde Navarrette st' | ['https://www.youtube.com/watch?v=HLjfPcnTCrY'] | ['public', 'oembed=200']
-  post 6b11a47c233e903fab64fc9d | published | 2026-12-03T17:18:52.291Z | None | 'Why Curry Barker Bet on Himself\n\nFull do' | ['https://www.youtube.com/watch?v=daeWzWKy3Wg'] | ['private', 'oembed=200']
-  post 6b11a45ab830dee6e7310d10 | published | 2026-12-03T17:18:18.138Z | None | 'How an $800 Movie Beat Hollywood\n\nFull d' | ['https://www.youtube.com/watch?v=n4NtvUzy87M'] | ['private', 'oembed=403']
-  post 6b11a438d86852dfde5bdb3a | published | 2026-12-03T17:17:44.818Z | None | 'The Barista Who Turned Down Hollywood\n\nF' | ['https://www.youtube.com/watch?v=yHQwPN6Q9ao'] | ['private', 'oembed=200']
-  post 6b11a3ef233e903fab64fb65 | published | 2026-12-03T17:16:31.879Z | None | 'Discover the complete Curry Barker story' | ['https://www.youtube.com/watch?v=4VsxmMl_eNk'] | ['private', 'oembed=200']
-  post 6b1196e4b901cf184bd5f879 | published | 2026-12-03T17:03:23.176Z | None | 'Discover the complete Curry Barker story' | ['https://www.youtube.com/watch?v=37elhPr3jxU'] | ['public', 'oembed=404']
-  post 6b11982f0733b987a58c7b91 | published | 2026-12-03T16:32:44.501Z | None | 'Why This Filmmaker Said No to a Major De' | ['https://www.youtube.com/watch?v=k44m_T2VxLc'] | ['public', 'oembed=200']
-result: success | Fri Dec  4 20:43:51 UTC 2026
+Researching: Harry Kane
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  Google Search grounding not available on this key. Using Wikipedia + news only.
+  [gemini] gemini-3.8-flash ok (10189 chars)
+  [gemini] gemini-3.8-flash ok (1026 chars)
+  hook  60 [The Question] Everyone told you Harry Kane was cursed, but on 26 October 2026, he won the Ballon d'Or—how did he pull it off?
+  hook  60 [The Question] If you doubted Harry Kane's legacy, his 26 October 2026 Ballon d'Or victory proved you wrong—so how did his journey start?
+  hook  58 [The Question] You probably think Harry Kane was always destined for greatness, but Arsenal cut him in 2001—how did he prove everyone wrong?
+Writing script
+  [gemini] quota hit, switching to key #2
+  [gemini] gemini-3.8-flash ok (34757 chars)
+Review pass 1 (words=2616)
+  [gemini] gemini-3.8-flash ok (33770 chars)
+  [gemini] gemini-3.8-flash ok (1395 chars)
+  title  90 Harry Kane Documentary: Rejected at 8 to Ballon d'Or  issues=['mobile', 'thumb-length']
+  title  90 Harry Kane: The 2026 Ballon d'Or Documentary  issues=['mobile', 'thumb-length']
+  title  90 Harry Kane Documentary: From Arsenal Rejection in 2001  issues=['mobile', 'thumb-length']
+Final words: 2424 sections: 11
+  voice s0: gemini gemini-3.8-flash-tts (Charon)
+  voice s0: 83.4s
+  voice s1: gemini gemini-3.8-flash-tts (Charon)
+  voice s1: 98.2s
+  voice s2: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s2: 100.3s
+  voice s3: gemini gemini-3.8-flash-tts (Charon)
+  voice s3: 90.6s
+  voice s4: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s4: 90.2s
+  voice s5: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s5: 105.4s
+  voice s6: gemini gemini-3.8-flash-tts (Charon)
+  voice s6: 94.9s
+  voice s7: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s7: 70.8s
+  voice s8: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s8: 94.5s
+  voice s9: gemini gemini-3.8-flash-tts (Charon)
+  voice s9: 56.3s
+  voice s10: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s10: 82.0s
+  aligning captions (whisper)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 94% of script words matched the audio
+  captions aligned: 93% of script words matched the audio
+  captions aligned: 94% of script words matched the audio
+  captions aligned: 94% of script words matched the audio
+  captions aligned: 81% of script words matched the audio
+  captions aligned: 92% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  person photos available: 8
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/0/02/Harry_Ka...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/0/02/Harry_Ka...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/0/02/Harry_Ka...), waiting 10s
+  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/0/02/Harry_Kane_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/2/2e/Harry_Ka...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/2/2e/Harry_Ka...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/2/2e/Harry_Ka...), waiting 10s
+  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Harry_Kane_in_Russia_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Prim...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Prim...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Prim...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Prime_Minister_at_St_George%27s_Park_with_Gareth_Southgate_on_October_10%2C_2023_%28Harry_Kane%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  visuals s0: 17 beats
+  visuals s1: 19 beats
+  visuals s2: 20 beats
+  visuals s3: 18 beats
+  visuals s4: 18 beats
+  visuals s5: 21 beats
+  visuals s6: 19 beats
+  visuals s7: 14 beats
+  visuals s8: 19 beats
+  visuals s9: 12 beats
+  visuals s10: 16 beats
+[0;93m2026-12-05 00:49:48.999907138 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]  5%|█▊                                    | 8.70M/179M [00:00<00:01, 87.0MB/s] 10%|███▊                                  | 17.8M/179M [00:00<00:01, 89.5MB/s] 15%|█████▊                                | 27.5M/179M [00:00<00:01, 93.0MB/s] 21%|███████▉                              | 37.3M/179M [00:00<00:01, 94.7MB/s] 26%|█████████▉                            | 46.9M/179M [00:00<00:01, 95.1MB/s] 32%|████████████                          | 56.6M/179M [00:00<00:01, 95.9MB/s] 37%|██████████████                        | 66.3M/179M [00:00<00:01, 96.2MB/s] 42%|████████████████▏                     | 75.9M/179M [00:00<00:01, 95.6MB/s] 48%|██████████████████▏                   | 85.5M/179M [00:00<00:00, 94.4MB/s] 53%|████████████████████▎                 | 95.2M/179M [00:01<00:00, 95.3MB/s] 59%|██████████████████████▉                | 105M/179M [00:01<00:00, 95.9MB/s] 64%|█████████████████████████              | 115M/179M [00:01<00:00, 96.1MB/s] 70%|███████████████████████████▏           | 124M/179M [00:01<00:00, 96.3MB/s] 75%|█████████████████████████████▏         | 134M/179M [00:01<00:00, 96.4MB/s] 80%|███████████████████████████████▎       | 144M/179M [00:01<00:00, 96.7MB/s] 86%|█████████████████████████████████▍     | 153M/179M [00:01<00:00, 97.0MB/s] 91%|███████████████████████████████████▋   | 163M/179M [00:01<00:00, 97.2MB/s] 97%|█████████████████████████████████████▊ | 173M/179M [00:01<00:00, 97.4MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|████████████████████████████████████████| 179M/179M [00:00<00:00, 982GB/s]
+  [gemini] gemini-3.8-flash ok (739 chars)
+  short 205-250s hook=40 How Harry Kane Made Spurs Regret Rejecting Him
+  short 406-447s hook=40 The Goal That Saved Pochettino's Job
+  short 474-513s hook=42 When Harry Kane Outscored Messi and Ronaldo
+   gemini-3.8-flash-tts: suspicious pace 21 wpm
+  short0: 53.3s
+  short1: 46.6s
+   gemini-3.1-flash-tts-preview: suspicious pace 108 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 19 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 19 wpm
+  short2: 46.9s
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b1360dceac62f3929ec8b27
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b13621b8924188e509e7cd4
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b13634fab8b8a204a9e8620
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b1364833230bcacb6f3eb12
+DONE Harry Kane Documentary: Rejected at 8 to Ballon d'Or None
+result: success | Sat Dec  5 01:15:47 UTC 2026

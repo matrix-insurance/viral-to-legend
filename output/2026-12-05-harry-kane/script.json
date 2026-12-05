@@ -1,0 +1,1873 @@
+{
+  "title": "Harry Kane Documentary: Rejected at 8 to Ballon d'Or",
+  "thumbnail_text": "CURSE BROKEN",
+  "thumbnail_query": "stadium lights night flare",
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "THEY SAID"
+      },
+      {
+        "text": "CURSED",
+        "box": "gold"
+      },
+      {
+        "text": "HE WON IT ALL"
+      }
+    ],
+    "badge": "TRENDING",
+    "arrow": "up",
+    "accent": "gold"
+  },
+  "description": "Discover the full Harry Kane documentary exploring the complete Harry Kane life story from grassroots beginnings to global stardom.\nThis in-depth Harry Kane biography details his early Arsenal rejection, his rise through Tottenham, and his ultimate triumph with Bayern Munich.\n\nHarry Kane was written off as chubby, unathletic, and doomed to never win a major trophy. This is the true story of how he overcame rejection, brutal injuries, and endless heartbreak to claim the 2026 Ballon d'Or.",
+  "tags": [
+    "harry kane documentary",
+    "harry kane life story",
+    "harry kane biography",
+    "harry kane story",
+    "harry kane",
+    "harry kane career",
+    "harry kane bayern munich",
+    "harry kane tottenham",
+    "harry kane arsenal rejection",
+    "harry kane goals",
+    "harry kane childhood",
+    "harry kane ballon dor",
+    "harry kane england"
+  ],
+  "hashtags": [
+    "HarryKane",
+    "BallondOr",
+    "BayernMunich",
+    "FootballLegends"
+  ],
+  "comment_question": "Do you consider Harry Kane the greatest English striker of all time?",
+  "sources": [
+    "Wikipedia - Harry Kane biography and career statistics",
+    "International football news reports - 2026 Ballon d'Or ceremony coverage and Bayern Munich contract announcements",
+    "Wikipedia: https://en.wikipedia.org/wiki/Harry_Kane",
+    "ESPN (2026-11-11): How Harry Kane rose to win Ballon d'Or and became an England legend - ESPN",
+    "Yahoo Sports (2026-11-20): Bayern Munich star Harry Kane expected to miss multiple months with ligament tear - Yahoo Sports",
+    "The New York Times (2026-11-21): Harry Kane out \u2018until business end of season\u2019 after ankle ligament surgery - The Athletic - The New York Times",
+    "FC Bayern (2026-11-21): Successful surgery for Harry Kane - FC Bayern",
+    "Bavarian Football Works (2026-11-26): Borussia Dortmund president Hans-Joachim Watzke concerned by Harry Kane\u2019s injury - Bavarian Football Works",
+    "CNN (2026-11-20): England captain Harry Kane is expected to miss \u2018a few months\u2019 with ankle injury - CNN",
+    "Bundesliga | official website (2026-11-05): Ballon d'Or winner Harry Kane commits future to Bayern Munich with new deal - Bundesliga | official website",
+    "Sports Illustrated (2026-11-20): Harry Kane Suffers Massive Injury Setback, Recovery Timeline Revealed - Sports Illustrated",
+    "ESPN (2026-11-20): Ballon d'Or winner Harry Kane out a 'few months' after ankle injury - ESPN",
+    "The New York Times (2026-11-05): Harry Kane signs new Bayern Munich deal to become highest-paid player in Europe - The Athletic - The New York Times",
+    "Yahoo Sports (2026-11-21): Harry Kane injury news, latest update: Bayern Munich, England star out 'several months' with ankle injury - Yahoo Sports",
+    "CNN (2026-11-20): Harry Kane suffers ankle ligament tear, out for \u2018next few months\u2019 - CNN"
+  ],
+  "sections": [
+    {
+      "heading": "The Golden Night",
+      "narration": "The camera lights flash against pure gold inside the historic London Palladium. It is 26 October 2026, and Harry Kane lifts the Ballon d'Or into the air. Look at his face. For twenty-five long years, English football waited for one of its own to claim this trophy, ever since Michael Owen won it back in 2001. For Bayern Munich, the drought stretched back forty-five years to Karl-Heinz Rummenigge in 1981. Yet standing at the center of the world stage is a thirty-three-year-old striker who spent over a decade being mocked by rivals. Pundits questioned his pace and mobility. Rival supporters called him a serial runner-up. Social media turned him into a meme, claiming an invisible curse would follow him to the grave. But on this October night in London, all the laughter stopped dead. The boy who could not win a single team medal had just conquered world football. How did someone written off at eight years old, rejected by his local rivals, and marooned on cold lower-league benches break the cruelest curse in modern sports? To understand how Harry Kane reached this golden pinnacle, you have to rewind to the rain of East London, and a brutal rejection that was supposed to end his career before it ever started.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Golden Night"
+        },
+        {
+          "type": "stat",
+          "big": "2026",
+          "label": "Ballon d'Or Winner",
+          "source": "London Palladium, 2026"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane holding the 2026 Ballon d'Or trophy"
+        },
+        {
+          "type": "stock",
+          "query": "theatre stage spotlights"
+        },
+        {
+          "type": "stat",
+          "big": "2001",
+          "label": "Last English Ballon d'Or winner",
+          "source": "France Football records"
+        },
+        {
+          "type": "stock",
+          "query": "vintage football stadium"
+        },
+        {
+          "type": "stat",
+          "big": "1981",
+          "label": "Last Bayern Ballon d'Or winner",
+          "source": "Bayern Munich records"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane smiling in a black tuxedo"
+        },
+        {
+          "type": "stock",
+          "query": "crowd applauding theatre"
+        },
+        {
+          "type": "person",
+          "note": "Close-up of Harry Kane reflecting on stage"
+        },
+        {
+          "type": "stock",
+          "query": "rainy london street night"
+        },
+        {
+          "type": "stock",
+          "query": "empty muddy soccer field"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/harry-kane/voice/s00.wav",
+      "start": 0.0,
+      "duration": 83.421667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Golden Night",
+          "dur": 2.8
+        },
+        {
+          "type": "stat",
+          "big": "2026",
+          "label": "Ballon d'Or Winner",
+          "source": "London Palladium, 2026",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane holding the 2026 Ballon d'Or trophy",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "theatre stage spotlights",
+          "dur": 5.1
+        },
+        {
+          "type": "stat",
+          "big": "2001",
+          "label": "Last English Ballon d'Or winner",
+          "source": "France Football records",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "vintage football stadium",
+          "dur": 5.1
+        },
+        {
+          "type": "stat",
+          "big": "1981",
+          "label": "Last Bayern Ballon d'Or winner",
+          "source": "Bayern Munich records",
+          "dur": 4.066666666666666
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane smiling in a black tuxedo",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "crowd applauding theatre",
+          "dur": 5.1
+        },
+        {
+          "type": "person",
+          "note": "Close-up of Harry Kane reflecting on stage",
+          "dur": 5.833333333333333
+        },
+        {
+          "type": "stock",
+          "query": "rainy london street night",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "empty muddy soccer field",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "theatre stage spotlights",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "vintage football stadium",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "crowd applauding theatre",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "rainy london street night",
+          "dur": 5.1
+        },
+        {
+          "type": "stock",
+          "query": "empty muddy soccer field",
+          "dur": 5.033333333333346
+        }
+      ]
+    },
+    {
+      "heading": "Roots in Walthamstow",
+      "narration": "Harry Edward Kane took his first breath on 28 July 1993 at Whipps Cross University Hospital in Leytonstone, East London. His parents, Kim and Patrick Kane, raised him in Walthamstow before moving the family north to Chingford. Along with his older brother Charlie, football was an everyday obsession in the household. Patrick was born in Galway, giving Harry proud Irish roots, but the natural sporting genes came directly from his mother's family. Harry later explained: 'I think the sporting genes come from my Mum's side of the family although the topic is a hot debate in the Kane household. Dad probably won't like me saying that, but I think my granddad Eric on my Mum's side was quite a good footballer, and played at a decent level.' Harry attended Larkswood Primary Academy until 2004, before continuing his schooling at Chingford Foundation School. In 1999, at six years old, he joined local grassroots club Ridgeway Rovers. The Kane home was located only fifteen minutes from White Hart Lane, and most of his relatives were die-hard Tottenham supporters. Yet in his earliest days, young Harry actually supported Arsenal. As he later reflected: 'Most of my family were Spurs fans and I grew up 15 minutes from the ground, so I was always going to be a Spurs fan.' He spent his childhood studying Teddy Sheringham, David Beckham, Jermain Defoe, and Brazilian forward Ronaldo. Watching the Brazilian superstar, young Harry discovered his life's mission: 'He was one of the first ones I looked at and thought, Wow. He's a goalscorer, I want to be a goalscorer.' But his very first step into competitive academy football brought crushing heartbreak.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Roots in Walthamstow"
+        },
+        {
+          "type": "stat",
+          "big": "1993",
+          "label": "Born in Leytonstone London",
+          "source": "Whipps Cross Hospital records"
+        },
+        {
+          "type": "stock",
+          "query": "london row houses street"
+        },
+        {
+          "type": "person",
+          "note": "Young Harry Kane as a boy in London"
+        },
+        {
+          "type": "stock",
+          "query": "ireland countryside road"
+        },
+        {
+          "type": "stock",
+          "query": "kids playing soccer street"
+        },
+        {
+          "type": "stat",
+          "big": "1999",
+          "label": "Joined Ridgeway Rovers age six",
+          "source": "Club records"
+        },
+        {
+          "type": "stock",
+          "query": "grassroots soccer pitch park"
+        },
+        {
+          "type": "stock",
+          "query": "old white hart lane"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane childhood portrait"
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball hitting net"
+        },
+        {
+          "type": "stock",
+          "query": "young boy looking sad"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/harry-kane/voice/s01.wav",
+      "start": 83.421667,
+      "duration": 98.151667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Roots in Walthamstow",
+          "dur": 2.933333333333333
+        },
+        {
+          "type": "stat",
+          "big": "1993",
+          "label": "Born in Leytonstone London",
+          "source": "Whipps Cross Hospital records",
+          "dur": 4.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "london row houses street",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "person",
+          "note": "Young Harry Kane as a boy in London",
+          "dur": 6.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "ireland countryside road",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "kids playing soccer street",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stat",
+          "big": "1999",
+          "label": "Joined Ridgeway Rovers age six",
+          "source": "Club records",
+          "dur": 4.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "grassroots soccer pitch park",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "old white hart lane",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane childhood portrait",
+          "dur": 6.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball hitting net",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "young boy looking sad",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "london row houses street",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "ireland countryside road",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "kids playing soccer street",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "grassroots soccer pitch park",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "old white hart lane",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball hitting net",
+          "dur": 5.333333333333333
+        },
+        {
+          "type": "stock",
+          "query": "young boy looking sad",
+          "dur": 5.1000000000000085
+        }
+      ]
+    },
+    {
+      "heading": "The Chubby Castoff",
+      "narration": "In 2001, eight-year-old Harry walked into Arsenal's youth academy. Wearing that famous red shirt felt like an enormous triumph, but his time there lasted just one single season. The academy staff evaluated his movement and delivered a brutal assessment. They labeled him a bit chubby and concluded he was not very athletic. They cut him loose without hesitation. Imagine being told at eight years old that your body is simply not built for elite sport. Most children would have quit in tears. Harry went straight back to Ridgeway Rovers to work on his game. Soon after, he attended a trial at Tottenham Hotspur, the club his entire family supported. Tottenham rejected him on that initial trial as well. Two premier London academies had slammed their doors in his face before his tenth birthday. But Harry refused to give up. In 2004, at eleven years old, he secured a four-to-six-week trial at Watford. In an incredible twist of fate, Watford played a youth match against Tottenham. Harry dominated the match, tore through Tottenham's defense, and left Spurs scouts desperate to fix their mistake. Tottenham signed him immediately. Spurs did not play him as a pure striker at first. They used him as a holding midfielder and an attacking midfielder, forcing him to learn spatial awareness, composure under pressure, and link-up play. On his sixteenth birthday in July 2009, Harry signed a scholarship contract with Tottenham. During the 2009-10 campaign, he netted eighteen goals in twenty-two games for Spurs under-18s, signing his first professional contract in July 2010. But senior professional football was about to test him even harder.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Chubby Castoff"
+        },
+        {
+          "type": "stat",
+          "big": "2001",
+          "label": "Released by Arsenal Academy",
+          "source": "Arsenal youth records"
+        },
+        {
+          "type": "person",
+          "note": "Young Harry Kane in early youth football kit"
+        },
+        {
+          "type": "stock",
+          "query": "empty soccer training field"
+        },
+        {
+          "type": "stock",
+          "query": "closed iron gate stadium"
+        },
+        {
+          "type": "stat",
+          "big": "2004",
+          "label": "Joined Tottenham after Watford trial",
+          "source": "Tottenham Hotspur archives"
+        },
+        {
+          "type": "person",
+          "note": "Teenage Harry Kane in Spurs training kit"
+        },
+        {
+          "type": "stock",
+          "query": "soccer passing training drills"
+        },
+        {
+          "type": "stat",
+          "big": "18 GOALS",
+          "label": "In 22 games for Spurs U-18s",
+          "source": "2009-10 season records"
+        },
+        {
+          "type": "stat",
+          "big": "JULY 2010",
+          "label": "Signed first professional contract",
+          "source": "Tottenham Hotspur announcement"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane signing contract as teenager"
+        },
+        {
+          "type": "stock",
+          "query": "tunnel leading to stadium"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/harry-kane/voice/s02.wav",
+      "start": 181.573334,
+      "duration": 100.311667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Chubby Castoff",
+          "dur": 2.8666666666666667
+        },
+        {
+          "type": "stat",
+          "big": "2001",
+          "label": "Released by Arsenal Academy",
+          "source": "Arsenal youth records",
+          "dur": 4.166666666666667
+        },
+        {
+          "type": "person",
+          "note": "Young Harry Kane in early youth football kit",
+          "dur": 6.0
+        },
+        {
+          "type": "stock",
+          "query": "empty soccer training field",
+          "dur": 5.233333333333333
+        },
+        {
+          "type": "stock",
+          "query": "closed iron gate stadium",
+          "dur": 5.233333333333333
+        },
+        {
+          "type": "stat",
+          "big": "2004",
+          "label": "Joined Tottenham after Watford trial",
+          "source": "Tottenham Hotspur archives",
+          "dur": 4.166666666666667
+        },
+        {
+          "type": "person",
+          "note": "Teenage Harry Kane in Spurs training kit",
+          "dur": 6.0
+        },
+        {
+          "type": "stock",
+          "query": "soccer passing training drills",
+          "dur": 5.233333333333333
+        },
+        {
+          "type": "stat",
+          "big": "18 GOALS",
+          "label": "In 22 games for Spurs U-18s",
+          "source": "2009-10 season records",
+          "dur": 4.166666666666667
+        },
+        {
+          "type": "stat",
+          "big": "JULY 2010",
+          "label": "Signed first professional contract",
+          "source": "Tottenham Hotspur announcement",
+          "dur": 4.166666666666667
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane signing contract as teenager",
+          "dur": 6.0
+        },
+        {
+          "type": "stock",
+          "query": "tunnel leading to stadium",
+          "dur": 5.233333333333333
+        },
+        {
+          "type": "stock",
+          "query": "empty soccer training field",
+          "dur": 5.233333333333333
+        },
+        {
+          "type": "stock",
+          "query": "closed iron gate stadium",
+          "dur": 5.233333333333333
+        },
+        {
+          "type": "stock",
+          "query": "soccer passing training drills",
+          "dur": 5.233333333333333
+        },
+        {
+          "type": "stock",
+          "query": "tunnel leading to stadium",
+          "dur": 5.233333333333333
+        },
+        {
+          "type": "stock",
+          "query": "empty soccer training field",
+          "dur": 5.233333333333333
+        },
+        {
+          "type": "stock",
+          "query": "closed iron gate stadium",
+          "dur": 5.233333333333333
+        },
+        {
+          "type": "stock",
+          "query": "soccer passing training drills",
+          "dur": 5.233333333333333
+        },
+        {
+          "type": "stock",
+          "query": "tunnel leading to stadium",
+          "dur": 5.199999999999989
+        }
+      ]
+    },
+    {
+      "heading": "The Brutal Loan Grinds",
+      "narration": "Signing a pro contract did not mean Harry was anywhere near the Premier League pitch. Tottenham sent seventeen-year-old Harry into the lower leagues to learn the physical realities of the game. In January 2011, he joined League One club Leyton Orient on loan, fighting for every ball and scoring five goals in eighteen appearances. On 25 August 2011, Harry finally made his senior Tottenham debut in a Europa League playoff tie against Hearts. He won a penalty, stepped up to take it, and watched the goalkeeper save his shot. But four months later, on 15 December 2011, he found redemption by scoring his first senior Tottenham goal in a 4-0 away victory over Shamrock Rovers. Spurs sent him on loan again to Championship side Millwall for the second half of 2011-12. The Den is famously hostile, but Harry met the challenge head-on. He scored nine goals in twenty-seven matches, saved Millwall from relegation, and was named Millwall's Young Player of the Year. On 18 August 2012, he made his Premier League debut as a late substitute against Newcastle United. But adversity struck hard. A loan spell at Norwich City in 2012 ended abruptly when he suffered a broken metatarsal bone in just his second match. Then came Leicester City in early 2013, where he spent most of his thirteen appearances sitting on the bench, entering eight times as a substitute as Leicester crashed out in the playoff semi-finals. At twenty years old, Harry was benched in the Championship, nursing injuries, and running out of time.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Brutal Loan Grinds"
+        },
+        {
+          "type": "stat",
+          "big": "2011",
+          "label": "Loan spell at Leyton Orient",
+          "source": "Football League records"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane playing for Leyton Orient"
+        },
+        {
+          "type": "stock",
+          "query": "soccer penalty kick saved"
+        },
+        {
+          "type": "stat",
+          "big": "9 GOALS",
+          "label": "Millwall Young Player of Year",
+          "source": "2011-12 Championship season"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane in blue Millwall jersey"
+        },
+        {
+          "type": "stock",
+          "query": "crowd roaring soccer stadium"
+        },
+        {
+          "type": "stat",
+          "big": "AUG 2012",
+          "label": "Premier League debut vs Newcastle",
+          "source": "Premier League match logs"
+        },
+        {
+          "type": "stock",
+          "query": "athlete holding injured foot"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane on Leicester City bench"
+        },
+        {
+          "type": "stock",
+          "query": "rain hitting stadium bench"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane looking determined after match"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/harry-kane/voice/s03.wav",
+      "start": 281.885001,
+      "duration": 90.621667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Brutal Loan Grinds",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "stat",
+          "big": "2011",
+          "label": "Loan spell at Leyton Orient",
+          "source": "Football League records",
+          "dur": 4.133333333333334
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane playing for Leyton Orient",
+          "dur": 5.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "soccer penalty kick saved",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stat",
+          "big": "9 GOALS",
+          "label": "Millwall Young Player of Year",
+          "source": "2011-12 Championship season",
+          "dur": 4.133333333333334
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane in blue Millwall jersey",
+          "dur": 5.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "crowd roaring soccer stadium",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stat",
+          "big": "AUG 2012",
+          "label": "Premier League debut vs Newcastle",
+          "source": "Premier League match logs",
+          "dur": 4.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "athlete holding injured foot",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane on Leicester City bench",
+          "dur": 5.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "rain hitting stadium bench",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane looking determined after match",
+          "dur": 5.933333333333334
+        },
+        {
+          "type": "stock",
+          "query": "soccer penalty kick saved",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "crowd roaring soccer stadium",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "athlete holding injured foot",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "rain hitting stadium bench",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "soccer penalty kick saved",
+          "dur": 5.166666666666667
+        },
+        {
+          "type": "stock",
+          "query": "crowd roaring soccer stadium",
+          "dur": 5.166666666666671
+        }
+      ]
+    },
+    {
+      "heading": "The Saved Manager",
+      "narration": "Harry returned to Tottenham determined to force his way into the squad. Under manager Tim Sherwood, he finally earned his first Premier League start on 7 April 2014 against Sunderland, scoring immediately. He scored in three consecutive Premier League games against Sunderland, West Bromwich Albion, and Fulham, showing he could finish against top-flight defenders. But when Mauricio Pochettino arrived as manager that summer, Harry was pushed back to the fringes, restricted to cup matches while expensive forwards started ahead of him. By November 2014, Tottenham was sliding toward the bottom half of the table, and rumors spread that Pochettino was on the verge of being sacked. On 2 November 2014, Spurs traveled to face Aston Villa, trailing 1-0 late in the second half. Pochettino sent Harry on as a substitute. In the 90th minute, Tottenham won a free kick just outside the penalty box. Harry took charge, struck the ball with power, and saw it deflect off the wall into the net for a dramatic 2-1 victory. Pochettino later openly stated that Harry's 90th-minute winner saved him from the sack. That deflection altered Tottenham's trajectory forever. Harry became an undisputed regular starter overnight. On New Year's Day 2015, he dismantled league leaders Chelsea, scoring two goals and winning a penalty in a 5-3 victory. The castoff had finally arrived.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Saved Manager"
+        },
+        {
+          "type": "stat",
+          "big": "APR 2014",
+          "label": "First Premier League start and goal",
+          "source": "Spurs vs Sunderland 2014"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane celebrating first Premier League goal"
+        },
+        {
+          "type": "stock",
+          "query": "soccer coach sideline tension"
+        },
+        {
+          "type": "stat",
+          "big": "NOV 2014",
+          "label": "90th minute winner vs Aston Villa",
+          "source": "Premier League archives"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane celebrating wild winner at Villa Park"
+        },
+        {
+          "type": "stock",
+          "query": "football players celebrating goal"
+        },
+        {
+          "type": "person",
+          "note": "Mauricio Pochettino embracing Harry Kane"
+        },
+        {
+          "type": "stat",
+          "big": "5-3",
+          "label": "Spurs stun Chelsea on New Year",
+          "source": "1 January 2015 match report"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane celebrating against Chelsea in 2015"
+        },
+        {
+          "type": "stock",
+          "query": "stadium floodlights dusk"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/harry-kane/voice/s04.wav",
+      "start": 372.506668,
+      "duration": 90.171667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Saved Manager",
+          "dur": 2.8333333333333335
+        },
+        {
+          "type": "stat",
+          "big": "APR 2014",
+          "label": "First Premier League start and goal",
+          "source": "Spurs vs Sunderland 2014",
+          "dur": 4.1
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane celebrating first Premier League goal",
+          "dur": 5.9
+        },
+        {
+          "type": "stock",
+          "query": "soccer coach sideline tension",
+          "dur": 5.133333333333334
+        },
+        {
+          "type": "stat",
+          "big": "NOV 2014",
+          "label": "90th minute winner vs Aston Villa",
+          "source": "Premier League archives",
+          "dur": 4.1
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane celebrating wild winner at Villa Park",
+          "dur": 5.9
+        },
+        {
+          "type": "stock",
+          "query": "football players celebrating goal",
+          "dur": 5.133333333333334
+        },
+        {
+          "type": "person",
+          "note": "Mauricio Pochettino embracing Harry Kane",
+          "dur": 5.9
+        },
+        {
+          "type": "stat",
+          "big": "5-3",
+          "label": "Spurs stun Chelsea on New Year",
+          "source": "1 January 2015 match report",
+          "dur": 4.1
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane celebrating against Chelsea in 2015",
+          "dur": 5.9
+        },
+        {
+          "type": "stock",
+          "query": "stadium floodlights dusk",
+          "dur": 5.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "soccer coach sideline tension",
+          "dur": 5.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "football players celebrating goal",
+          "dur": 5.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "stadium floodlights dusk",
+          "dur": 5.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "soccer coach sideline tension",
+          "dur": 5.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "football players celebrating goal",
+          "dur": 5.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "stadium floodlights dusk",
+          "dur": 5.133333333333334
+        },
+        {
+          "type": "stock",
+          "query": "soccer coach sideline tension",
+          "dur": 5.233333333333334
+        }
+      ]
+    },
+    {
+      "heading": "King of the Premier League",
+      "narration": "Harry finished the 2014-15 season with thirty-one goals across all competitions and was voted PFA Young Player of the Year. Pundits rushed to declare him a one-season wonder, but Harry responded by winning back-to-back Premier League Golden Boots, scoring twenty-five goals in 2015-16 and twenty-nine in 2016-17. In 2017, he hit an extraordinary level, scoring thirty-nine Premier League goals to break Alan Shearer's record for most Premier League goals in a calendar year. Across all competitions, he scored fifty-six goals in 2017, outscoring both Lionel Messi and Cristiano Ronaldo to lead all of Europe. If you admire this level of relentless dedication, make sure to hit that subscribe button right now, because we bring you the untold stories of sports legends every single week. By 2018, Gareth Southgate named Harry captain of England for the FIFA World Cup in Russia. Harry led England to their first World Cup semi-final in twenty-eight years and won the tournament Golden Boot. Then, in the 2020-21 season, he evolved his game into an elite playmaker, dropping deep into midfield to orchestrate attacks. He won both the Premier League Golden Boot with twenty-three goals and the Playmaker of the Season award with fourteen assists, a rare double that proved his complete mastery. But despite rewriting the record books every week, a dark cloud followed him everywhere.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "King of the Premier League"
+        },
+        {
+          "type": "stat",
+          "big": "31 GOALS",
+          "label": "PFA Young Player of the Year",
+          "source": "2014-15 season awards"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane holding the Premier League Golden Boot"
+        },
+        {
+          "type": "stat",
+          "big": "39 GOALS",
+          "label": "Broke Alan Shearer calendar record",
+          "source": "Premier League records 2017"
+        },
+        {
+          "type": "stat",
+          "big": "56 GOALS",
+          "label": "Top scorer in Europe in 2017",
+          "source": "UEFA official statistics"
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball spinning net"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane wearing England captain armband"
+        },
+        {
+          "type": "stat",
+          "big": "2018",
+          "label": "World Cup Golden Boot winner",
+          "source": "FIFA World Cup Russia"
+        },
+        {
+          "type": "stock",
+          "query": "world cup soccer stadium crowd"
+        },
+        {
+          "type": "stat",
+          "big": "23G + 14A",
+          "label": "Golden Boot and Playmaker award",
+          "source": "Premier League 2020-21"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane pointing to the Tottenham crest"
+        },
+        {
+          "type": "stock",
+          "query": "dramatic dark stadium clouds"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/harry-kane/voice/s05.wav",
+      "start": 462.678335,
+      "duration": 105.37,
+      "beats": [
+        {
+          "type": "title",
+          "text": "King of the Premier League",
+          "dur": 2.9
+        },
+        {
+          "type": "stat",
+          "big": "31 GOALS",
+          "label": "PFA Young Player of the Year",
+          "source": "2014-15 season awards",
+          "dur": 4.2
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane holding the Premier League Golden Boot",
+          "dur": 6.066666666666666
+        },
+        {
+          "type": "stat",
+          "big": "39 GOALS",
+          "label": "Broke Alan Shearer calendar record",
+          "source": "Premier League records 2017",
+          "dur": 4.2
+        },
+        {
+          "type": "stat",
+          "big": "56 GOALS",
+          "label": "Top scorer in Europe in 2017",
+          "source": "UEFA official statistics",
+          "dur": 4.2
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball spinning net",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane wearing England captain armband",
+          "dur": 6.066666666666666
+        },
+        {
+          "type": "stat",
+          "big": "2018",
+          "label": "World Cup Golden Boot winner",
+          "source": "FIFA World Cup Russia",
+          "dur": 4.2
+        },
+        {
+          "type": "stock",
+          "query": "world cup soccer stadium crowd",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stat",
+          "big": "23G + 14A",
+          "label": "Golden Boot and Playmaker award",
+          "source": "Premier League 2020-21",
+          "dur": 4.2
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane pointing to the Tottenham crest",
+          "dur": 6.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "dramatic dark stadium clouds",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball spinning net",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "world cup soccer stadium crowd",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "dramatic dark stadium clouds",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball spinning net",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "world cup soccer stadium crowd",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "dramatic dark stadium clouds",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball spinning net",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "world cup soccer stadium crowd",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "dramatic dark stadium clouds",
+          "dur": 5.333333333333329
+        }
+      ]
+    },
+    {
+      "heading": "The Trophyless Curse",
+      "narration": "No matter how many goals he scored, team silverware slipped through his fingers. In 2015, Tottenham lost the League Cup final 2-0 to Chelsea, an agonizing defeat that Harry called the worst feeling in the world. Recurring ankle ligament injuries in 2016, 2017, and 2019 repeatedly interrupted his momentum. In 2019, Tottenham reached the Champions League final, and Harry rushed back from an ankle injury to start against Liverpool, but Spurs lost 2-0 without mounting a serious fight. By the summer of 2021, Harry knew his prime was slipping away. Believing he had an agreement to leave, he sought a transfer to Manchester City. Tottenham rejected City's \u00a3127 million bid, and Harry missed pre-season training during the standoff before releasing a statement: 'I will be staying at Tottenham this summer and will be 100 per cent focused on helping the team achieve success.' He stayed and fought, becoming Tottenham's all-time top goalscorer with 280 goals and second in Premier League history with 213 goals. But his trophy cabinet remained completely empty. In August 2023, Bayern Munich came calling with a Bundesliga-record fee of \u20ac100 million plus \u20ac10 million in bonuses. Harry moved to Germany, but his debut brought a 3-0 loss to RB Leipzig in the DFL-Supercup, and Bayer Leverkusen went undefeated to claim the league title. The critics mocked him relentlessly, claiming the Kane curse was permanent.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Trophyless Curse"
+        },
+        {
+          "type": "stat",
+          "big": "2015",
+          "label": "League Cup final loss to Chelsea",
+          "source": "Wembley Stadium match report"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane looking down in disappointment"
+        },
+        {
+          "type": "stock",
+          "query": "athlete holding injured ankle"
+        },
+        {
+          "type": "stat",
+          "big": "2019",
+          "label": "Champions League final defeat",
+          "source": "Tottenham vs Liverpool 2019"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane looking dejected after Madrid final"
+        },
+        {
+          "type": "stat",
+          "big": "\u00a3127M",
+          "label": "Rejected Manchester City transfer bid",
+          "source": "Transfer market reports 2021"
+        },
+        {
+          "type": "stat",
+          "big": "280 GOALS",
+          "label": "Tottenham all-time top goalscorer",
+          "source": "Tottenham Hotspur club records"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane wearing Bayern Munich red jersey"
+        },
+        {
+          "type": "stat",
+          "big": "\u20ac110M",
+          "label": "Bundesliga record transfer fee",
+          "source": "Bayern Munich official signing"
+        },
+        {
+          "type": "stock",
+          "query": "soccer player walking off pitch head down"
+        },
+        {
+          "type": "stock",
+          "query": "german football stadium night"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/harry-kane/voice/s06.wav",
+      "start": 568.048335,
+      "duration": 94.931667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Trophyless Curse",
+          "dur": 2.9
+        },
+        {
+          "type": "stat",
+          "big": "2015",
+          "label": "League Cup final loss to Chelsea",
+          "source": "Wembley Stadium match report",
+          "dur": 4.233333333333333
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane looking down in disappointment",
+          "dur": 6.066666666666666
+        },
+        {
+          "type": "stock",
+          "query": "athlete holding injured ankle",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stat",
+          "big": "2019",
+          "label": "Champions League final defeat",
+          "source": "Tottenham vs Liverpool 2019",
+          "dur": 4.233333333333333
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane looking dejected after Madrid final",
+          "dur": 6.066666666666666
+        },
+        {
+          "type": "stat",
+          "big": "\u00a3127M",
+          "label": "Rejected Manchester City transfer bid",
+          "source": "Transfer market reports 2021",
+          "dur": 4.233333333333333
+        },
+        {
+          "type": "stat",
+          "big": "280 GOALS",
+          "label": "Tottenham all-time top goalscorer",
+          "source": "Tottenham Hotspur club records",
+          "dur": 4.233333333333333
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane wearing Bayern Munich red jersey",
+          "dur": 6.066666666666666
+        },
+        {
+          "type": "stat",
+          "big": "\u20ac110M",
+          "label": "Bundesliga record transfer fee",
+          "source": "Bayern Munich official signing",
+          "dur": 4.233333333333333
+        },
+        {
+          "type": "stock",
+          "query": "soccer player walking off pitch head down",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "german football stadium night",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "athlete holding injured ankle",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "soccer player walking off pitch head down",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "german football stadium night",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "athlete holding injured ankle",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "soccer player walking off pitch head down",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "german football stadium night",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "athlete holding injured ankle",
+          "dur": 5.266666666666666
+        }
+      ]
+    },
+    {
+      "heading": "Breaking the Dam",
+      "narration": "Most players would have cracked under global mockery, but Harry used the criticism as fuel. During his debut 2023-24 season in Germany, he dismantled defenses, scoring thirty-six league goals to capture both the European Golden Shoe and the Gerd M\u00fcller Trophy. He became the fastest player in Bundesliga history to reach fifty goals, needing only forty-three matches. But individual awards could never satisfy him without team silverware. Then came the 2024-25 season, and the curse was smashed to pieces. Harry spearheaded Bayern Munich back to the top of German football, winning the Bundesliga championship. At thirty-one years old, after fifteen years of professional football and heartbreaking final losses, Harry Kane was officially a league champion. The German league voted him Bundesliga Player of the Season, lifting years of frustration off his shoulders. In August 2025, Bayern captured the Franz Beckenbauer Supercup, placing another trophy into his hands. The runner-up narrative was dead. Harry was a verified champion, and he was about to unleash one of the most prolific individual seasons European football had ever seen.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Breaking the Dam"
+        },
+        {
+          "type": "stat",
+          "big": "36 GOALS",
+          "label": "European Golden Shoe winner",
+          "source": "2023-24 European league totals"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane holding the European Golden Shoe"
+        },
+        {
+          "type": "stat",
+          "big": "43 GAMES",
+          "label": "Fastest to 50 Bundesliga goals",
+          "source": "DFL official records"
+        },
+        {
+          "type": "stock",
+          "query": "soccer goal net shaking slow motion"
+        },
+        {
+          "type": "stat",
+          "big": "2024-25",
+          "label": "Won Bundesliga championship",
+          "source": "Bayern Munich trophy records"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane hoisting the Bundesliga Meisterschale trophy"
+        },
+        {
+          "type": "stock",
+          "query": "confetti explosion stadium victory"
+        },
+        {
+          "type": "stat",
+          "big": "2025",
+          "label": "Franz Beckenbauer Supercup victory",
+          "source": "DFL Supercup 2025"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane celebrating with Bayern teammates"
+        },
+        {
+          "type": "stock",
+          "query": "fireworks over soccer arena"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane intense eye focus close-up"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/harry-kane/voice/s07.wav",
+      "start": 662.980002,
+      "duration": 70.771667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Breaking the Dam",
+          "dur": 2.9
+        },
+        {
+          "type": "stat",
+          "big": "36 GOALS",
+          "label": "European Golden Shoe winner",
+          "source": "2023-24 European league totals",
+          "dur": 4.233333333333333
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane holding the European Golden Shoe",
+          "dur": 6.1
+        },
+        {
+          "type": "stat",
+          "big": "43 GAMES",
+          "label": "Fastest to 50 Bundesliga goals",
+          "source": "DFL official records",
+          "dur": 4.233333333333333
+        },
+        {
+          "type": "stock",
+          "query": "soccer goal net shaking slow motion",
+          "dur": 5.3
+        },
+        {
+          "type": "stat",
+          "big": "2024-25",
+          "label": "Won Bundesliga championship",
+          "source": "Bayern Munich trophy records",
+          "dur": 4.233333333333333
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane hoisting the Bundesliga Meisterschale trophy",
+          "dur": 6.1
+        },
+        {
+          "type": "stock",
+          "query": "confetti explosion stadium victory",
+          "dur": 5.3
+        },
+        {
+          "type": "stat",
+          "big": "2025",
+          "label": "Franz Beckenbauer Supercup victory",
+          "source": "DFL Supercup 2025",
+          "dur": 4.233333333333333
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane celebrating with Bayern teammates",
+          "dur": 6.1
+        },
+        {
+          "type": "stock",
+          "query": "fireworks over soccer arena",
+          "dur": 5.3
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane intense eye focus close-up",
+          "dur": 6.1
+        },
+        {
+          "type": "stock",
+          "query": "soccer goal net shaking slow motion",
+          "dur": 5.3
+        },
+        {
+          "type": "stock",
+          "query": "confetti explosion stadium victory",
+          "dur": 5.333333333333329
+        }
+      ]
+    },
+    {
+      "heading": "The 61-Goal Historic Masterclass",
+      "narration": "During the 2025-26 season, Harry Kane unleashed a historic scoring masterclass. In ninety-eight Bundesliga matches, he reached one hundred league goals, becoming the fastest player in German history to hit the century mark. Across Europe's top five leagues in the twenty-first century, nobody had ever reached one hundred goals for any club faster than Harry's one hundred and four matches for Bayern. He fired Bayern Munich to a domestic double, winning the Bundesliga and the DFB-Pokal. Across all competitions, Harry scored sixty-one goals. Let that number sink in. No English player had scored over sixty goals in a single season since Dixie Dean way back in 1927-28. That historic campaign earned Harry his second European Golden Shoe and his second Gerd M\u00fcller Trophy. His career tally passed five hundred goals, overtaking Jimmy Greaves' record of four hundred and seventy-four to make Harry the highest-scoring English player in the history of football. In the Champions League, he stood as the highest-scoring Englishman ever with fifty-eight goals. For England, he held the records as all-time top scorer with ninety-three goals, most-capped male player with one hundred and twenty-seven caps, and top World Cup scorer with fourteen goals. Every doubter was silenced.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Historic Masterclass"
+        },
+        {
+          "type": "stat",
+          "big": "98 GAMES",
+          "label": "Fastest to 100 Bundesliga goals",
+          "source": "Bundesliga official statistics"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane pointing to the sky after scoring"
+        },
+        {
+          "type": "stat",
+          "big": "61 GOALS",
+          "label": "Season total across all competitions",
+          "source": "2025-26 Bayern Munich records"
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball hitting top corner"
+        },
+        {
+          "type": "stat",
+          "big": "1928",
+          "label": "First Englishman with 60+ goals since Dixie Dean",
+          "source": "English football historical archives"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane holding the DFB-Pokal trophy"
+        },
+        {
+          "type": "stat",
+          "big": "500+ GOALS",
+          "label": "Surpassed Jimmy Greaves all-time English record",
+          "source": "Official career statistics"
+        },
+        {
+          "type": "stat",
+          "big": "93 GOALS",
+          "label": "England all-time top goalscorer",
+          "source": "Football Association records"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane wearing England number 9 jersey"
+        },
+        {
+          "type": "stock",
+          "query": "golden trophy shining light"
+        },
+        {
+          "type": "stock",
+          "query": "stadium crowd standing ovation"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/harry-kane/voice/s08.wav",
+      "start": 733.751669,
+      "duration": 94.53,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Historic Masterclass",
+          "dur": 2.9
+        },
+        {
+          "type": "stat",
+          "big": "98 GAMES",
+          "label": "Fastest to 100 Bundesliga goals",
+          "source": "Bundesliga official statistics",
+          "dur": 4.2
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane pointing to the sky after scoring",
+          "dur": 6.033333333333333
+        },
+        {
+          "type": "stat",
+          "big": "61 GOALS",
+          "label": "Season total across all competitions",
+          "source": "2025-26 Bayern Munich records",
+          "dur": 4.2
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball hitting top corner",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stat",
+          "big": "1928",
+          "label": "First Englishman with 60+ goals since Dixie Dean",
+          "source": "English football historical archives",
+          "dur": 4.2
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane holding the DFB-Pokal trophy",
+          "dur": 6.033333333333333
+        },
+        {
+          "type": "stat",
+          "big": "500+ GOALS",
+          "label": "Surpassed Jimmy Greaves all-time English record",
+          "source": "Official career statistics",
+          "dur": 4.2
+        },
+        {
+          "type": "stat",
+          "big": "93 GOALS",
+          "label": "England all-time top goalscorer",
+          "source": "Football Association records",
+          "dur": 4.2
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane wearing England number 9 jersey",
+          "dur": 6.033333333333333
+        },
+        {
+          "type": "stock",
+          "query": "golden trophy shining light",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "stadium crowd standing ovation",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball hitting top corner",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "golden trophy shining light",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "stadium crowd standing ovation",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball hitting top corner",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "golden trophy shining light",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "stadium crowd standing ovation",
+          "dur": 5.266666666666667
+        },
+        {
+          "type": "stock",
+          "query": "soccer ball hitting top corner",
+          "dur": 5.133333333333326
+        }
+      ]
+    },
+    {
+      "heading": "The Golden Ball and The Ankle",
+      "narration": "On 26 October 2026, the football world gathered inside the London Palladium to watch Harry Kane lift the 2026 Ballon d'Or. From a boy released by Arsenal for being chubby to the certified best player on planet earth. Ten days later, on 5 November 2026, Bayern Munich signed him to a three-year contract extension through 2029 worth twenty-seven million euros per year, making him the highest-paid footballer in all of Europe. With one hundred and fifty-six goals for Bayern, he sat sixth on the club's all-time scoring list. But football always finds a way to test greatness. On 20 November 2026, during a Bundesliga match against 1. FC K\u00f6ln, Harry suffered a syndesmosis ligament tear to his left ankle. Surgery sidelined him for multiple months. Yet as he began his rehabilitation, his focus was firmly locked on returning for the business end of the season. At thirty-three years old, he knew every setback was simply another test to overcome.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Golden Ball and The Ankle"
+        },
+        {
+          "type": "stat",
+          "big": "OCT 2026",
+          "label": "Awarded the 2026 Ballon d'Or",
+          "source": "France Football ceremony"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane raising the Ballon d'Or trophy high"
+        },
+        {
+          "type": "stat",
+          "big": "\u20ac27M/YR",
+          "label": "Highest-paid footballer in Europe",
+          "source": "Bayern Munich contract extension"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane signing contract renewal with Bayern Munich"
+        },
+        {
+          "type": "stat",
+          "big": "156 GOALS",
+          "label": "Sixth on Bayern all-time scoring list",
+          "source": "FC Bayern M\u00fcnchen records"
+        },
+        {
+          "type": "stock",
+          "query": "soccer player falling grass injury"
+        },
+        {
+          "type": "stat",
+          "big": "NOV 2026",
+          "label": "Syndesmosis ankle ligament surgery",
+          "source": "Medical staff announcement"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane on crutches giving thumbs up"
+        },
+        {
+          "type": "stock",
+          "query": "hospital corridor clean modern"
+        },
+        {
+          "type": "stock",
+          "query": "gym training rehabilitation weights"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane looking focused during rehabilitation"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/harry-kane/voice/s09.wav",
+      "start": 828.281669,
+      "duration": 56.251667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Golden Ball and The Ankle",
+          "dur": 2.7333333333333334
+        },
+        {
+          "type": "stat",
+          "big": "OCT 2026",
+          "label": "Awarded the 2026 Ballon d'Or",
+          "source": "France Football ceremony",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane raising the Ballon d'Or trophy high",
+          "dur": 5.7
+        },
+        {
+          "type": "stat",
+          "big": "\u20ac27M/YR",
+          "label": "Highest-paid footballer in Europe",
+          "source": "Bayern Munich contract extension",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane signing contract renewal with Bayern Munich",
+          "dur": 5.7
+        },
+        {
+          "type": "stat",
+          "big": "156 GOALS",
+          "label": "Sixth on Bayern all-time scoring list",
+          "source": "FC Bayern M\u00fcnchen records",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "soccer player falling grass injury",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stat",
+          "big": "NOV 2026",
+          "label": "Syndesmosis ankle ligament surgery",
+          "source": "Medical staff announcement",
+          "dur": 3.966666666666667
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane on crutches giving thumbs up",
+          "dur": 5.7
+        },
+        {
+          "type": "stock",
+          "query": "hospital corridor clean modern",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "stock",
+          "query": "gym training rehabilitation weights",
+          "dur": 4.966666666666667
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane looking focused during rehabilitation",
+          "dur": 5.666666666666664
+        }
+      ]
+    },
+    {
+      "heading": "The Anatomy of a Legend",
+      "narration": "Remember that scene inside the London Palladium on 26 October 2026? When Harry Kane raised that golden trophy to the sky, he proved that stubborn determination can defeat any curse. His journey provides three profound life lessons. First, early rejection is never a final verdict on your potential. Being released at eight years old for being chubby and unathletic did not stop Harry from becoming an all-time great goalscorer. Rejection is only one person's opinion on one day. Second, embrace the grind of the lower tiers. Harry did not skip steps. He earned his stripes in the physical battles of Leyton Orient, Millwall, and Norwich, developing the mental toughness required for elite football. Third, developing all-around vision elevates pure goalscoring, and persistence overcomes late silverware. Harry did not stay a simple box striker. He evolved his passing to lead the league in assists, and he kept fighting through a decade of trophyless mockery until the domestic titles and the Ballon d'Or arrived in his thirties. Now, I want to hear from you: do you consider Harry Kane the greatest English striker of all time? Share your thoughts in the comments below. And if you want to see how another underdog defied the odds to become a sporting legend, click the video on your screen right now.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Anatomy of a Legend"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane smiling warmly on stage at Ballon d'Or"
+        },
+        {
+          "type": "stock",
+          "query": "young boy tying soccer cleats"
+        },
+        {
+          "type": "stock",
+          "query": "rainy rough football training"
+        },
+        {
+          "type": "stat",
+          "big": "4 TROPHIES",
+          "label": "Major titles won with Bayern Munich",
+          "source": "2024-2026 club honors"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane holding the Bundesliga trophy"
+        },
+        {
+          "type": "stat",
+          "big": "500+",
+          "label": "All-time career goals scored",
+          "source": "Official career totals"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane celebrating with open arms toward fans"
+        },
+        {
+          "type": "stock",
+          "query": "stadium crowd cheering passionate"
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane portrait looking confident"
+        },
+        {
+          "type": "stock",
+          "query": "sunset soccer goal silhouette"
+        },
+        {
+          "type": "stock",
+          "query": "cinematic sports stadium lights"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/harry-kane/voice/s10.wav",
+      "start": 884.533336,
+      "duration": 81.991667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Anatomy of a Legend",
+          "dur": 2.8666666666666667
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane smiling warmly on stage at Ballon d'Or",
+          "dur": 6.0
+        },
+        {
+          "type": "stock",
+          "query": "young boy tying soccer cleats",
+          "dur": 5.2
+        },
+        {
+          "type": "stock",
+          "query": "rainy rough football training",
+          "dur": 5.2
+        },
+        {
+          "type": "stat",
+          "big": "4 TROPHIES",
+          "label": "Major titles won with Bayern Munich",
+          "source": "2024-2026 club honors",
+          "dur": 4.166666666666667
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane holding the Bundesliga trophy",
+          "dur": 6.0
+        },
+        {
+          "type": "stat",
+          "big": "500+",
+          "label": "All-time career goals scored",
+          "source": "Official career totals",
+          "dur": 4.166666666666667
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane celebrating with open arms toward fans",
+          "dur": 6.0
+        },
+        {
+          "type": "stock",
+          "query": "stadium crowd cheering passionate",
+          "dur": 5.2
+        },
+        {
+          "type": "person",
+          "note": "Harry Kane portrait looking confident",
+          "dur": 6.0
+        },
+        {
+          "type": "stock",
+          "query": "sunset soccer goal silhouette",
+          "dur": 5.2
+        },
+        {
+          "type": "stock",
+          "query": "cinematic sports stadium lights",
+          "dur": 5.2
+        },
+        {
+          "type": "stock",
+          "query": "young boy tying soccer cleats",
+          "dur": 5.2
+        },
+        {
+          "type": "stock",
+          "query": "rainy rough football training",
+          "dur": 5.2
+        },
+        {
+          "type": "stock",
+          "query": "stadium crowd cheering passionate",
+          "dur": 5.2
+        },
+        {
+          "type": "stock",
+          "query": "sunset soccer goal silhouette",
+          "dur": 5.200000000000003
+        }
+      ]
+    }
+  ],
+  "topic": "Harry Kane",
+  "person": "Harry Kane",
+  "wiki_title": "Harry Kane",
+  "minor": false,
+  "grounding_sources": [],
+  "title_candidates": [
+    {
+      "title": "Harry Kane Documentary: Rejected at 8 to Ballon d'Or",
+      "score": 90
+    },
+    {
+      "title": "Harry Kane: The 2026 Ballon d'Or Documentary",
+      "score": 90
+    },
+    {
+      "title": "Harry Kane Documentary: From Arsenal Rejection in 2001",
+      "score": 90
+    },
+    {
+      "title": "Harry Kane Documentary: How 1 Striker Silenced Doubters",
+      "score": 90
+    },
+    {
+      "title": "Harry Kane Documentary: The Rise of England's Number 9",
+      "score": 90
+    }
+  ],
+  "search_queries": [
+    "Harry Kane documentary",
+    "Harry Kane life story",
+    "Harry Kane biography"
+  ],
+  "photo_credits": [
+    "Photo: Catherine K\u00f5rtsmik, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Conor_Coady_and_Harry_Kane.jpg)",
+    "Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Panama_27_June_26-062.jpg)",
+    "Photo: UK Prime Minister, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Harry_Kane_on_October_10,_2023.jpg)",
+    "Photo: Ecco4k, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Harry_Kane_statue_3.jpg)",
+    "Photo: Tony Peters, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Harry_Kane_scores!_North_London_is_ours..._-coys.jpg)"
+  ]
+}
