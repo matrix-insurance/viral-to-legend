@@ -1,0 +1,229 @@
+<!doctype html>
+<!-- Viral to Legend motion graphics, after the Lemo-Opuscar "Archive Light Table" style:
+     real photos on a cool backlit table, a loupe that lands on them, catalogue numbers and readings
+     pinned to the objects, one signal colour. Page contract: window.READY, window.DUR, window.render(t).
+     Query: type=title|stat|person|thumb, dur, a, b, c, idx, img, seed -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Serif;src:url(fonts/PlayfairDisplay.ttf);font-display:block}
+@font-face{font-family:Mono;src:url(fonts/IBMPlexMono-Regular.ttf);font-display:block}
+@font-face{font-family:Mono;font-weight:600;src:url(fonts/IBMPlexMono-SemiBold.ttf);font-display:block}
+@font-face{font-family:Sans;src:url(fonts/Inter.ttf);font-display:block}
+@font-face{font-family:Anton;src:url(fonts/Anton-Regular.ttf);font-display:block}
+html,body{margin:0;background:#0d0e10;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c"></canvas>
+<script>
+const Q = new URLSearchParams(location.search);
+const TYPE = Q.get('type') || 'title', A = Q.get('a') || '', B = Q.get('b') || '', C = Q.get('c') || '';
+const IDX = Q.get('idx') || '', SEED = +(Q.get('seed') || 1), IMG = Q.get('img');
+window.DUR = Math.max(1, +(Q.get('dur') || 5));
+const cv = document.getElementById('c'), W = innerWidth, H = innerHeight;
+cv.width = W; cv.height = H; const g = cv.getContext('2d');
+const SIGNAL = '#FF5A1F', INK = '#15171A', TABLE = [247, 249, 251];
+const SERIF = 'Serif, "DejaVu Serif", Georgia, serif', MONO = 'Mono, "DejaVu Sans Mono", monospace', SANS = 'Sans, "DejaVu Sans", sans-serif';
+
+// helpers (same easing family as the library's core/lib.js)
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x)), lerp = (a, b, t) => a + (b - a) * t;
+const seg = (t, a, b) => clamp((t - a) / (b - a), 0, 1), eo = t => 1 - Math.pow(1 - t, 3);
+const eio = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+function mulberry(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const rnd = mulberry(SEED * 9301 + 49297), ROT = (rnd() - .5) * .05;
+
+// static layers built once: diffuser noise on the table, dust anchored to the table
+const diff = document.createElement('canvas'); diff.width = W; diff.height = H;
+(() => { const d = diff.getContext('2d'), im = d.createImageData(W, H), r = mulberry(7);
+  for (let i = 0; i < im.data.length; i += 4) { const v = 128 + (r() - .5) * 14; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 22; }
+  d.putImageData(im, 0, 0); d.fillStyle = 'rgba(40,40,40,.35)';
+  for (let i = 0; i < 160; i++) { d.beginPath(); d.arc(r() * W, r() * H, r() * 1.6 + .3, 0, 7); d.fill(); }
+  d.strokeStyle = 'rgba(60,60,60,.12)'; d.lineWidth = .7;
+  for (let i = 0; i < 14; i++) { const x = r() * W, y = r() * H, a = r() * 6.3, l = 40 + r() * 160; d.beginPath(); d.moveTo(x, y); d.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); d.stroke(); }
+})();
+
+// the light table: desk, aluminium frame, emissive glass with soft falloff; on = 0..1 (flicker-on at start)
+function table(on) {
+  g.fillStyle = '#0d0e10'; g.fillRect(-W, -H, W * 3, H * 3);
+  const x0 = -120, y0 = -80, x1 = W + 120, y1 = H + 80;
+  g.fillStyle = '#5b6066'; g.fillRect(x0 - 26, y0 - 26, x1 - x0 + 52, y1 - y0 + 52);
+  g.fillStyle = '#8d939a'; g.fillRect(x0 - 10, y0 - 10, x1 - x0 + 20, y1 - y0 + 20);
+  const amb = lerp(.05, 1, on), [r, gg, b] = TABLE.map(v => Math.round(v * amb));
+  const gr = g.createRadialGradient(W * .5, H * .45, 60, W * .5, H * .5, W * .8);
+  gr.addColorStop(0, `rgb(${r},${gg},${b})`);
+  gr.addColorStop(1, `rgb(${Math.round(r * .9)},${Math.round(gg * .91)},${Math.round(b * .93)})`);
+  g.fillStyle = gr; g.fillRect(x0, y0, x1 - x0, y1 - y0);
+  g.globalAlpha = on; g.drawImage(diff, 0, 0); g.globalAlpha = 1;
+}
+function flicker(t) {  // starter clicks: two quick dips, then steady
+  const k = seg(t, 0, .55); if (k >= 1) return 1;
+  return clamp(eo(k) * (1 - .55 * Math.exp(-Math.pow((t - .18) / .04, 2)) - .4 * Math.exp(-Math.pow((t - .33) / .03, 2))), 0, 1);
+}
+// text that wipes in from the left with a 1 px bright leading edge
+function wipeText(txt, x, y, font, color, k, maxW) {
+  g.font = font; const w = Math.min(maxW || 1e9, g.measureText(txt).width), m = g.measureText('M').width * 1.35;
+  if (k <= 0) return w;
+  g.save(); g.beginPath(); g.rect(x - 4, y - m, (w + 8) * k, m * 1.6); g.clip();
+  g.fillStyle = color; g.fillText(txt, x, y, maxW); g.restore();
+  if (k < 1) { g.fillStyle = SIGNAL; g.fillRect(x + w * k, y - m * .82, 2, m * 1.05); }
+  return w;
+}
+function wrap(txt, font, maxW) {
+  g.font = font; const out = []; let line = '';
+  for (const w of txt.split(/\s+/)) { const t = line ? line + ' ' + w : w; if (g.measureText(t).width > maxW && line) { out.push(line); line = w; } else line = t; }
+  if (line) out.push(line); return out;
+}
+function anchor(x, y, k) {  // anchor dot + ring, the style's way of pinning a label to an object
+  if (k <= 0) return; g.fillStyle = SIGNAL; g.beginPath(); g.arc(x, y, 6 * eo(k), 0, 7); g.fill();
+  g.strokeStyle = SIGNAL; g.lineWidth = 2; g.beginPath(); g.arc(x, y, 6 + 10 * eo(k), 0, 7); g.stroke();
+}
+function leader(x0, y0, x1, y1, k) {
+  if (k <= 0) return; g.strokeStyle = SIGNAL; g.lineWidth = 2; g.beginPath(); g.moveTo(x0, y0);
+  g.lineTo(lerp(x0, x1, eo(k)), lerp(y0, y1, eo(k))); g.stroke();
+}
+function plate(x, y, w, h, a) { g.fillStyle = `rgba(14,15,17,${.82 * a})`; roundRect(x, y, w, h, 10); g.fill();
+  g.fillStyle = SIGNAL; g.globalAlpha = a; g.fillRect(x, y + h - 3, w, 3); g.globalAlpha = 1; }
+function roundRect(x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+// backlit paper: warm transmission, brighter at the edges
+function paper(x, y, w, h, rot) {
+  g.save(); g.translate(x + w / 2, y + h / 2); g.rotate(rot);
+  g.shadowColor = 'rgba(0,0,0,.18)'; g.shadowBlur = 24; g.shadowOffsetY = 6;
+  const gr = g.createRadialGradient(0, 0, 10, 0, 0, Math.max(w, h) * .7);
+  gr.addColorStop(0, '#efe6d3'); gr.addColorStop(1, '#fbf5e8'); g.fillStyle = gr; g.fillRect(-w / 2, -h / 2, w, h);
+  g.shadowColor = 'transparent'; g.strokeStyle = 'rgba(120,100,70,.25)'; g.lineWidth = 1; g.strokeRect(-w / 2, -h / 2, w, h);
+  g.restore();
+}
+function grain(t) {  // fine moving grain, reseeded every 2 frames
+  const r = mulberry(Math.floor(t * 12) + 3); g.fillStyle = 'rgba(0,0,0,.05)';
+  for (let i = 0; i < 900; i++) g.fillRect(r() * W, r() * H, 1.2, 1.2);
+}
+function vignette() { const v = g.createRadialGradient(W / 2, H / 2, H * .45, W / 2, H / 2, H * 1.05);
+  v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.42)'); g.fillStyle = v; g.fillRect(0, 0, W, H); }
+
+let img = null;
+const D = () => window.DUR;
+
+// ---------- chapter card ----------
+function drawTitle(t) {
+  const push = lerp(1, 1.05, eio(seg(t, 0, D())));
+  g.save(); g.translate(W / 2, H / 2); g.scale(push, push); g.translate(-W / 2, -H / 2);
+  table(flicker(t));
+  const k = eo(seg(t, .25, .95)), cw = 1180, ch = 470, cx = lerp(W + 200, W / 2 - cw / 2, k), cy = H / 2 - ch / 2 - 40;
+  const rot = lerp(-.05, -.018, k);
+  paper(cx, cy, cw, ch, rot);
+  g.save(); g.translate(cx + cw / 2, cy + ch / 2); g.rotate(rot); g.translate(-cw / 2, -ch / 2);
+  const kt = seg(t, .8, 1.5);
+  wipeText(IDX ? `FILE ${IDX}` : 'FILE', 70, 96, `600 30px ${MONO}`, SIGNAL, seg(t, .7, 1.1));
+  wipeText('VIRAL TO LEGEND · CASE NOTES', cw - 70 - 520, 96, `24px ${MONO}`, '#6b6458', seg(t, .8, 1.2), 520);
+  const lines = wrap(A.toUpperCase(), `400 92px ${SERIF}`, cw - 140).slice(0, 2);
+  lines.forEach((l, i) => wipeText(l, 70, 230 + i * 104, `400 92px ${SERIF}`, INK, seg(t, .85 + i * .25, 1.45 + i * .25), cw - 140));
+  const uy = 230 + (lines.length - 1) * 104 + 34, uk = eo(seg(t, 1.4, 1.9));
+  g.fillStyle = SIGNAL; g.fillRect(70, uy, 260 * uk, 5);
+  if (B) wipeText(B, 70, uy + 72, `30px ${MONO}`, '#4a463f', seg(t, 1.6, 2.1), cw - 140);
+  g.restore(); anchor(cx + 40, cy + ch + 30, seg(t, 1.2, 1.6));
+  g.restore();
+}
+
+// ---------- reading card (a number, a year, a record) ----------
+function drawStat(t) {
+  const push = lerp(1.03, 1, eio(seg(t, 0, D())));
+  g.save(); g.translate(W / 2, H / 2); g.scale(push, push); g.translate(-W / 2, -H / 2);
+  table(1);
+  // the record slip the number comes from
+  const sx = 210, sy = 250, sw = 520, sh = 600, k = eo(seg(t, 0, .6));
+  paper(lerp(-600, sx, k), sy, sw, sh, -.035);
+  g.save(); g.translate(lerp(-600, sx, k) + sw / 2, sy + sh / 2); g.rotate(-.035); g.translate(-sw / 2, -sh / 2);
+  g.fillStyle = 'rgba(40,36,30,.22)'; for (let i = 0; i < 13; i++) g.fillRect(50, 150 + i * 30, (i % 4 === 3 ? 230 : 400) * (.7 + .3 * ((i * 37) % 10) / 10), 9);
+  wipeText(IDX ? `REC. ${IDX}` : 'RECORD', 50, 90, `600 26px ${MONO}`, SIGNAL, seg(t, .4, .8));
+  const hl = seg(t, .7, 1.1); g.fillStyle = `rgba(255,90,31,${.22 * hl})`; g.fillRect(44, 262, 420 * eo(hl), 26);
+  g.restore();
+  // leader from the lit line to the reading
+  const ax = sx + 470, ay = sy + 270; anchor(ax, ay, seg(t, .9, 1.2)); leader(ax, ay, 880, 470, seg(t, 1.0, 1.4));
+  // reading plate: label above, big number counting up, source below
+  const px = 880, py = 330, pw = 900, ph = 380, pa = eo(seg(t, 1.1, 1.5)); plate(px, py, pw, ph, pa);
+  if (pa > 0) {
+    wipeText((B || '').toUpperCase(), px + 50, py + 80, `26px ${SANS}`, '#c9ced6', seg(t, 1.3, 1.8), pw - 100);
+    const m = /^([^0-9]*)([0-9][0-9,]*\.?[0-9]*)(.*)$/.exec(A); let big = A;
+    if (m) { const v = parseFloat(m[2].replace(/,/g, '')), dec = (m[2].split('.')[1] || '').length, c = eo(seg(t, 1.3, 2.3)) * v;
+      const yearLike = /^\d{4}$/.test(m[2]);
+      big = m[1] + (yearLike ? (t < 2.3 ? Math.round(lerp(v - 40, v, eo(seg(t, 1.3, 2.3)))) : v) : c.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec })) + m[3]; }
+    g.font = `600 ${A.length > 9 ? 104 : 140}px ${MONO}`; g.fillStyle = '#ffffff'; g.globalAlpha = seg(t, 1.3, 1.6);
+    g.fillText(big, px + 50, py + 240, pw - 100); g.globalAlpha = 1;
+    if (C) wipeText(('SOURCE: ' + C).toUpperCase(), px + 50, py + ph - 40, `20px ${MONO}`, '#96a2b0', seg(t, 1.8, 2.4), pw - 100);
+  }
+  g.restore();
+}
+
+// ---------- a real photograph on the table, a loupe lands on the face ----------
+function drawPerson(t) {
+  const iw = img.naturalWidth, ih = img.naturalHeight, maxH = H * .74, maxW = W * .55;
+  const s = Math.min(maxH / ih, maxW / iw), pw = iw * s, ph = ih * s, bd = 22;
+  const rot = ROT, side = SEED % 2 ? -1 : 1;
+  const px = W / 2 - pw / 2 + side * 180, py = H / 2 - ph / 2 - 30;
+  const lx = px + pw / 2, ly = py + ph * .32;   // loupe target: upper middle of a portrait, where the face usually is
+  // camera: glide toward the photo, then push while the loupe is down
+  const kg = eio(seg(t, 0, D())), z = lerp(1, 1.16, kg), fx = lerp(W / 2, lx, kg * .6), fy = lerp(H / 2, ly, kg * .5);
+  g.save(); g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-fx, -fy);
+  table(1);
+  g.save(); g.translate(px + pw / 2, py + ph / 2); g.rotate(rot);
+  g.shadowColor = 'rgba(0,0,0,.28)'; g.shadowBlur = 30; g.shadowOffsetY = 10;
+  g.fillStyle = '#fbfaf6'; g.fillRect(-pw / 2 - bd, -ph / 2 - bd, pw + bd * 2, ph + bd * 2 + 40);
+  g.shadowColor = 'transparent'; g.drawImage(img, -pw / 2, -ph / 2, pw, ph);
+  g.font = `16px ${MONO}`; g.fillStyle = '#7a7468'; g.fillText((IDX ? 'NO. ' + IDX + '  ' : '') + 'WIKIMEDIA COMMONS', -pw / 2, ph / 2 + bd + 22);
+  g.restore();
+  // the loupe: lands with a fast ease-out, magnifies 2.3x inside, black ring with a bevel highlight
+  const tl = D() * .3, land = eo(seg(t, tl, tl + .4)), R = 170;
+  if (land > 0) {
+    const sc = lerp(1.35, 1, land), r = R * sc;
+    g.save(); g.globalAlpha = land;
+    g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 40 * sc; g.shadowOffsetY = 18 * sc;
+    g.beginPath(); g.arc(lx, ly, r + 16, 0, 7); g.fillStyle = 'rgba(210,225,235,.35)'; g.fill(); g.shadowColor = 'transparent';
+    g.save(); g.beginPath(); g.arc(lx, ly, r, 0, 7); g.clip();
+    const M = 2.3; g.translate(lx, ly); g.scale(M, M); g.translate(-lx, -ly);
+    g.translate(px + pw / 2, py + ph / 2); g.rotate(rot); g.drawImage(img, -pw / 2, -ph / 2, pw, ph);
+    g.restore();
+    const ring = g.createLinearGradient(lx - r, ly - r, lx + r, ly + r); ring.addColorStop(0, '#3a3d42'); ring.addColorStop(.5, '#0b0c0e'); ring.addColorStop(1, '#22252a');
+    g.lineWidth = 16; g.strokeStyle = ring; g.beginPath(); g.arc(lx, ly, r + 8, 0, 7); g.stroke();
+    g.lineWidth = 2; g.strokeStyle = 'rgba(255,255,255,.45)'; g.beginPath(); g.arc(lx, ly, r + 1, Math.PI * 1.05, Math.PI * 1.6); g.stroke();
+    g.restore();
+  }
+  g.restore();
+  // caption plate in screen space (kept above the subtitle area)
+  const ca = eo(seg(t, tl + .5, tl + .9));
+  if (ca > 0 && (A || C)) {
+    const bx = side > 0 ? 90 : W - 90 - 760, by = 640, bw = 760, bh = C ? 170 : 110;
+    plate(bx, by, bw, bh, ca);
+    wipeText(A, bx + 40, by + 70, `400 48px ${SERIF}`, '#ffffff', seg(t, tl + .7, tl + 1.3), bw - 80);
+    if (C) wipeText(C.toUpperCase(), bx + 40, by + 125, `18px ${MONO}`, '#96a2b0', seg(t, tl + 1.0, tl + 1.6), bw - 80);
+  }
+}
+
+// ---------- thumbnail (1280x720 still) ----------
+function drawThumb() {
+  g.fillStyle = '#0b0b0e'; g.fillRect(0, 0, W, H);
+  const gl = g.createRadialGradient(W * .72, H * .45, 40, W * .72, H * .5, W * .55);
+  gl.addColorStop(0, 'rgba(255,90,31,.55)'); gl.addColorStop(.45, 'rgba(120,40,20,.25)'); gl.addColorStop(1, 'rgba(0,0,0,0)');
+  g.fillStyle = gl; g.fillRect(0, 0, W, H);
+  if (img) { const s = Math.min(H * 1.08 / img.naturalHeight, W * .62 / img.naturalWidth), w = img.naturalWidth * s, h = img.naturalHeight * s;
+    g.save(); g.shadowColor = 'rgba(255,120,60,.9)'; g.shadowBlur = 34; g.drawImage(img, W - w + w * .04, H - h, w, h); g.restore(); }
+  const lines = (A || 'THE RISE').toUpperCase().split('|').slice(0, 3), big = lines.length > 2 ? 118 : 142;
+  let y = H * .5 - (lines.length - 1) * big * .55;
+  lines.forEach((l, i) => {
+    g.font = `${big}px Anton, Impact, "DejaVu Sans", sans-serif`; const w = Math.min(g.measureText(l).width, W * .58);
+    if (i === 1) { g.fillStyle = '#f5b700'; g.fillRect(40, y - big * .86, w + 40, big * 1.02); g.fillStyle = '#0b0b0e'; }
+    else { g.fillStyle = '#000'; g.fillText(l, 66, y + 6, W * .58); g.fillStyle = '#ffffff'; }
+    g.fillText(l, 60, y, W * .58); y += big * 1.08;
+  });
+  if (B) { g.font = `600 30px ${MONO}`; const w = g.measureText(B.toUpperCase()).width + 36; g.fillStyle = '#d7263d'; g.fillRect(52, 40, w, 52); g.fillStyle = '#fff'; g.fillText(B.toUpperCase(), 70, 77); }
+}
+
+window.render = t => {
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  if (TYPE === 'thumb') { drawThumb(); return; }
+  if (TYPE === 'person' && img) drawPerson(t); else if (TYPE === 'stat') drawStat(t); else drawTitle(t);
+  grain(t); vignette();
+};
+(async () => {
+  if (IMG) { img = new Image(); img.src = IMG; try { await img.decode(); } catch (e) { img = null; } }
+  await document.fonts.load(`92px ${SERIF}`).catch(() => {}); await document.fonts.load(`30px ${MONO}`).catch(() => {});
+  await document.fonts.load('100px Anton').catch(() => {}); await document.fonts.ready;
+  window.render(0); window.READY = true;
+})();
+</script></body></html>

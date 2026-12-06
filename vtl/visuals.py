@@ -211,6 +211,8 @@ class People:
     def __init__(self, name, wiki_title, cache: Path):
         from . import sources
         self.cache = cache
+        self.name = name
+        self.last = None
         self.photos = []
         self.used = []
         try:
@@ -227,6 +229,7 @@ class People:
             self.i += 1
             try:
                 path = sources.download(ph["url"], self.cache)
+                self.last = ph
                 if ph not in self.used:
                     self.used.append(ph)
                 return path
@@ -256,12 +259,27 @@ def render_beat(beat, dur, out_mp4: Path, stock: Stock, tmp: Path, people=None):
     tmp.mkdir(parents=True, exist_ok=True)
     frames = max(1, int(round(dur * FPS)))
     vf_cover = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1"
+    from . import lemo
+    seed = int(hashlib.md5(out_mp4.stem.encode()).hexdigest()[:6], 16) % 997 + 1
+    chap = beat.get("chapter", "")
     if t == "person":
         path = people.get() if people else None
         if path:
+            ph = people.last or {}
+            credit = f"Photo: {ph.get('artist', 'Unknown')} · {ph.get('license', '')} · Wikimedia Commons"
+            if lemo.enabled() and lemo.render_clip("person", dur, out_mp4, a=people.name, c=credit, idx=chap,
+                                                   img=path, seed=seed):
+                return
             _portrait(path, frames, out_mp4)
             return
         beat = {"type": "stock", "query": beat.get("query") or "spotlight stage"}
+    if t == "title" and lemo.enabled() and lemo.render_clip(
+            "title", dur, out_mp4, a=beat.get("text", ""), b=beat.get("sub", ""), idx=chap, seed=seed):
+        return
+    if t == "stat" and lemo.enabled() and lemo.render_clip(
+            "stat", dur, out_mp4, a=str(beat.get("big", "")), b=beat.get("label", ""), c=beat.get("source", ""),
+            idx=chap, seed=seed):
+        return
     if t in ("stat", "title"):
         png = tmp / (out_mp4.stem + ".png")
         (stat_card if t == "stat" else title_card)(beat, png)

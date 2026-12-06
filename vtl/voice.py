@@ -35,10 +35,25 @@ def duration(path):
     return float(out)
 
 
-def _gemini(text, out_wav):
+def scene_note(i, n, heading):
+    """Per-section acting direction: the arc of a documentary, not one flat read."""
+    if i == 0:
+        mood = "cold open: hushed, tense, intimate, like the opening of a film; let the hook land, then lean in"
+    elif i == n - 1:
+        mood = "finale: warm, rising, inspiring; slow down on the three lessons, smile in the voice on the last line"
+    elif i < n * 0.35:
+        mood = "the early years: reflective, curious, a little nostalgic"
+    elif i < n * 0.7:
+        mood = "the struggle and the turning point: tension builds, short pauses before each setback and each reveal"
+    else:
+        mood = "the rise: energy and momentum, proud but never shouting"
+    return f"Scene {i + 1} of {n}, '{heading}'. Delivery for this scene: {mood}.\n"
+
+
+def _gemini(text, out_wav, note=""):
     from .script import gemini_keys
     keys = gemini_keys()
-    body = {"contents": [{"parts": [{"text": NOTES + text}]}],
+    body = {"contents": [{"parts": [{"text": NOTES.replace("#### TRANSCRIPT", note + "#### TRANSCRIPT") + text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}
     last = None
@@ -180,7 +195,8 @@ def narrate(script, work):
         if not wav.exists():
             if engine == "gemini":
                 try:
-                    used = _gemini(sec["narration"], wav)
+                    used = _gemini(sec["narration"], wav,
+                                   scene_note(i, len(script["sections"]), sec.get("heading", "")))
                     print(f"  voice s{i}: gemini {used} ({GEMINI_VOICE})")
                 except RuntimeError as e:
                     print("  !! falling back to edge-tts for this section:", str(e)[:200])

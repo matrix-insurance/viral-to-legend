@@ -41,3 +41,9 @@ Zernio mein YouTube channel **Viral to Legend** connect hona chahiye (naam mein 
 
 ## Captions
 Har section ki awaaz alag se Whisper (small.en) se suni jaati hai aur script ke apne words un timings par lagte hain, is liye captions awaaz se aage peeche nahi hote. Captions band karne hon to Settings > Secrets and variables > Actions > **Variables** > `CAPTIONS` = `off`.
+
+## Animations (Lemo-Opuscar)
+Chapter cards, number/year cards, photo beats (photo on a backlit light table with a loupe zooming on the face, catalogue labels, photo credit) and the thumbnail are drawn by `vtl/lemo/index.html` in the Lemo-Opuscar "Archive Light Table" style and rendered by the library's headless-Chrome tools (github.com/lemomo-ai/lemo-opuscar). If the toolkit fails to install, the old plain cards are used automatically. Turn off: Variables > `LEMO` = `off`.
+
+## Voice
+Gemini TTS (voice `Charon`, change with Variables > `GEMINI_VOICE`) with per-scene acting direction: hushed cold open, reflective early years, tension at the turning point, energy in the rise, warm inspiring finale.

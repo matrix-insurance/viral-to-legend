@@ -47,6 +47,18 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Lemo-Opuscar motion graphics toolkit
+        continue-on-error: true   # if it fails, the pipeline falls back to plain cards
+        run: |
+          git clone --depth 1 https://github.com/lemomo-ai/lemo-opuscar "$HOME/lemo-opuscar"
+          cd "$HOME/lemo-opuscar" && npm ci --no-audit --no-fund
+          node node_modules/playwright-core/cli.js install --with-deps chromium-headless-shell
+          echo "LEMO_LIB=$HOME/lemo-opuscar" >> "$GITHUB_ENV"
+
       - name: Run pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -59,6 +71,7 @@ jobs:
           VOICE: ${{ vars.VOICE || 'en-US-AndrewMultilingualNeural' }}
           GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Charon' }}
           CAPTIONS: ${{ vars.CAPTIONS || 'on' }}
+          LEMO: ${{ vars.LEMO || 'on' }}
           TTS_ENGINE: ${{ vars.TTS_ENGINE || 'gemini' }}
           UPLOAD: ${{ github.event_name != 'workflow_dispatch' && 'true' || inputs.upload }}
         run: |

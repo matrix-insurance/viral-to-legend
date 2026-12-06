@@ -12,7 +12,8 @@ MUSIC_DIR = config.ROOT / "assets" / "music"
 
 def plan_beats(script):
     """Split each section's duration into beats of ~6.5s; fill extra beats by reusing stock queries."""
-    for sec in script["sections"]:
+    n_sec = len(script["sections"])
+    for si, sec in enumerate(script["sections"]):
         d = sec["duration"]
         given = list(sec["visuals"])
         n = max(len(given), math.ceil(d / config.SECONDS_PER_BEAT))
@@ -33,7 +34,8 @@ def plan_beats(script):
         # snap to frames, fix rounding on the last beat
         durs = [round(x * config.FPS) / config.FPS for x in durs]
         durs[-1] = round(d * config.FPS) / config.FPS - sum(durs[:-1])
-        sec["beats"] = [dict(b, dur=x) for b, x in zip(beats, durs)]
+        chap = f"{si + 1:02d} / {n_sec:02d}"
+        sec["beats"] = [dict(b, dur=x, chapter=chap) for b, x in zip(beats, durs)]
 
 
 def _ass_time(t):
@@ -169,8 +171,22 @@ def build(script, work: Path, narration: Path, words, out_mp4: Path):
             f = people.get()
             if f:
                 faces.append(f)
-        best = thumbs.candidates(spec, out_mp4.parent / "thumbs", person_files=faces)[0]
-        thumb.write_bytes(best.read_bytes())
+        from . import lemo
+        made = False
+        if lemo.enabled() and faces:  # Lemo-rendered thumbnail: person cut-out with warm rim, Anton lines, gold box
+            try:
+                from PIL import Image
+                cut = thumbs._cutout(Image.open(faces[0]).convert("RGB"))
+                cpng = out_mp4.parent / "thumbs" / "cutout.png"
+                cpng.parent.mkdir(parents=True, exist_ok=True)
+                cut.save(cpng)
+                lines = [ln.get("text", "") for ln in spec.get("lines", [])][:3]
+                made = lemo.thumbnail(thumb, lines, spec.get("badge", ""), cpng)
+            except Exception as e:
+                print("  lemo thumbnail skipped:", e)
+        if not made:
+            best = thumbs.candidates(spec, out_mp4.parent / "thumbs", person_files=faces)[0]
+            thumb.write_bytes(best.read_bytes())
     except Exception as e:
         print("  new thumbnail failed, using basic one:", e)
         visuals.thumbnail(script, stock, thumb)
