@@ -176,7 +176,9 @@ def build(script, work: Path, narration: Path, words, out_mp4: Path):
         if lemo.enabled() and faces:  # Lemo-rendered thumbnail: person cut-out with warm rim, Anton lines, gold box
             try:
                 from PIL import Image
-                cut = thumbs._cutout(Image.open(faces[0]).convert("RGB"))
+                # tallest photo first (portraits beat wide match shots), keep only the biggest cut-out blob
+                faces.sort(key=lambda f: -(Image.open(f).height / max(1, Image.open(f).width)))
+                cut = thumbs.main_subject(thumbs._cutout(Image.open(faces[0]).convert("RGB")))
                 cpng = out_mp4.parent / "thumbs" / "cutout.png"
                 cpng.parent.mkdir(parents=True, exist_ok=True)
                 cut.save(cpng)

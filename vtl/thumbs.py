@@ -51,6 +51,27 @@ def _cutout(img):
     return cut.crop(bbox) if bbox else cut
 
 
+def main_subject(cut):
+    """Keep only the largest connected figure of a cut-out (drops background people), cropped tight."""
+    try:
+        import numpy as np
+        from scipy import ndimage
+        a = np.array(cut)[:, :, 3] > 40
+        lab, n = ndimage.label(a)
+        if n > 1:
+            sizes = ndimage.sum(a, lab, range(1, n + 1))
+            keep = lab == (int(np.argmax(sizes)) + 1)
+            arr = np.array(cut)
+            arr[:, :, 3] = np.where(keep, arr[:, :, 3], 0)
+            from PIL import Image
+            cut = Image.fromarray(arr)
+        box = cut.getbbox()
+        return cut.crop(box) if box else cut
+    except Exception as e:
+        print("  main_subject skipped:", e)
+        return cut
+
+
 def _background(accent):
     bg = Image.new("RGB", (TW, TH), (10, 10, 14))
     glow = Image.new("RGB", (TW, TH), COLORS.get(accent, COLORS["gold"]))

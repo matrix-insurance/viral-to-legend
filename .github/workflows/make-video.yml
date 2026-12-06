@@ -17,6 +17,8 @@ on:
   schedule:
     - cron: "30 10 * * *"         # TREND research: every day 3:30 PM Pakistan
     - cron: "30 15 * * 0,2,4,6"   # documentary: Sun, Tue, Thu, Sat 8:30 PM Pakistan (public next day 12 PM US Eastern)
+    - cron: "45 12 * * *"         # backup TREND (GitHub sometimes skips schedules); does nothing if today's research exists
+    - cron: "50 18 * * 0,2,4,6"   # backup documentary; does nothing if today's documentary exists
 
 permissions:
   contents: write
@@ -80,6 +82,8 @@ jobs:
           TOPIC="${{ inputs.topic }}"
           if [ "${{ github.event_name }}" = "push" ]; then TOPIC="$(head -n1 triggers/run.txt | sed 's/^#.*//')"; fi
           if [ "${{ github.event.schedule }}" = "30 10 * * *" ]; then TOPIC="TREND"; fi
+          if [ "${{ github.event.schedule }}" = "45 12 * * *" ]; then TOPIC="TREND"; export BACKUP_RUN=1; fi
+          if [ "${{ github.event.schedule }}" = "50 18 * * 0,2,4,6" ]; then export BACKUP_RUN=1; fi
           python -u -m vtl.main --topic "$TOPIC" 2>&1 | tee logs/last-run.log
 
       - name: Keep the video for 14 days (download from this run)
@@ -101,5 +105,5 @@ jobs:
           git config user.name "vtl-bot"
           git config user.email "vtl-bot@users.noreply.github.com"
           for p in output topics.csv logs cache samples thumbs research; do [ -e "$p" ] && git add "$p"; done
-          git commit -m "Run: ${{ github.event.schedule == '30 10 * * *' && 'trend research' || 'documentary' }} $(date -u +%F)" || echo "nothing to commit"
+          git commit -m "Run: ${{ (github.event.schedule == '30 10 * * *' || github.event.schedule == '45 12 * * *') && 'trend research' || 'documentary' }} $(date -u +%F)" || echo "nothing to commit"
           git pull --rebase -q && git push

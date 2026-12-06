@@ -91,7 +91,11 @@ def main():
     ap.add_argument("--no-upload", action="store_true")
     a = ap.parse_args()
     cmd = a.topic.strip().upper()
+    backup = os.environ.get("BACKUP_RUN") == "1"
     if cmd.startswith("TREND"):
+        if backup and (config.ROOT / "research" / f"trends-{date.today()}.md").exists():
+            print("Backup trend run: today's research already exists, nothing to do.")
+            raise SystemExit(0)
         trends.run()
         raise SystemExit(0)
     if cmd.startswith("THUMB"):
@@ -134,6 +138,9 @@ def main():
         now = bool(re.search(r"\bnow\b", extra.lower()))
         md = re.search(r"date\s+(\d{4}-\d{2}-\d{2})", extra)
         fixed_date = md.group(1) if md else None
+    if backup and any(config.OUTPUT.glob(f"{date.today()}-*")):
+        print("Backup documentary run: today's documentary was already made, nothing to do.")
+        raise SystemExit(0)
     if a.topic.strip():
         person, angle, why = a.topic.strip(), "motivational", ""
         for r in trends.read_topics():
