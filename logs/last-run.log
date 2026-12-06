@@ -1,124 +1,1 @@
-Researching: Brad Marchand
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] quota hit, switching to key #2
-  [gemini] quota hit, switching to key #1
-  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
-  [gemini] quota hit, switching to key #2
-  [gemini] quota hit, switching to key #1
-  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
-  Google Search grounding not available on this key. Using Wikipedia + news only.
-  [gemini] gemini-3.8-flash ok (9879 chars)
-  [gemini] gemini-3.8-flash ok (1042 chars)
-  hook  71 [Unclassified] You probably think Brad Marchand was born an elite scorer, but Boston almost cut him before his legendary 2011 playoff run.
-  hook  49 [Unclassified] Critics told Brad Marchand his vicious temper would kill his career, but you saw him turn that rage into 100-point seasons.
-  hook  43 [The Direct Address] If you only know Brad Marchand as hockey's dirtiest villain, you missed the exact moment he became an elite champion.
-Writing script
-  [gemini] gemini-3.8-flash ok (25906 chars)
-Review pass 1 (words=2091)
-  [gemini] gemini-3.8-flash ok (32445 chars)
-  [gemini] gemini-3.8-flash ok (1252 chars)
-  title  96 Brad Marchand Story: From Benched in 2008 into NHL Greatness  issues=['mobile', 'thumb-length']
-  title  94 Brad Marchand Story: 71st Pick BANNED by Boston in 2008  issues=['mobile', 'thumb-length']
-  title  94 Brad Marchand Story: 38-Year-Old Star WON Over Boston  issues=['mobile', 'thumb-length']
-Final words: 2445 sections: 10
-  voice s0: gemini gemini-3.8-flash-tts (Charon)
-  voice s0: 100.0s
-  voice s1: gemini gemini-3.8-flash-tts (Charon)
-  voice s1: 96.1s
-  voice s2: gemini gemini-3.8-flash-tts (Charon)
-  voice s2: 95.9s
-  voice s3: gemini gemini-3.8-flash-tts (Charon)
-  voice s3: 87.2s
-  voice s4: gemini gemini-3.8-flash-tts (Charon)
-  voice s4: 85.9s
-  voice s5: gemini gemini-3.8-flash-tts (Charon)
-  voice s5: 106.1s
-  voice s6: gemini gemini-3.8-flash-tts (Charon)
-  voice s6: 100.4s
-  voice s7: gemini gemini-3.8-flash-tts (Charon)
-  voice s7: 103.3s
-  voice s8: gemini gemini-3.8-flash-tts (Charon)
-  voice s8: 85.9s
-  voice s9: gemini gemini-3.1-flash-tts-preview (Charon)
-  voice s9: 121.5s
-  aligning captions (whisper)
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  captions aligned: 96% of script words matched the audio
-  captions aligned: 97% of script words matched the audio
-  captions aligned: 95% of script words matched the audio
-  captions aligned: 96% of script words matched the audio
-  captions aligned: 95% of script words matched the audio
-  captions aligned: 94% of script words matched the audio
-  captions aligned: 95% of script words matched the audio
-  captions aligned: 92% of script words matched the audio
-  captions aligned: 94% of script words matched the audio
-  captions aligned: 96% of script words matched the audio
-  person photos available: 8
-  visuals s0: 20 beats
-  visuals s1: 19 beats
-  visuals s2: 19 beats
-  visuals s3: 17 beats
-  visuals s4: 17 beats
-  visuals s5: 21 beats
-  visuals s6: 20 beats
-  visuals s7: 20 beats
-  visuals s8: 17 beats
-  visuals s9: 24 beats
-[0;93m2026-12-05 22:49:43.190030728 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
-  0%|                                               | 0.00/179M [00:00<?, ?B/s]  5%|██                                    | 9.79M/179M [00:00<00:01, 97.8MB/s] 12%|████▋                                  | 21.6M/179M [00:00<00:01, 110MB/s] 19%|███████▎                               | 33.4M/179M [00:00<00:01, 114MB/s] 25%|█████████▊                             | 44.8M/179M [00:00<00:01, 114MB/s] 31%|████████████▎                          | 56.2M/179M [00:00<00:01, 114MB/s] 38%|██████████████▊                        | 68.1M/179M [00:00<00:00, 116MB/s] 45%|█████████████████▌                     | 80.3M/179M [00:00<00:00, 117MB/s] 52%|████████████████████▏                  | 92.4M/179M [00:00<00:00, 119MB/s] 58%|███████████████████████▍                | 104M/179M [00:00<00:00, 119MB/s] 65%|██████████████████████████              | 117M/179M [00:01<00:00, 120MB/s] 72%|████████████████████████████▊           | 129M/179M [00:01<00:00, 120MB/s] 79%|███████████████████████████████▍        | 141M/179M [00:01<00:00, 120MB/s] 85%|██████████████████████████████████▏     | 153M/179M [00:01<00:00, 120MB/s] 92%|████████████████████████████████████▉   | 165M/179M [00:01<00:00, 120MB/s] 99%|███████████████████████████████████████▌| 177M/179M [00:01<00:00, 120MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.35TB/s]
-  [gemini] gemini-3.8-flash ok (862 chars)
-  short 12-44s hook=39 Brad Marchand Refuses to Break
-  short 292-333s hook=49 The Lowest Point of Marchand's Career
-  short 430-464s hook=40 How Marchand Conquered Vancouver
-  short0: 39.1s
-   gemini-3.8-flash-tts: suspicious pace 68 wpm
-   gemini-3.1-flash-tts-preview: suspicious pace 101 wpm
-   gemini-3.8-flash-lite-tts: suspicious pace 24 wpm
-  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 24 wpm
-   gemini-3.8-flash-tts: suspicious pace 59 wpm
-   gemini-3.1-flash-tts-preview: suspicious pace 92 wpm
-   gemini-3.8-flash-lite-tts: suspicious pace 18 wpm
-  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 18 wpm
-   gemini-3.8-flash-tts: suspicious pace 25 wpm
-   gemini-3.1-flash-tts-preview: suspicious pace 96 wpm
-   gemini-3.8-flash-lite-tts: suspicious pace 19 wpm
-  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 19 wpm
-   gemini-3.8-flash-tts: suspicious pace 64 wpm
-   gemini-3.1-flash-tts-preview: suspicious pace 99 wpm
-   gemini-3.8-flash-lite-tts: suspicious pace 23 wpm
-  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 23 wpm
-   gemini-3.8-flash-tts: suspicious pace 24 wpm
-   gemini-3.1-flash-tts-preview: suspicious pace 97 wpm
-   gemini-3.8-flash-lite-tts: suspicious pace 25 wpm
-  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 25 wpm
-   gemini-3.8-flash-tts: suspicious pace 66 wpm
-   gemini-3.1-flash-tts-preview: suspicious pace 96 wpm
-   gemini-3.8-flash-lite-tts: suspicious pace 23 wpm
-  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 23 wpm
-   gemini-3.1-flash-tts-preview: suspicious pace 96 wpm
-   gemini-3.8-flash-lite-tts: suspicious pace 19 wpm
-  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 19 wpm
-  short hook tts fallback: Gemini TTS failed: gemini-3.8-flash-lite-tts: suspicious pace 19 wpm
-  short1: 48.5s
-  short2: 43.7s
-  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
-Uploading media to Zernio
-Zernio post: 6b1496ac9dfca510f8ffe509
-  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
-Uploading media to Zernio
-Zernio post: 6b1497e938ac2cc873675d82
-  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
-Uploading media to Zernio
-Zernio post: 6b1499208ca17cf49a823c7d
-  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
-Uploading media to Zernio
-Zernio post: 6b149a55bdfebfed70a8ce0d
-DONE Brad Marchand Story: From Benched in 2008 into NHL Greatness None
-result: success | Sat Dec  5 23:17:39 UTC 2026
+result: success | Sun Dec  6 17:56:12 UTC 2026
