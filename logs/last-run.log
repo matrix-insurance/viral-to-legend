@@ -1,4 +1,4 @@
-Researching: Maya Le Tissier
+Researching: Erling Haaland
 Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
   [gemini] quota hit, switching to key #2
   [gemini] quota hit, switching to key #1
@@ -13,93 +13,95 @@ Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-f
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
   Google Search grounding not available on this key. Using Wikipedia + news only.
-  [gemini] gemini-3.8-flash ok (6211 chars)
-  [gemini] gemini-3.8-flash ok (1036 chars)
-  hook  63 [The Question] Before you saw Maya Le Tissier captain Manchester United, she battled boys in Guernsey, but what ignited her unstoppable rise?
-  hook  58 [The Question] You watched Maya Le Tissier become the youngest player to reach 100 WSL appearances, but how did she conquer the top flight?
-  hook  56 [The Question] When you look at Maya Le Tissier's record of 71 consecutive starts, how did an isolated island teenager build that endurance?
+  [gemini] gemini-3.8-flash ok (11113 chars)
+  [gemini] gemini-3.8-flash ok (1011 chars)
+  hook  58 [The Impossible Claim] You might find it impossible, but Erling Haaland scored nine goals in one single match before turning from viral to legend.
+  hook  58 [The Warning] Before you saw Erling Haaland go from viral to legend, his athletic journey started at age five with a 1.63-metre jump.
+  hook  53 [The Clock] In the next eight minutes, you will discover how Erling Haaland went viral to legend after scoring four goals in 21 minutes.
 Writing script
-  [gemini] gemini-3.8-flash ok (28345 chars)
-Review pass 1 (words=1708)
-  [gemini] gemini-3.8-flash ok (25508 chars)
-  [gemini] gemini-3.8-flash ok (1473 chars)
-  title  94 How Maya Le Tissier Reached 150 Manchester United Games  issues=['mobile', 'thumb-length']
-  title  92 The Maya Le Tissier Story: How She Beat the Odds at 16  issues=['mobile', 'thumb-length']
-  title  92 The Real Maya Le Tissier Story: Her 2002 Guernsey Roots  issues=['mobile', 'thumb-length']
-Final words: 2229 sections: 11
-   gemini-3.8-flash-tts: suspicious pace 101 wpm
-   gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
-  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  [gemini] gemini-3.8-flash ok (30109 chars)
+Review pass 1 (words=1947)
+  [gemini] gemini-3.8-flash ok (27125 chars)
+  [gemini] gemini-3.8-flash ok (1119 chars)
+  title 106 Erling Story: 100 Etihad Goals and the 2004 Bryne Move  issues=['mobile']
+  title 106 Inside the Erling Story: 100 Goals for Manchester City  issues=['mobile']
+  title 104 The Erling Story: Overcoming 16 Matches Without a Goal  issues=['mobile']
+Final words: 2440 sections: 11
   voice s0: gemini gemini-3.8-flash-tts (Charon)
-  voice s0: 89.9s
+  voice s0: 85.9s
   voice s1: gemini gemini-3.8-flash-tts (Charon)
-  voice s1: 75.7s
-  voice s2: gemini gemini-3.8-flash-tts (Charon)
-  voice s2: 83.5s
-   gemini-3.8-flash-tts: suspicious pace 98 wpm
-  voice s3: gemini gemini-3.1-flash-tts-preview (Charon)
-  voice s3: 93.7s
+  voice s1: 81.8s
+  voice s2: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s2: 99.7s
+  voice s3: gemini gemini-3.8-flash-tts (Charon)
+  voice s3: 85.1s
   voice s4: gemini gemini-3.8-flash-tts (Charon)
-  voice s4: 73.7s
+  voice s4: 96.7s
   voice s5: gemini gemini-3.8-flash-tts (Charon)
-  voice s5: 72.5s
-  voice s6: gemini gemini-3.8-flash-tts (Charon)
-  voice s6: 79.3s
+  voice s5: 89.2s
+  voice s6: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s6: 88.6s
+   gemini-3.8-flash-lite-tts: suspicious pace 95 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 95 wpm
   voice s7: gemini gemini-3.8-flash-tts (Charon)
-  voice s7: 80.6s
-  voice s8: gemini gemini-3.8-flash-tts (Charon)
-  voice s8: 85.3s
-   gemini-3.8-flash-tts: suspicious pace 92 wpm
-  voice s9: gemini gemini-3.8-flash-lite-tts (Charon)
-  voice s9: 99.2s
+  voice s7: 83.8s
+  voice s8: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s8: 78.1s
+  voice s9: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s9: 107.5s
   voice s10: gemini gemini-3.8-flash-lite-tts (Charon)
-  voice s10: 76.4s
+  voice s10: 96.8s
   aligning captions (whisper)
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  captions aligned: 97% of script words matched the audio
+  captions aligned: 91% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 91% of script words matched the audio
+  captions aligned: 87% of script words matched the audio
+  captions aligned: 89% of script words matched the audio
+  captions aligned: 90% of script words matched the audio
+  captions aligned: 91% of script words matched the audio
+  captions aligned: 88% of script words matched the audio
+  captions aligned: 94% of script words matched the audio
+  captions aligned: 89% of script words matched the audio
   captions aligned: 96% of script words matched the audio
-  captions aligned: 99% of script words matched the audio
-  captions aligned: 95% of script words matched the audio
-  captions aligned: 96% of script words matched the audio
-  captions aligned: 95% of script words matched the audio
-  captions aligned: 94% of script words matched the audio
-  captions aligned: 94% of script words matched the audio
-  captions aligned: 98% of script words matched the audio
-  captions aligned: 95% of script words matched the audio
-  captions aligned: 94% of script words matched the audio
-  person photos available: 3
-  visuals s0: 18 beats
-  visuals s1: 15 beats
-  visuals s2: 17 beats
-  visuals s3: 19 beats
-  visuals s4: 15 beats
-  visuals s5: 14 beats
-  visuals s6: 16 beats
-  visuals s7: 16 beats
-  visuals s8: 17 beats
-  visuals s9: 20 beats
-  visuals s10: 15 beats
-[0;93m2026-12-06 18:58:19.224388850 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  person photos available: 6
+  visuals s0: 17 beats
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/0/07/Erling_H...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/0/07/Erling_H...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/0/07/Erling_H...), waiting 10s
+  visuals s1: 16 beats
+  visuals s2: 20 beats
+  visuals s3: 17 beats
+  visuals s4: 19 beats
+  visuals s5: 18 beats
+  visuals s6: 18 beats
+  visuals s7: 17 beats
+  visuals s8: 16 beats
+  visuals s9: 21 beats
+  visuals s10: 19 beats
+[0;93m2026-12-06 23:22:19.564675616 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
-  0%|                                               | 0.00/179M [00:00<?, ?B/s]  4%|█▋                                    | 8.01M/179M [00:00<00:02, 80.1MB/s]  9%|███▌                                  | 16.6M/179M [00:00<00:01, 83.3MB/s] 14%|█████▎                                | 25.2M/179M [00:00<00:01, 84.9MB/s] 19%|███████▏                              | 33.8M/179M [00:00<00:01, 85.2MB/s] 24%|█████████                             | 42.3M/179M [00:00<00:01, 85.2MB/s] 29%|██████████▊                           | 51.0M/179M [00:00<00:01, 85.6MB/s] 33%|████████████▋                         | 59.6M/179M [00:00<00:01, 85.8MB/s] 38%|██████████████▌                       | 68.2M/179M [00:00<00:01, 85.8MB/s] 43%|████████████████▎                     | 76.8M/179M [00:00<00:01, 86.0MB/s] 48%|██████████████████▏                   | 85.4M/179M [00:01<00:01, 86.1MB/s] 53%|████████████████████                  | 94.0M/179M [00:01<00:00, 86.0MB/s] 57%|██████████████████████▍                | 103M/179M [00:01<00:00, 86.0MB/s] 62%|████████████████████████▎              | 111M/179M [00:01<00:00, 86.1MB/s] 67%|██████████████████████████▏            | 120M/179M [00:01<00:00, 86.1MB/s] 72%|████████████████████████████           | 128M/179M [00:01<00:00, 85.8MB/s] 77%|█████████████████████████████▉         | 137M/179M [00:01<00:00, 85.0MB/s] 82%|███████████████████████████████▊       | 146M/179M [00:01<00:00, 85.3MB/s] 86%|█████████████████████████████████▋     | 154M/179M [00:01<00:00, 85.6MB/s] 91%|███████████████████████████████████▌   | 163M/179M [00:01<00:00, 85.9MB/s] 96%|█████████████████████████████████████▍ | 172M/179M [00:02<00:00, 86.0MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.06TB/s]
-  [gemini] gemini-3.8-flash ok (725 chars)
-  short 131-164s hook=38 How Maya Le Tissier Built Her Name Against Boys
-  short 343-382s hook=40 Maya Le Tissier's Fearless Move to the WSL
-  short 574-621s hook=40 Maya Le Tissier Breaks WSL Consecutive Starts Record
-  short0: 40.8s
-  short1: 45.7s
-  short2: 53.8s
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]  3%|█▎                                    | 6.00M/179M [00:00<00:02, 60.0MB/s] 13%|█████                                  | 23.3M/179M [00:00<00:01, 127MB/s] 23%|█████████                              | 41.3M/179M [00:00<00:00, 151MB/s] 33%|████████████▉                          | 59.5M/179M [00:00<00:00, 163MB/s] 43%|████████████████▉                      | 77.5M/179M [00:00<00:00, 169MB/s] 54%|████████████████████▉                  | 95.6M/179M [00:00<00:00, 173MB/s] 63%|█████████████████████████▎              | 113M/179M [00:00<00:00, 168MB/s] 73%|█████████████████████████████           | 130M/179M [00:00<00:00, 163MB/s] 82%|████████████████████████████████▋       | 146M/179M [00:00<00:00, 156MB/s] 91%|████████████████████████████████████▏   | 162M/179M [00:01<00:00, 148MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|████████████████████████████████████████| 179M/179M [00:00<00:00, 836GB/s]
+  [gemini] gemini-3.8-flash ok (738 chars)
+  short 418-448s hook=39 The 21 Minutes That Put Haaland On the Map
+  short 498-535s hook=40 Haaland's Historic Champions League Debut
+  short 627-661s hook=42 How Haaland Conquered English Football
+  short0: 39.3s
+  short1: 44.1s
+   gemini-3.8-flash-lite-tts: suspicious pace 21 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 21 wpm
+  short2: 40.6s
   zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
 Uploading media to Zernio
-Zernio post: 6b15b166da9ca3d304c93efd
+Zernio post: 6b15efbdea75e4eb855009b6
   zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
 Uploading media to Zernio
-Zernio post: 6b15b2b1b6245932076b2097
+Zernio post: 6b15f0ff5b4b5e6ec59931c9
   zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
 Uploading media to Zernio
-Zernio post: 6b15b3e6ab1191ce0bfcdff2
+Zernio post: 6b15f23453e912a78d94ece3
   zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
 Uploading media to Zernio
-Zernio post: 6b15b51e11bf547ab91ce033
-DONE How Maya Le Tissier Reached 150 Manchester United Games None
-result: success | Sun Dec  6 19:24:17 UTC 2026
+Zernio post: 6b15f369e45ca6c9d455ca05
+DONE Erling Story: 100 Etihad Goals and the 2004 Bryne Move None
+result: success | Sun Dec  6 23:50:03 UTC 2026
