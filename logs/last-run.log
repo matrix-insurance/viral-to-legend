@@ -1,13 +1,2 @@
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (5290 chars)
-  trends: 15 candidates from Gemini
-  rate limited (https://news.google.com/rss/search?q=%22Raphinha%22+when:7d&...), waiting 10s
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 24s
-  [gemini] gemini-3.8-flash ok (3758 chars)
-  skip Sam Kerr: Headlines do not explain the trend
-  skip Bill Nighy: Headlines do not explain the trend
-  skip Karl Stefanovic: Headlines do not explain a clear trend and involve network drama
-  skip Jensen Huang: News covers politics and Senate testimony
-  trends report: trends-2026-12-08.md
-  queued: ['Tommy DeVito (American football)', 'Amanda Seyfried']
-result: success | Tue Dec  8 22:04:45 UTC 2026
+Backup trend run: today's research already exists, nothing to do.
+result: success | Tue Dec  8 23:48:16 UTC 2026
