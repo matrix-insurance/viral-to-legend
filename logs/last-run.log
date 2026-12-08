@@ -1,17 +1,30 @@
+  wiki top failed: 404 Client Error: Not Found for url: https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/12/07
 Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (5359 chars)
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.6-flash ok (4533 chars)
   trends: 15 candidates from Gemini
-  skip Steve Smith (cricketer): only 0 outlet(s) in the last 7 days
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 2s
-  [gemini] gemini-3.8-flash ok (4397 chars)
-  skip Jensen Huang: News focuses on politics and Senate testimony.
-  skip Tommy DeVito (American football): trend reason not found in headlines
-  skip Florence Pugh: Headlines cover routine red carpet and press interviews without a single clear trend.
-  skip Phil Collins: News centers on serious health admissions rather than an active career comeback or milestone.
-  skip Israel Adesanya: Headlines center on a decisive fight defeat rather than a positive or tribute milestone.
-  skip Mike Vrabel: News is centered on coaching errors and a viral pregame bar photo controversy.
-  skip Kalen DeBoer: News is based on coaching carousel speculation and rumors.
-  skip Amanda Seyfried: News involves a divorce filing and mixed media promotions.
-  trends report: trends-2026-12-07.md
-  queued: ['Marlyne Barrett', 'Roman Kopylov']
-result: success | Tue Dec  8 00:02:42 UTC 2026
+  rate limited (https://news.google.com/rss/search?q=%22Robert%20Downey%20Jr...), waiting 10s
+  rate limited (https://news.google.com/rss/search?q=%22Stephen%20Curry%22+w...), waiting 10s
+  rate limited (https://en.wikipedia.org/w/api.php...), waiting 25s
+  [gemini] gemini-3.8-flash ok (4344 chars)
+  skip Jensen Huang: Involves politics and congressional testimony
+  skip Lamar Odom: Involves personal relationship scandal and controversy
+  skip Ansel Adams: Headlines do not explain why the person is trending
+  trends report: trends-2026-12-08.md
+  queued: ['Jaxon Smith-Njigba', 'Israel Adesanya']
+result: success | Tue Dec  8 02:53:31 UTC 2026
