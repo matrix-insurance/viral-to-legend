@@ -276,3 +276,50 @@ def download(url, folder: Path, suffix=".jpg"):
     if not p.exists():
         p.write_bytes(_get(url, timeout=120).content)
     return p
+
+
+def openverse_photos(name, n=20):
+    """More freely licensed photos of the person (Flickr and other CC sources) through the Openverse API."""
+    out = []
+    last = name.split()[-1].lower()
+    try:
+        r = _get("https://api.openverse.org/v1/images/", params={
+            "q": name, "license": "by,by-sa,cc0,pdm", "page_size": 40, "mature": "false"})
+        for it in r.json().get("results", []):
+            title = (it.get("title") or "") + " " + " ".join(t.get("name", "") for t in it.get("tags") or [])
+            if last not in title.lower():
+                continue  # must be about this person, not just a search hit
+            if (it.get("width") or 0) < 600:
+                continue
+            lic = f"{(it.get('license') or '').upper()} {it.get('license_version') or ''}".strip()
+            out.append({"file": it.get("id"), "url": it.get("url"), "page": it.get("foreign_landing_url", ""),
+                        "artist": (it.get("creator") or "Unknown")[:80], "license": "CC " + lic if lic[:2] != "PD" else lic,
+                        "width": it.get("width", 0), "source": it.get("source", "openverse")})
+            if len(out) >= n:
+                break
+    except Exception as e:
+        print("  openverse failed:", e)
+    return out
+
+
+def commons_videos(name, n=6):
+    """Freely licensed video clips that show the person, from Wikimedia Commons."""
+    out = []
+    last = name.split()[-1].lower()
+    try:
+        r = _get(COMMONS, params={"action": "query", "generator": "search", "gsrsearch": f'"{name}" filetype:video',
+                                  "gsrnamespace": 6, "gsrlimit": 15, "prop": "imageinfo", "format": "json",
+                                  "iiprop": "url|extmetadata|size"})
+        for p in (r.json().get("query") or {}).get("pages", {}).values():
+            t = p.get("title", "")
+            if last not in t.lower() or not p.get("imageinfo"):
+                continue
+            c = _info_from(t, p["imageinfo"][0])
+            if c and p["imageinfo"][0].get("size", 0) < 300_000_000:
+                c["url"] = p["imageinfo"][0]["url"]  # the video file itself, not a thumbnail
+                out.append(c)
+            if len(out) >= n:
+                break
+    except Exception as e:
+        print("  commons videos failed:", e)
+    return out

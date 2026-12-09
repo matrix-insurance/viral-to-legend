@@ -203,9 +203,9 @@ about 130-200 words).
 
 VISUALS: for every section give an ordered list of visual beats, about one per 13 narration words, in the order
 the narration mentions them. Beat types:
-  {{"type":"person","note":"which moment this photo supports"}}  (a real freely licensed photo of {first}; use for
-       about 1 in 4 beats, more when the narration is about them directly)
-  {{"type":"stock","query":"2-4 word literal Pixabay VIDEO search that matches the sentence and the era/place,
+  {{"type":"person","note":"which moment this photo supports"}}  (a REAL photo or clip of {first}; this is the
+       main visual of the channel: use it for about half of all beats and always when the narration is about them)
+  {{"type":"stock","query":"(only for places, eras and objects, never as a stand-in for the person) 2-4 word literal Pixabay VIDEO search that matches the sentence and the era/place,
        e.g. 'football stadium night', 'film set camera', 'small town street', 'crowd cheering', 'recording studio'"}}
   {{"type":"stat","big":"short number, year or record like 2019 or 73 GOALS or $500M","label":"plain-English meaning, max 9 words","source":"Wikipedia / outlet, year"}}
   {{"type":"title","text":"chapter heading, max 5 words"}}

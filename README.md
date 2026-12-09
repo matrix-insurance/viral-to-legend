@@ -47,3 +47,6 @@ Chapter cards, number/year cards, photo beats (photo on a backlit light table wi
 
 ## Voice
 Gemini TTS (voice `Charon`, change with Variables > `GEMINI_VOICE`) with per-scene acting direction: hushed cold open, reflective early years, tension at the turning point, energy in the rise, warm inspiring finale.
+
+## Real photos and clips of the person
+Visuals come first from the real person: photos from Wikimedia Commons and Openverse (Flickr etc., CC BY / BY-SA / CC0 / public domain only) and real video clips from Wikimedia Commons. When there are 6+ real items, about two of every three scenes show the real person (light-table loupe, full-frame push or a real clip); stock is used only for places/eras. Every photo/clip is credited in the description. TV, match, film or other YouTubers' footage is never used (Content ID claims and copyright strikes).

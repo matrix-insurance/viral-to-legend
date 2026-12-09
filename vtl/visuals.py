@@ -216,11 +216,47 @@ class People:
         self.photos = []
         self.used = []
         try:
-            self.photos = sources.commons_photos(name, wiki_title)
+            self.photos = sources.commons_photos(name, wiki_title, n=15)
         except Exception as e:
             print("  commons photos failed:", e)
-        print(f"  person photos available: {len(self.photos)}")
+        seen = {p["url"] for p in self.photos}
+        self.photos += [p for p in sources.openverse_photos(name) if p["url"] not in seen]
+        self.clips = sources.commons_videos(name)
+        self.clip_i = 0
+        self.turn = 0
+        print(f"  real photos of {name}: {len(self.photos)}, real clips: {len(self.clips)}")
         self.i = 0
+
+    def rich(self):
+        """Enough real material to replace most stock footage."""
+        return len(self.photos) + 3 * len(self.clips) >= 6
+
+    def get_clip(self, dur, out_mp4):
+        """A segment of a real (freely licensed) clip of the person, fitted to the frame; False if none works."""
+        from . import sources
+        while self.clips:
+            c = self.clips[self.clip_i % len(self.clips)]
+            self.clip_i += 1
+            try:
+                src = sources.download(c["url"], self.cache, suffix=Path(c["url"]).suffix or ".webm")
+                length = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
+                                               "csv=p=0", str(src)], capture_output=True, text=True).stdout or 0)
+                if length < 2:
+                    raise RuntimeError("clip too short")
+                start = ((self.clip_i * 7.3) % max(0.1, length - dur)) if length > dur else 0
+                frames = max(1, int(round(dur * FPS)))
+                vf = (f"[0:v]split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                      f"boxblur=30:3,eq=brightness=-0.15[bg];[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];"
+                      f"[bg][fg]overlay=(W-w)/2:(H-h)/2,fps={FPS},setsar=1")
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{start:.2f}", "-stream_loop", "-1", "-i", str(src),
+                                "-filter_complex", vf, "-frames:v", str(frames), "-an", *X264, str(out_mp4)], check=True)
+                if c not in self.used:
+                    self.used.append(c)
+                return True
+            except Exception as e:
+                print("  clip failed, dropping it:", str(e)[:120])
+                self.clips.remove(c)
+        return False
 
     def get(self):
         from . import sources
@@ -239,7 +275,9 @@ class People:
         return None
 
     def credits(self):
-        return [f"Photo: {p['artist']}, {p['license']}, via Wikimedia Commons ({p['page']})" for p in self.used]
+        return [f"{'Video' if p.get('url', '').endswith(('.webm', '.ogv', '.mp4')) else 'Photo'}: {p['artist']}, "
+                f"{p['license']}, via {'Wikimedia Commons' if 'wikimedia' in p.get('page', '') else p.get('source', 'Openverse').title()} "
+                f"({p['page']})" for p in self.used]
 
 
 def _portrait(path, frames, out_mp4):
@@ -262,15 +300,22 @@ def render_beat(beat, dur, out_mp4: Path, stock: Stock, tmp: Path, people=None):
     from . import lemo
     seed = int(hashlib.md5(out_mp4.stem.encode()).hexdigest()[:6], 16) % 997 + 1
     chap = beat.get("chapter", "")
-    if t == "person":
+    if t == "stock" and people and people.rich() and (people.turn % 3 != 2):
+        t = "person"  # real photos/clips of the person first; stock only for every third scene
+    if t == "stock" and people:
+        people.turn += 1
+    if t == "person" and people:
+        people.turn += 1
+        if people.clips and people.turn % 3 == 0 and people.get_clip(dur, out_mp4):
+            return
         path = people.get() if people else None
         if path:
             ph = people.last or {}
             credit = f"Photo: {ph.get('artist', 'Unknown')} · {ph.get('license', '')} · Wikimedia Commons"
-            if lemo.enabled() and lemo.render_clip("person", dur, out_mp4, a=people.name, c=credit, idx=chap,
-                                                   img=path, seed=seed):
+            if people.turn % 2 == 0 and lemo.enabled() and lemo.render_clip(
+                    "person", dur, out_mp4, a=people.name, c=credit, idx=chap, img=path, seed=seed):
                 return
-            _portrait(path, frames, out_mp4)
+            _portrait(path, frames, out_mp4)  # full-frame slow push on the real photo
             return
         beat = {"type": "stock", "query": beat.get("query") or "spotlight stage"}
     if t == "title" and lemo.enabled() and lemo.render_clip(
@@ -285,7 +330,12 @@ def render_beat(beat, dur, out_mp4: Path, stock: Stock, tmp: Path, people=None):
         (stat_card if t == "stat" else title_card)(beat, png)
         _punch_in(png, frames, out_mp4)
         return
-    path, kind = stock.get(beat.get("query", "spotlight stage"))
+    try:
+        path, kind = stock.get(beat.get("query", "spotlight stage"))
+    except RuntimeError:
+        if people and people.photos:  # no stock found: a real photo of the person instead
+            return render_beat({"type": "person"}, dur, out_mp4, stock, tmp, people)
+        raise
     if kind == "photo":
         _ken_burns(path, frames, out_mp4)
     else:
