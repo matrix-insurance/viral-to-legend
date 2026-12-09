@@ -1,2 +1,114 @@
-Backup trend run: today's research already exists, nothing to do.
-result: success | Tue Dec  8 23:48:16 UTC 2026
+Researching: Tommy DeVito (American football)
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  Google Search grounding not available on this key. Using Wikipedia + news only.
+  [gemini] gemini-3.8-flash ok (8841 chars)
+  [gemini] gemini-3.8-flash ok (1064 chars)
+  hook  61 [The Impossible Claim] You would never believe a quarterback waived by New York in August 2025 could beat Buffalo in 2026, but Tommy DeVito did.
+  hook  59 [Someone Else's Result] Have you wondered how Tommy DeVito went from waived in August 2025 to throwing two touchdowns against Buffalo on December 7, 2026?
+  hook  56 [Unclassified] Everyone told you Tommy DeVito was just a 2023 viral punchline, until he threw two touchdowns to defeat Buffalo in 2026.
+Writing script
+  [gemini] gemini-3.8-flash ok (35094 chars)
+Review pass 1 (words=2391)
+  [gemini] gemini-3.8-flash ok (28571 chars)
+  [gemini] gemini-3.8-flash ok (1384 chars)
+  title  92 Tommy DeVito Story: How He Threw 19 Passes to Shock NY  issues=['mobile', 'thumb-length']
+  title  90 The Tommy DeVito Story: How 1 Cut QB Stunned Buffalo  issues=['mobile', 'thumb-length']
+  title  90 The Tommy DeVito Story: From Don Bosco to Week 13  issues=['mobile', 'thumb-length']
+Final words: 2388 sections: 11
+  voice s0: gemini gemini-3.8-flash-tts (Charon)
+  voice s0: 75.9s
+   gemini-3.8-flash-tts: suspicious pace 99 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  voice s1: gemini gemini-3.8-flash-tts (Charon)
+  voice s1: 91.1s
+  voice s2: gemini gemini-3.8-flash-tts (Charon)
+  voice s2: 89.5s
+  voice s3: gemini gemini-3.8-flash-tts (Charon)
+  voice s3: 87.9s
+  voice s4: gemini gemini-3.8-flash-tts (Charon)
+  voice s4: 79.9s
+  voice s5: gemini gemini-3.8-flash-tts (Charon)
+  voice s5: 88.6s
+  voice s6: gemini gemini-3.8-flash-tts (Charon)
+  voice s6: 92.4s
+  voice s7: gemini gemini-3.8-flash-tts (Charon)
+  voice s7: 78.8s
+  voice s8: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s8: 88.7s
+  voice s9: gemini gemini-3.8-flash-tts (Charon)
+  voice s9: 81.8s
+  voice s10: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s10: 95.3s
+  aligning captions (whisper)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 92% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  person photos available: 0
+  visuals s0: 15 beats
+  visuals s1: 18 beats
+  visuals s2: 18 beats
+  visuals s3: 17 beats
+  visuals s4: 16 beats
+  visuals s5: 18 beats
+  visuals s6: 18 beats
+  visuals s7: 16 beats
+  visuals s8: 18 beats
+  visuals s9: 16 beats
+  visuals s10: 19 beats
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.7-flash ok (712 chars)
+  short 25-63s hook=40 How Tommy DeVito Stunned the NFL
+  short 482-512s hook=39 Tommy DeVito Survives 9 Sacks to Win
+  short 529-572s hook=40 Tommy DeVito's Wild Monday Night Comeback
+  short0: 46.3s
+  short1: 37.8s
+  short2: 51.1s
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b18b7df5153b546420c9785
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b18b91d8ea92a496110c2e3
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b18ba54dea8bfd8a76ae7b5
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b18bb89def38eab5ca1c712
+DONE Tommy DeVito Story: How He Threw 19 Passes to Shock NY None
+result: success | Wed Dec  9 02:28:24 UTC 2026
