@@ -1,2 +1,10 @@
-Backup documentary run: today's documentary was already made, nothing to do.
-result: success | Wed Dec  9 03:57:20 UTC 2026
+  wiki top failed: 404 Client Error: Not Found for url: https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/12/09
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] gemini-3.8-flash ok (5486 chars)
+  trends: 15 candidates from Gemini
+  skip Lily Collins: only 0 outlet(s) in the last 7 days
+  rate limited (https://en.wikipedia.org/w/api.php...), waiting 29s
+  [gemini] gemini-3.8-flash ok (3957 chars)
+  trends report: trends-2026-12-10.md
+  queued: ['Frank Miller', 'Nico Hischier']
+result: success | Thu Dec 10 01:05:39 UTC 2026
