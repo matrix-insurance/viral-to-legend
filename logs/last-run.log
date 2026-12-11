@@ -1,8 +1,2 @@
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (5302 chars)
-  trends: 15 candidates from Gemini
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 2s
-  [gemini] gemini-3.8-flash ok (4335 chars)
-  trends report: trends-2026-12-11.md
-  queued: ['Alan Jackson', 'Don McLean']
-result: success | Fri Dec 11 03:42:53 UTC 2026
+Backup trend run: today's research already exists, nothing to do.
+result: success | Fri Dec 11 06:10:58 UTC 2026
