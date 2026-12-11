@@ -1,2 +1,161 @@
-Backup trend run: today's research already exists, nothing to do.
-result: success | Fri Dec 11 06:10:58 UTC 2026
+Researching: Alan Jackson
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  Google Search grounding not available on this key. Using Wikipedia + news only.
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.6-flash ok (9564 chars)
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.6-flash ok (1176 chars)
+  hook  60 [The Question] Before Alan Jackson played his 25-song setlist for the highest-grossing concert in history, do you know how his journey began on Viral to Legend?
+  hook  59 [The Warning] Before you stream Viral to Legend, do not assume Alan Jackson's record-breaking 2026 retirement concert happened without an incurable neurological fight.
+  hook  56 [Unclassified] You probably think Alan Jackson was an instant star, but his 1989 debut single failed to hit the Top 40 on Viral to Legend.
+Writing script
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.7-flash ok (35195 chars)
+Review pass 1 (words=2708)
+  [gemini] quota hit, switching to key #2
+  [gemini] gemini-3.8-flash ok (31299 chars)
+  [gemini] gemini-3.8-flash ok (1446 chars)
+  title  92 Alan Jackson: The TRUE Life Story of a 1958 Georgia Native  issues=['mobile', 'duplicate']
+  title  92 The Alan Jackson Life Story: Facing CMT Disease in 2026  issues=['mobile', 'duplicate']
+  title  88 Alan Jackson Life Story: From 5 Odd Jobs to Music History  issues=['mobile', 'duplicate']
+Final words: 2412 sections: 10
+  voice s0: gemini gemini-3.8-flash-tts (Charon)
+  voice s0: 85.0s
+  voice s1: gemini gemini-3.8-flash-tts (Charon)
+  voice s1: 86.7s
+  voice s2: gemini gemini-3.8-flash-tts (Charon)
+  voice s2: 87.8s
+  voice s3: gemini gemini-3.8-flash-tts (Charon)
+  voice s3: 98.4s
+  voice s4: gemini gemini-3.8-flash-tts (Charon)
+  voice s4: 86.9s
+   gemini-3.8-flash-tts: suspicious pace 98 wpm
+  voice s5: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s5: 91.9s
+   gemini-3.8-flash-tts: suspicious pace 89 wpm
+  voice s6: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s6: 104.9s
+  voice s7: gemini gemini-3.8-flash-tts (Charon)
+  voice s7: 101.4s
+  voice s8: gemini gemini-3.8-flash-tts (Charon)
+  voice s8: 89.9s
+  voice s9: gemini gemini-3.8-flash-tts (Charon)
+  voice s9: 108.9s
+  aligning captions (whisper)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 94% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 92% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  rate limited (https://commons.wikimedia.org/w/api.php...), waiting 30s
+  openverse failed: 401 Client Error: Unauthorized for url: https://api.openverse.org/v1/images/?q=Alan+Jackson&license=by%2Cby-sa%2Ccc0%2Cpdm&page_size=40&mature=false
+  real photos of Alan Jackson: 15, real clips: 0
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/e/ed/Alan_Jac...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/e/ed/Alan_Jac...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/e/ed/Alan_Jac...), waiting 10s
+  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/e/ed/Alan_Jackson_%283023581503%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  visuals s0: 17 beats
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/4/48/Alan_Jac...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/4/48/Alan_Jac...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/4/48/Alan_Jac...), waiting 10s
+  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/4/48/Alan_Jackson_%283023587075%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  visuals s1: 17 beats
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/d/de/Alan_Jac...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/d/de/Alan_Jac...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/d/de/Alan_Jac...), waiting 10s
+  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/d/de/Alan_Jackson_%283023584051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  visuals s2: 17 beats
+  visuals s3: 19 beats
+  visuals s4: 17 beats
+  visuals s5: 18 beats
+  visuals s6: 21 beats
+  visuals s7: 20 beats
+  visuals s8: 18 beats
+  visuals s9: 21 beats
+[0;93m2026-12-11 08:40:05.911070443 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]  3%|█▏                                    | 5.64M/179M [00:00<00:03, 56.4MB/s] 13%|████▉                                  | 22.7M/179M [00:00<00:01, 123MB/s] 22%|████████▋                              | 40.0M/179M [00:00<00:00, 146MB/s] 32%|████████████▌                          | 57.4M/179M [00:00<00:00, 157MB/s] 42%|████████████████▎                      | 74.8M/179M [00:00<00:00, 163MB/s] 52%|████████████████████▏                  | 92.2M/179M [00:00<00:00, 167MB/s] 62%|████████████████████████▌               | 110M/179M [00:00<00:00, 170MB/s] 71%|████████████████████████████▌           | 128M/179M [00:00<00:00, 172MB/s] 81%|████████████████████████████████▍       | 145M/179M [00:00<00:00, 173MB/s] 91%|████████████████████████████████████▎   | 162M/179M [00:01<00:00, 173MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.02TB/s]
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.7-flash ok (863 chars)
+  short 18-49s hook=39 Alan Jackson's Inspiring Battle on Stage
+  short 388-427s hook=39 How Alan Jackson Bounced Back from a Flop
+  short 568-600s hook=39 Alan Jackson's Iconic CMA Protest
+  short0: 36.5s
+  short1: 45.8s
+  short2: 41.4s
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b1bb8204574e5504052b81b
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b1bb96af4462bf8cd630081
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b1bbaa07aee1f6a78bce71f
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b1bbbd88c627eecac9742dc
+DONE Alan Jackson: The TRUE Life Story of a 1958 Georgia Native None
+result: success | Fri Dec 11 09:06:36 UTC 2026
