@@ -1,2 +1,9 @@
-Backup documentary run: today's documentary was already made, nothing to do.
-result: success | Fri Dec 11 09:28:24 UTC 2026
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] gemini-3.8-flash ok (5129 chars)
+  trends: 14 candidates from Gemini
+  rate limited (https://en.wikipedia.org/w/api.php...), waiting 35s
+  [gemini] gemini-3.8-flash ok (3881 chars)
+  skip Paul McCartney: Headlines do not explain a single clear reason or unified event for trending
+  trends report: trends-2026-12-12.md
+  queued: ['Manni L. Perez', 'Tyson Fury']
+result: success | Sat Dec 12 03:35:12 UTC 2026
