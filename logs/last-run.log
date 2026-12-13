@@ -1,2 +1,141 @@
-Backup trend run: today's research already exists, nothing to do.
-result: success | Sun Dec 13 04:55:51 UTC 2026
+Researching: Geoff Keighley
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/ra
+  Google Search grounding not available on this key. Using Wikipedia + news only.
+  [gemini] gemini-3.8-flash ok (9876 chars)
+  [gemini] gemini-3.8-flash ok (1005 chars)
+  hook  61 [The Question] Geoff Keighley attended E3 for 25 straight years before suddenly walking away. How did you watch him outgrow the entire industry?
+  hook  58 [The Question] You think Geoff Keighley climbed through corporate safety, but in 2003 he took television's riskiest bet. How did he win?
+  hook  56 [The Reveal] I am going to show you how Geoff Keighley launched Summer Game Fest in 2020. How did he pull it off?
+Writing script
+  [gemini] gemini-3.8-flash ok (29059 chars)
+Review pass 1 (words=2002)
+  [gemini] gemini-3.8-flash ok (30418 chars)
+  [gemini] gemini-3.8-flash ok (1430 chars)
+  title  92 The Geoff Keighley Story: How He Left E3 in 2020  issues=['mobile', 'thumb-length']
+  title  92 Geoff Keighley Story: Why He Walked Away After 25 Years  issues=['mobile', 'thumb-length']
+  title  92 Geoff Keighley Story: Walking Away After 25 Years at E3  issues=['mobile', 'thumb-length']
+Final words: 2146 sections: 10
+  voice s0: gemini gemini-3.8-flash-tts (Charon)
+  voice s0: 82.0s
+  voice s1: gemini gemini-3.8-flash-tts (Charon)
+  voice s1: 80.8s
+  voice s2: gemini gemini-3.8-flash-tts (Charon)
+  voice s2: 87.5s
+  voice s3: gemini gemini-3.8-flash-tts (Charon)
+  voice s3: 81.3s
+  voice s4: gemini gemini-3.8-flash-tts (Charon)
+  voice s4: 79.7s
+  voice s5: gemini gemini-3.8-flash-tts (Charon)
+  voice s5: 77.6s
+   gemini-3.8-flash-tts: suspicious pace 96 wpm
+  voice s6: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s6: 99.7s
+   gemini-3.8-flash-tts: suspicious pace 91 wpm
+  voice s7: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s7: 105.9s
+  voice s8: gemini gemini-3.8-flash-tts (Charon)
+  voice s8: 77.2s
+  voice s9: gemini gemini-3.8-flash-tts (Charon)
+  voice s9: 131.6s
+  aligning captions (whisper)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 94% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 93% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 90% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  rate limited (https://commons.wikimedia.org/w/api.php...), waiting 28s
+  openverse failed: 401 Client Error: Unauthorized for url: https://api.openverse.org/v1/images/?q=Geoff+Keighley&license=by%2Cby-sa%2Ccc0%2Cpdm&page_size=40&mature=false
+  real photos of Geoff Keighley: 15, real clips: 0
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/f9/Geoff_Ke...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/f9/Geoff_Ke...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/f9/Geoff_Ke...), waiting 10s
+  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/f/f9/Geoff_Keighley%2C_2013_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/8/8b/Geoff_Ke...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/8/8b/Geoff_Ke...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/8/8b/Geoff_Ke...), waiting 10s
+  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/8/8b/Geoff_Keighley_Gameslab_2018_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/3/30/Geoff_Ke...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/3/30/Geoff_Ke...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/3/30/Geoff_Ke...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/3/30/Geoff_Keighley_-_New_York_Game_Awards_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/c/ce/Geoff_Ke...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/c/ce/Geoff_Ke...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/c/ce/Geoff_Ke...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/c/ce/Geoff_Keighley_and_Animal%2C_The_Game_Awards_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/e/e4/Geoff_Ke...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/e/e4/Geoff_Ke...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/e/e4/Geoff_Ke...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Geoff_Keighley%2C_Gamelab_2018_%2842442939804%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/2/24/Geoff_Ke...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/2/24/Geoff_Ke...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/2/24/Geoff_Ke...), waiting 60s
+  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/2/24/Geoff_Keighley%2C_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/5/5b/Geoff_Ke...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/5/5b/Geoff_Ke...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/5/5b/Geoff_Ke...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/5/5b/Geoff_Keighley_presenting_at_The_Game_Awards_2022_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/1/1e/Geoff_Ke...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/1/1e/Geoff_Ke...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/1/1e/Geoff_Ke...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/1/1e/Geoff_Keighley_presenting_at_The_Game_Awards_2022_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  visuals s0: 16 beats
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/8/84/Geoff_Ke...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/8/84/Geoff_Ke...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/8/84/Geoff_Ke...), waiting 60s
+  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/8/84/Geoff_Keighley_presenting_at_The_Game_Awards_2022_3_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  visuals s1: 16 beats
+  visuals s2: 17 beats
+  visuals s3: 16 beats
+  visuals s4: 16 beats
+  visuals s5: 15 beats
+  visuals s6: 20 beats
+  visuals s7: 21 beats
+  visuals s8: 15 beats
+  visuals s9: 26 beats
+Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]  7%|██▊                                    | 12.6M/179M [00:00<00:01, 126MB/s] 17%|██████▋                                | 30.9M/179M [00:00<00:00, 159MB/s] 27%|██████████▋                            | 48.9M/179M [00:00<00:00, 169MB/s] 37%|██████████████▌                        | 67.0M/179M [00:00<00:00, 174MB/s] 48%|██████████████████▌                    | 85.3M/179M [00:00<00:00, 177MB/s] 58%|███████████████████████▎                | 104M/179M [00:00<00:00, 180MB/s] 69%|███████████████████████████▌            | 123M/179M [00:00<00:00, 183MB/s] 79%|███████████████████████████████▊        | 142M/179M [00:00<00:00, 185MB/s] 90%|████████████████████████████████████    | 161M/179M [00:00<00:00, 187MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.15TB/s]
+  [gemini] gemini-3.8-flash ok (726 chars)
+  short 212-250s hook=39 The Disaster That Sparked The Game Awards
+  short 411-452s hook=40 Geoff Keighley Shuts Down Fox News Critics
+  short 589-625s hook=39 How Geoff Keighley Created The Game Awards
+   gemini-3.1-flash-tts-preview: suspicious pace 98 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 18 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 18 wpm
+  short0: 45.0s
+  short1: 49.0s
+   gemini-3.1-flash-tts-preview: suspicious pace 109 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 18 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 18 wpm
+  short2: 43.0s
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b1e4438649e88032379314a
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b1e4575a6cb005807496f10
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b1e46ab4d56a9503ac90c9d
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b1e47e03e6ec1abcd06ca27
+DONE The Geoff Keighley Story: How He Left E3 in 2020 None
+result: success | Sun Dec 13 07:28:33 UTC 2026

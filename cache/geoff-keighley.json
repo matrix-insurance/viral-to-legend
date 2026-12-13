@@ -1,0 +1,1844 @@
+{
+  "title": "The Geoff Keighley Story: How He Left E3 in 2020",
+  "thumbnail_text": "THEY MOCKED HIM",
+  "thumbnail_query": "stage lights arena",
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "FROM JOKE"
+      },
+      {
+        "text": "TO KING",
+        "box": "gold"
+      },
+      {
+        "text": "OF GAMING"
+      }
+    ],
+    "badge": "INSPIRING",
+    "arrow": "up",
+    "accent": "gold"
+  },
+  "description": "This is the complete Geoff Keighley story and biography, detailing his journey from writing Cybermania in 1994 to establishing The Game Awards.\nDiscover how Geoff Keighley walked away after 25 years at E3 in 2020 to build his own massive live showcase.\n\nGeoff Keighley spent 25 straight years at E3 before walking away from the biggest gaming convention on earth. Discover how public ridicule, commercial failure, and relentless self-belief led him to build The Game Awards.",
+  "tags": [
+    "geoff keighley story",
+    "geoff keighley biography",
+    "how geoff keighley created the game awards",
+    "geoff keighley",
+    "the game awards history",
+    "geoff keighley documentary",
+    "geoff keighley e3",
+    "cybermania 1994",
+    "geoff keighley career",
+    "summer game fest host",
+    "jeff keighley",
+    "geoff keighly"
+  ],
+  "hashtags": [
+    "GeoffKeighley",
+    "TheGameAwards",
+    "GamingHistory",
+    "SummerGameFest"
+  ],
+  "comment_question": "Did Geoff Keighley save gaming culture when he walked away from traditional television, or do you miss the chaos of old-school E3?",
+  "sources": [
+    "Wikipedia - Geoff Keighley biography and career timeline",
+    "Eurogamer - 2012 Doritosgate analysis by Robert Florence",
+    "The Jace Hall Show - 2008 Geoff Keighley interview on gaming journalism",
+    "The Game Awards 2026 press releases and broadcast coverage",
+    "Wikipedia: https://en.wikipedia.org/wiki/Geoff_Keighley",
+    "TechPowerUp (2026-12-05): Geoff Keighley Teases Mysterious \"Soul\" Technology for The Game Awards 2026 - TechPowerUp",
+    "Kotaku (2026-12-11): Geoff Keighley Made The Right Call Not To Feature Muppets At The Game Awards This Year - Kotaku",
+    "TweakTown (2026-12-07): Geoff Keighley teases 'Soul,' a technology that will change the future at The Game Awards 2026 - TweakTown",
+    "Variety (2026-12-11): Xbox Responds to Big Walk Creator's Boycott Call During Game Awards - Variety",
+    "PC Gamer (2026-12-04): A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley - PC Gamer",
+    "Aftermath (2026-12-11): Geoff Keighley Hosts His Most Star-Studded Game Awards Yet As The Video Game Industry Collapses - Aftermath",
+    "Instant Gaming News (2026-12-05): The Game Awards 2026: Geoff Keighley teases \u00ab a new technology that will literally change your future - Instant Gaming News",
+    "Diario AS (2026-12-10): Who is Geoff Keighley, the host and producer of Summer Game Fest and The Game Awards? - Diario AS",
+    "Push Square (2026-12-07): Geoff Keighley Focuses on 'Family and Love' with His Annual The Game Awards Hype Trailer - Push Square",
+    "Gaming Age (2026-12-10): Sheep invade The Game Awards founder/host Geoff Keighley\u2019s dressing room ahead of the big night! - Gaming Age",
+    "Nacionale (2026-12-10): Who is Geoff Keighley? The Game Awards creator and host, from GameTrailers TV to Summer Game Fest - Nacionale",
+    "Wccftech (2026-12-08): Geoff Keighley\u2019s The Game Awards 2026 Could Host the Back 4 Blood 2 Reveal, With a Closed Beta Test Already Spotted on SteamDB - Wccftech"
+  ],
+  "sections": [
+    {
+      "heading": "The Walkout",
+      "narration": "Picture the Los Angeles Convention Center in early 2020. The Entertainment Software Association is preparing another massive industry trade show. Behind closed doors, organizers are pushing for radical format changes. For twenty-five consecutive years, one man had been the steady heartbeat of that convention floor. He had walked those aisles without missing a single event since he was a teenager. He anchored the live television broadcasts. He questioned the most powerful corporate leaders. He created the E3 Coliseum panel series so real game creators could speak directly to their audience without corporate filters. Then, without flinching, Geoff Keighley made a shocking announcement that shook the gaming world. He withdrew his participation and dropped his show entirely. Twenty-five straight years of attendance, ended in a single public statement. Industry observers thought it was career suicide. How could anyone survive walking away from the undisputed center of the video game world? What drove a veteran host at the absolute peak of his reach to walk away from everything he had built on television? To understand that bold choice, you have to travel back to a forgotten television broadcast in 1994, where an embarrassing disaster sparked a quiet, thirty-year obsession.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Walkout"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley looking serious at an industry convention"
+        },
+        {
+          "type": "stat",
+          "big": "25 YEARS",
+          "label": "Consecutive years Geoff attended E3 before quitting",
+          "source": "Wikipedia, 2020"
+        },
+        {
+          "type": "stock",
+          "query": "convention center exterior"
+        },
+        {
+          "type": "stat",
+          "big": "2020",
+          "label": "The year Geoff walked away from E3",
+          "source": "Wikipedia, 2020"
+        },
+        {
+          "type": "stock",
+          "query": "empty stage lights"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley holding a microphone on stage"
+        },
+        {
+          "type": "stock",
+          "query": "broadcast camera studio"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley speaking into a headset mic at E3 Coliseum"
+        },
+        {
+          "type": "stock",
+          "query": "crowd walking convention"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley backstage looking determined"
+        },
+        {
+          "type": "stock",
+          "query": "film projector running"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/geoff-keighley/voice/s00.wav",
+      "start": 0.0,
+      "duration": 81.971667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Walkout",
+          "dur": 2.8666666666666667,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley looking serious at an industry convention",
+          "dur": 6.0,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "25 YEARS",
+          "label": "Consecutive years Geoff attended E3 before quitting",
+          "source": "Wikipedia, 2020",
+          "dur": 4.166666666666667,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "convention center exterior",
+          "dur": 5.2,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "2020",
+          "label": "The year Geoff walked away from E3",
+          "source": "Wikipedia, 2020",
+          "dur": 4.166666666666667,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "empty stage lights",
+          "dur": 5.2,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley holding a microphone on stage",
+          "dur": 6.0,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "broadcast camera studio",
+          "dur": 5.2,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley speaking into a headset mic at E3 Coliseum",
+          "dur": 6.0,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "crowd walking convention",
+          "dur": 5.2,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley backstage looking determined",
+          "dur": 6.0,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "film projector running",
+          "dur": 5.2,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "convention center exterior",
+          "dur": 5.2,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "empty stage lights",
+          "dur": 5.2,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "broadcast camera studio",
+          "dur": 5.2,
+          "chapter": "01 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "crowd walking convention",
+          "dur": 5.166666666666671,
+          "chapter": "01 / 10"
+        }
+      ]
+    },
+    {
+      "heading": "Suburban Roots",
+      "narration": "Long before arena spotlights and millions of online viewers, Geoff Keighley was just a curious kid in suburban Toronto. Born on June 24, 1978, he grew up in a busy household with his younger brother Chris and his sister Jennifer. At an early age, Geoff and his brother Chris found themselves captivated by computers and video games. For the two brothers, gaming was not just a weekend distraction. It was a digital language that Geoff understood instinctively. While other kids were merely trying to beat high scores, Geoff was obsessed with how these virtual worlds were constructed and who was building them. During his youth in Toronto, he struck up a pivotal friendship with Mark Rein, who would later co-found Epic Games. That connection gave the young teenager a rare, firsthand glimpse into the raw creative grind of software design. Geoff realized that game development had incredible stories waiting to be told. In 1996, while still a teenager in high school, he launched GameSlice, one of the earliest websites dedicated to video game reviews and reporting. He was publishing his own articles and building an audience from his bedroom. He had already found his voice, but the real push toward television came from inside his own family.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Suburban Roots"
+        },
+        {
+          "type": "stock",
+          "query": "suburban neighborhood quiet"
+        },
+        {
+          "type": "person",
+          "note": "Archival image or portrait of young Geoff Keighley"
+        },
+        {
+          "type": "stat",
+          "big": "1978",
+          "label": "Year Geoff Keighley was born in Toronto",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "stock",
+          "query": "vintage computer monitor"
+        },
+        {
+          "type": "stock",
+          "query": "hands typing keyboard retro"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley speaking about early gaming memories"
+        },
+        {
+          "type": "stock",
+          "query": "video game controller vintage"
+        },
+        {
+          "type": "stock",
+          "query": "two teenagers talking"
+        },
+        {
+          "type": "stat",
+          "big": "1996",
+          "label": "Year Geoff created GameSlice as a teenager",
+          "source": "Wikipedia, 1996"
+        },
+        {
+          "type": "stock",
+          "query": "early internet website screen"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley smiling at an early tech desk"
+        },
+        {
+          "type": "stock",
+          "query": "living room television glowing"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/geoff-keighley/voice/s01.wav",
+      "start": 81.971667,
+      "duration": 80.751667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Suburban Roots",
+          "dur": 2.8333333333333335,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "suburban neighborhood quiet",
+          "dur": 5.166666666666667,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Archival image or portrait of young Geoff Keighley",
+          "dur": 5.966666666666667,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "1978",
+          "label": "Year Geoff Keighley was born in Toronto",
+          "source": "Wikipedia",
+          "dur": 4.133333333333334,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "vintage computer monitor",
+          "dur": 5.166666666666667,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "hands typing keyboard retro",
+          "dur": 5.166666666666667,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley speaking about early gaming memories",
+          "dur": 5.966666666666667,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "video game controller vintage",
+          "dur": 5.166666666666667,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "two teenagers talking",
+          "dur": 5.166666666666667,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "1996",
+          "label": "Year Geoff created GameSlice as a teenager",
+          "source": "Wikipedia, 1996",
+          "dur": 4.133333333333334,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "early internet website screen",
+          "dur": 5.166666666666667,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley smiling at an early tech desk",
+          "dur": 5.966666666666667,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "living room television glowing",
+          "dur": 5.166666666666667,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "suburban neighborhood quiet",
+          "dur": 5.166666666666667,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "vintage computer monitor",
+          "dur": 5.166666666666667,
+          "chapter": "02 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "hands typing keyboard retro",
+          "dur": 5.266666666666666,
+          "chapter": "02 / 10"
+        }
+      ]
+    },
+    {
+      "heading": "The Shatner Disaster",
+      "narration": "Geoff was not raised in an ordinary household. His mother Patricia and his father David Keighley were executive leaders at IMAX Corporation. His father, David Keighley, who lived from 1948 until his passing in 2025, served as IMAX Corporation's first chief quality officer. Because of their stature in the motion picture industry, Geoff's parents were voting members of the Academy of Motion Picture Arts and Sciences. Every year, young Geoff watched the Oscars through their eyes. He saw the black-tie elegance, the emotional acceptance speeches, and the profound respect given to cinematic directors. He looked at the games he loved and asked a blunt question: why didn't game developers receive that same artistic dignity? In 1994, an extraordinary door opened. Through his father's industry connections, sixteen-year-old Geoff secured a role as a writer on Cybermania '94, the first televised video game awards show. He was given the responsibility of writing nomination announcements delivered on camera by Hollywood icon William Shatner. The broadcast aired, and it was widely regarded as an outright failure. The show was cheesy, awkward, and treated video games like cheap novelties. It was an embarrassment, but it did not discourage sixteen-year-old Geoff. Instead, that failure handed him a lifelong mission: to build a legitimate, Oscar-caliber awards show for video games.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Shatner Disaster"
+        },
+        {
+          "type": "stock",
+          "query": "imax theater screen massive"
+        },
+        {
+          "type": "person",
+          "note": "David Keighley at an IMAX film industry event"
+        },
+        {
+          "type": "stat",
+          "big": "1948-2025",
+          "label": "Lifespan of Geoff's father David Keighley",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "stock",
+          "query": "oscar statuette trophy red carpet"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley reflecting in an interview"
+        },
+        {
+          "type": "stat",
+          "big": "1994",
+          "label": "Cybermania 94 airs as first televised gaming awards",
+          "source": "Wikipedia, 1994"
+        },
+        {
+          "type": "stock",
+          "query": "retro television studio lights"
+        },
+        {
+          "type": "stock",
+          "query": "vintage tv broadcast static"
+        },
+        {
+          "type": "person",
+          "note": "William Shatner vintage television appearance"
+        },
+        {
+          "type": "stock",
+          "query": "audience facepalm theater"
+        },
+        {
+          "type": "person",
+          "note": "Young Geoff Keighley taking notes"
+        },
+        {
+          "type": "stock",
+          "query": "neon game screen arcade"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/geoff-keighley/voice/s02.wav",
+      "start": 162.723334,
+      "duration": 87.521667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Shatner Disaster",
+          "dur": 2.8666666666666667,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "imax theater screen massive",
+          "dur": 5.233333333333333,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "person",
+          "note": "David Keighley at an IMAX film industry event",
+          "dur": 6.0,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "1948-2025",
+          "label": "Lifespan of Geoff's father David Keighley",
+          "source": "Wikipedia",
+          "dur": 4.166666666666667,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "oscar statuette trophy red carpet",
+          "dur": 5.233333333333333,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley reflecting in an interview",
+          "dur": 6.0,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "1994",
+          "label": "Cybermania 94 airs as first televised gaming awards",
+          "source": "Wikipedia, 1994",
+          "dur": 4.166666666666667,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "retro television studio lights",
+          "dur": 5.233333333333333,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "vintage tv broadcast static",
+          "dur": 5.233333333333333,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "person",
+          "note": "William Shatner vintage television appearance",
+          "dur": 6.0,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "audience facepalm theater",
+          "dur": 5.233333333333333,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Young Geoff Keighley taking notes",
+          "dur": 6.0,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "neon game screen arcade",
+          "dur": 5.233333333333333,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "imax theater screen massive",
+          "dur": 5.233333333333333,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "oscar statuette trophy red carpet",
+          "dur": 5.233333333333333,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "retro television studio lights",
+          "dur": 5.233333333333333,
+          "chapter": "03 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "vintage tv broadcast static",
+          "dur": 5.233333333333334,
+          "chapter": "03 / 10"
+        }
+      ]
+    },
+    {
+      "heading": "The Industry Detective",
+      "narration": "In 1997, Geoff enrolled at the University of Southern California to pursue a business degree. While studying at USC, a reporter from Time gave him sharp advice: cover the intersection where corporate business and video games collide. Geoff listened closely. After completing his business degree, he enrolled in law school to sharpen his understanding of corporate contracts and legal frameworks. But his true passion remained investigative reporting. Inspired by VH1's Behind the Music, Geoff pitched an ambitious concept for long-form retrospectives to GameSpot. Using his teenage connection to Mark Rein, he published his first major retrospective, 'Blinded by Reality: The True Story Behind the Creation of Unreal.' It was a massive success. Geoff proved that game development possessed raw human drama that could rival rock documentaries. He expanded his long-form GameSpot reporting to investigate the chaotic production of Daikatana and Metal Gear Solid 2. His meticulous reporting earned him broad developer contacts, including open-door access to the famously secretive Valve. By 2002, Geoff was writing articles for mainstream publications like Entertainment Weekly and Fortune. Around that same year, television pioneer Victor Lucas hired Geoff to co-host The Electric Playground alongside Tommy Tallarico. He was no longer just a print journalist. He was stepping into national broadcasting.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Industry Detective"
+        },
+        {
+          "type": "stat",
+          "big": "1997",
+          "label": "Geoff enters USC to study business",
+          "source": "Wikipedia, 1997"
+        },
+        {
+          "type": "stock",
+          "query": "university campus building brick"
+        },
+        {
+          "type": "stock",
+          "query": "law books library shelf"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley interviewing developers in early 2000s"
+        },
+        {
+          "type": "stock",
+          "query": "music studio recording console"
+        },
+        {
+          "type": "stock",
+          "query": "computer code screen scrolling"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley holding notes at GameSpot offices"
+        },
+        {
+          "type": "stock",
+          "query": "game development office computers"
+        },
+        {
+          "type": "stat",
+          "big": "2002",
+          "label": "Geoff writes for Fortune and Entertainment Weekly",
+          "source": "Wikipedia, 2002"
+        },
+        {
+          "type": "stock",
+          "query": "magazine printing press rollers"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley co-hosting The Electric Playground"
+        },
+        {
+          "type": "stock",
+          "query": "television studio broadcast camera"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/geoff-keighley/voice/s03.wav",
+      "start": 250.245001,
+      "duration": 81.321667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Industry Detective",
+          "dur": 2.8666666666666667,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "1997",
+          "label": "Geoff enters USC to study business",
+          "source": "Wikipedia, 1997",
+          "dur": 4.166666666666667,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "university campus building brick",
+          "dur": 5.2,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "law books library shelf",
+          "dur": 5.2,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley interviewing developers in early 2000s",
+          "dur": 6.0,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "music studio recording console",
+          "dur": 5.2,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "computer code screen scrolling",
+          "dur": 5.2,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley holding notes at GameSpot offices",
+          "dur": 6.0,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "game development office computers",
+          "dur": 5.2,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "2002",
+          "label": "Geoff writes for Fortune and Entertainment Weekly",
+          "source": "Wikipedia, 2002",
+          "dur": 4.166666666666667,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "magazine printing press rollers",
+          "dur": 5.2,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley co-hosting The Electric Playground",
+          "dur": 6.0,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "television studio broadcast camera",
+          "dur": 5.2,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "university campus building brick",
+          "dur": 5.2,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "law books library shelf",
+          "dur": 5.2,
+          "chapter": "04 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "music studio recording console",
+          "dur": 5.333333333333329,
+          "chapter": "04 / 10"
+        }
+      ]
+    },
+    {
+      "heading": "Cable Television Star",
+      "narration": "In 2003, Spike TV brought Geoff on to host his own television program, GameTrailers TV with Geoff Keighley. For over a decade, his presence on screen defined video game television. When the summer arrived, Geoff served as the lead anchor for G4's live E3 press conference coverage. He was the one asking sharp, informed questions to the CEOs of Sony and Electronic Arts. He also expanded into production, partnering with LivePlanet to create and co-produce MTV's behind-the-scenes specials Gears of War: Race to E3 and Gears of War: Race to Launch. In 2007, he served as a consulting producer on a five-hour Discovery Channel documentary series based on his own treatment. Spike TV executives quickly realized that whenever a blockbuster title debuted, Geoff was the broadcaster who could command an audience. He hosted and co-produced high-profile launch specials, including Madden NFL 08 Kickoff featuring Ozzy Osbourne, and Halo 3: Launched! featuring Linkin Park. By 2006, the producers of Spike's annual Video Game Awards recruited Geoff to assist with their programming. He was working at the very center of mainstream cable television. Yet his greatest test of credibility was about to take place live on national cable news.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Cable Television Star"
+        },
+        {
+          "type": "stat",
+          "big": "2003",
+          "label": "Hired by Spike TV for GameTrailers TV",
+          "source": "Wikipedia, 2003"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley hosting GameTrailers TV"
+        },
+        {
+          "type": "stock",
+          "query": "television control room monitors"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley anchoring G4 live coverage at E3"
+        },
+        {
+          "type": "stock",
+          "query": "press conference microphones media"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley interviewing corporate gaming executives"
+        },
+        {
+          "type": "stat",
+          "big": "2007",
+          "label": "Consulting producer for Discovery Channel documentary",
+          "source": "Wikipedia, 2007"
+        },
+        {
+          "type": "stock",
+          "query": "rock concert stadium stage"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley on stage at Spike TV launch event"
+        },
+        {
+          "type": "stat",
+          "big": "2006",
+          "label": "Recruited to assist Spike Video Game Awards",
+          "source": "Wikipedia, 2006"
+        },
+        {
+          "type": "stock",
+          "query": "glamorous awards show stage"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/geoff-keighley/voice/s04.wav",
+      "start": 331.566668,
+      "duration": 79.731667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Cable Television Star",
+          "dur": 2.8333333333333335,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "2003",
+          "label": "Hired by Spike TV for GameTrailers TV",
+          "source": "Wikipedia, 2003",
+          "dur": 4.1,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley hosting GameTrailers TV",
+          "dur": 5.9,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "television control room monitors",
+          "dur": 5.133333333333334,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley anchoring G4 live coverage at E3",
+          "dur": 5.9,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "press conference microphones media",
+          "dur": 5.133333333333334,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley interviewing corporate gaming executives",
+          "dur": 5.9,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "2007",
+          "label": "Consulting producer for Discovery Channel documentary",
+          "source": "Wikipedia, 2007",
+          "dur": 4.1,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "rock concert stadium stage",
+          "dur": 5.133333333333334,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley on stage at Spike TV launch event",
+          "dur": 5.9,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "2006",
+          "label": "Recruited to assist Spike Video Game Awards",
+          "source": "Wikipedia, 2006",
+          "dur": 4.1,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "glamorous awards show stage",
+          "dur": 5.133333333333334,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "television control room monitors",
+          "dur": 5.133333333333334,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "press conference microphones media",
+          "dur": 5.133333333333334,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "rock concert stadium stage",
+          "dur": 5.133333333333334,
+          "chapter": "05 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "glamorous awards show stage",
+          "dur": 5.066666666666663,
+          "chapter": "05 / 10"
+        }
+      ]
+    },
+    {
+      "heading": "The Lonely Defender",
+      "narration": "In early 2008, a fierce controversy erupted when pundits on Fox News attacked BioWare's science fiction role-playing game Mass Effect. Commentators claimed the game was corrupting players, making sensational claims without ever seeing the title in action. Geoff Keighley stepped onto the panel. Surrounded by hostile guests talking over one another, Geoff remained completely calm. He methodically dismantled their arguments using simple, verifiable facts. Why was he able to shut them down? Because he was the only panelist in that entire studio who had actually played the game. Gamers around the world rallied behind his performance, earning him widespread acclaim across the community. Yet behind the scenes, Geoff felt increasingly frustrated with mainstream gaming coverage. In July 2008, during an interview on The Jace Hall Show, he expressed his honest perspective: 'There's such a lack of investigative journalism. I wish I had more time to do more, sort of, investigation. Really dig into some of these bigger issues, so I could look at like, the 'Red Ring of Death' problem. That's never really been properly reported about, like what really happens.' Geoff wanted serious, credible journalism. Instead, corporate cable television was about to drag his reputation through the mud.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Lonely Defender"
+        },
+        {
+          "type": "stat",
+          "big": "2008",
+          "label": "Defends Mass Effect live on Fox News",
+          "source": "Wikipedia, 2008"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley on Fox News panel debating Mass Effect"
+        },
+        {
+          "type": "stock",
+          "query": "news anchor television studio"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley listening calmly during intense debate"
+        },
+        {
+          "type": "stock",
+          "query": "computer monitor gaming graphics"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley interviewed on The Jace Hall Show in 2008"
+        },
+        {
+          "type": "stock",
+          "query": "video game console glowing red ring"
+        },
+        {
+          "type": "stock",
+          "query": "journalism typewriter desk vintage"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley thinking deeply at a studio desk"
+        },
+        {
+          "type": "stock",
+          "query": "neon television studio camera"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/geoff-keighley/voice/s05.wav",
+      "start": 411.298335,
+      "duration": 77.601667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Lonely Defender",
+          "dur": 2.8666666666666667,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "2008",
+          "label": "Defends Mass Effect live on Fox News",
+          "source": "Wikipedia, 2008",
+          "dur": 4.166666666666667,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley on Fox News panel debating Mass Effect",
+          "dur": 5.966666666666667,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "news anchor television studio",
+          "dur": 5.2,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley listening calmly during intense debate",
+          "dur": 5.966666666666667,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "computer monitor gaming graphics",
+          "dur": 5.2,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley interviewed on The Jace Hall Show in 2008",
+          "dur": 5.966666666666667,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "video game console glowing red ring",
+          "dur": 5.2,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "journalism typewriter desk vintage",
+          "dur": 5.2,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley thinking deeply at a studio desk",
+          "dur": 5.966666666666667,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "neon television studio camera",
+          "dur": 5.2,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "news anchor television studio",
+          "dur": 5.2,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "computer monitor gaming graphics",
+          "dur": 5.2,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "video game console glowing red ring",
+          "dur": 5.2,
+          "chapter": "06 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "journalism typewriter desk vintage",
+          "dur": 5.099999999999994,
+          "chapter": "06 / 10"
+        }
+      ]
+    },
+    {
+      "heading": "The Dorito Pope",
+      "narration": "In the fall of 2012, Geoff Keighley faced the most humiliating moment of his career. While hosting promotional material for Halo 4, Geoff sat in a studio chair flanked by towering displays of Mountain Dew bottles and bags of Doritos. A freeze-frame from the broadcast swept across internet forums. Critics branded the controversy 'Doritosgate,' and internet memes labeled him with the derogatory nickname 'Dorito Pope.' The backlash was scathing. In a widely read piece for Eurogamer, critic Robert Florence wrote: 'Geoff Keighley is often described as an industry leader. A games expert. He is one of the most prominent games journalists in the world. And there he sits, right there, beside a table of snacks. He will be sitting there forever, in our minds. That's what he is now. And in a sense, it is what he always was.' The public ridicule was intense, but the real breaking point came in 2013. Spike TV rebranded the Video Game Awards into the VGX Awards, adopting a heavily commercialized format packed with awkward skits and sponsor plugs. Geoff felt the show completely abandoned celebrating real game achievements. Facing brutal Doritosgate criticism and disgusted by the commercialized broadcast, Geoff made his choice. He walked away from Spike TV for good.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Dorito Pope"
+        },
+        {
+          "type": "stat",
+          "big": "2012",
+          "label": "The Doritosgate controversy erupts online",
+          "source": "Wikipedia / Eurogamer, 2012"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley seated beside promotional snacks during 2012 broadcast"
+        },
+        {
+          "type": "stock",
+          "query": "snack food supermarket aisle"
+        },
+        {
+          "type": "stock",
+          "query": "laptop screen displaying internet forum"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley looking stressed backstage"
+        },
+        {
+          "type": "stock",
+          "query": "typing on laptop keyboard dark room"
+        },
+        {
+          "type": "stat",
+          "big": "2013",
+          "label": "Spike TV rebrands awards to VGX format",
+          "source": "Wikipedia, 2013"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley on the set of the 2013 VGX show"
+        },
+        {
+          "type": "stock",
+          "query": "television set broken studio"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley walking out of television studio"
+        },
+        {
+          "type": "stock",
+          "query": "city skyline night dusk"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/geoff-keighley/voice/s06.wav",
+      "start": 488.90000200000003,
+      "duration": 99.73,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Dorito Pope",
+          "dur": 2.7666666666666666,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "2012",
+          "label": "The Doritosgate controversy erupts online",
+          "source": "Wikipedia / Eurogamer, 2012",
+          "dur": 4.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley seated beside promotional snacks during 2012 broadcast",
+          "dur": 5.8,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "snack food supermarket aisle",
+          "dur": 5.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "laptop screen displaying internet forum",
+          "dur": 5.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley looking stressed backstage",
+          "dur": 5.8,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "typing on laptop keyboard dark room",
+          "dur": 5.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "2013",
+          "label": "Spike TV rebrands awards to VGX format",
+          "source": "Wikipedia, 2013",
+          "dur": 4.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley on the set of the 2013 VGX show",
+          "dur": 5.8,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "television set broken studio",
+          "dur": 5.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley walking out of television studio",
+          "dur": 5.8,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "city skyline night dusk",
+          "dur": 5.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "snack food supermarket aisle",
+          "dur": 5.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "laptop screen displaying internet forum",
+          "dur": 5.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "typing on laptop keyboard dark room",
+          "dur": 5.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "television set broken studio",
+          "dur": 5.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "city skyline night dusk",
+          "dur": 5.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "snack food supermarket aisle",
+          "dur": 5.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "laptop screen displaying internet forum",
+          "dur": 5.033333333333333,
+          "chapter": "07 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "typing on laptop keyboard dark room",
+          "dur": 5.299999999999997,
+          "chapter": "07 / 10"
+        }
+      ]
+    },
+    {
+      "heading": "The Independent Gamble",
+      "narration": "When public ridicule strikes, most personalities retreat into safe corporate public relations jobs. Geoff Keighley did the exact opposite. In 2014, he independently funded his own awards initiative, putting his own money on the line. He went directly to the leadership of Microsoft, Sony, Nintendo, and top developers, securing their backing to create a unified platform. In December 2014, the inaugural broadcast of The Game Awards went live. Gone were the commercial skits and snack displays. In their place were live orchestral performances, genuine developer acceptance speeches, and world premiere game reveals. Alongside hosting, Geoff kept his investigative journalism alive through his multimedia series The Final Hours. He documented the grueling development cycles behind Portal 2 in 2011, Mass Effect 3 in 2012, Tomb Raider in 2013, Titanfall in 2014, and Half-Life: Alyx in 2020. The creative community embraced him wholeheartedly. Game director Hideo Kojima cast him as a holographic character in Death Stranding. Innersloth added an in-game mask tribute for him in Among Us. He also made cameo appearances as Uncle Theodore in Muppets Haunted Mansion in 2021 and as an awards presenter in The Matrix Resurrections. Geoff had rebuilt his reputation entirely on his own terms.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Independent Gamble"
+        },
+        {
+          "type": "stat",
+          "big": "2014",
+          "label": "Geoff independently funds and launches The Game Awards",
+          "source": "Wikipedia, 2014"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley hosting the inaugural 2014 Game Awards"
+        },
+        {
+          "type": "stock",
+          "query": "orchestra playing live stage"
+        },
+        {
+          "type": "person",
+          "note": "Game developers receiving trophy on stage"
+        },
+        {
+          "type": "stat",
+          "big": "5 TITLES",
+          "label": "Major games covered in Geoff's The Final Hours series",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "stock",
+          "query": "tablet device interactive media"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley holographic character model in Death Stranding"
+        },
+        {
+          "type": "stock",
+          "query": "movie theater screen projector"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley cameo in The Matrix Resurrections"
+        },
+        {
+          "type": "stock",
+          "query": "spotlights scanning dark arena"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/geoff-keighley/voice/s07.wav",
+      "start": 588.630002,
+      "duration": 105.93,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Independent Gamble",
+          "dur": 2.8,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "2014",
+          "label": "Geoff independently funds and launches The Game Awards",
+          "source": "Wikipedia, 2014",
+          "dur": 4.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley hosting the inaugural 2014 Game Awards",
+          "dur": 5.866666666666666,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "orchestra playing live stage",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Game developers receiving trophy on stage",
+          "dur": 5.866666666666666,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "5 TITLES",
+          "label": "Major games covered in Geoff's The Final Hours series",
+          "source": "Wikipedia",
+          "dur": 4.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "tablet device interactive media",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley holographic character model in Death Stranding",
+          "dur": 5.866666666666666,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "movie theater screen projector",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley cameo in The Matrix Resurrections",
+          "dur": 5.866666666666666,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "spotlights scanning dark arena",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "orchestra playing live stage",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "tablet device interactive media",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "movie theater screen projector",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "spotlights scanning dark arena",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "orchestra playing live stage",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "tablet device interactive media",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "movie theater screen projector",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "spotlights scanning dark arena",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "orchestra playing live stage",
+          "dur": 5.1,
+          "chapter": "08 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "tablet device interactive media",
+          "dur": 5.166666666666671,
+          "chapter": "08 / 10"
+        }
+      ]
+    },
+    {
+      "heading": "Filling the Vacuum",
+      "narration": "Even as The Game Awards grew into a massive global broadcast, Geoff remained deeply committed to industry traditions. From 2017 to 2019, he organized and hosted E3 Coliseum, running a multi-day live-streamed panel series that allowed developers and publishers to showcase their craft. But when the Entertainment Software Association pushed for major format changes ahead of E3 2020, Geoff refused to compromise his standards. He pulled out of the event and dropped his program, skipping the convention for the first time in twenty-five years. Just weeks later, the COVID-19 pandemic struck, forcing the sudden cancellation of trade events worldwide. The entire gaming industry was thrown into complete chaos. While legacy organizations stood frozen, Geoff adapted with remarkable speed. In 2020, he created and launched Summer Game Fest, providing an immediate digital-first showcase for studios to reveal their upcoming projects. He also served as host for major global events, including Gamescom and E3 presentations. By 2023, Summer Game Fest expanded into a vibrant in-person showcase. Meanwhile, legacy institutions like E3 faltered and permanently shut down. When traditional conventions failed to adapt to industry disruption, Geoff Keighley stepped into the vacuum and carried the industry forward.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "Filling the Vacuum"
+        },
+        {
+          "type": "stat",
+          "big": "2017-2019",
+          "label": "Geoff organizes and hosts E3 Coliseum panel series",
+          "source": "Wikipedia"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley hosting E3 Coliseum panel discussion"
+        },
+        {
+          "type": "stock",
+          "query": "empty convention hall floor"
+        },
+        {
+          "type": "stat",
+          "big": "2020",
+          "label": "Launches Summer Game Fest during global lockdowns",
+          "source": "Wikipedia, 2020"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley hosting live stream from private studio"
+        },
+        {
+          "type": "stock",
+          "query": "computer streaming online video"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley on stage hosting Gamescom in Germany"
+        },
+        {
+          "type": "stat",
+          "big": "2023",
+          "label": "Summer Game Fest expands into an in-person live showcase",
+          "source": "Wikipedia, 2023"
+        },
+        {
+          "type": "stock",
+          "query": "auditorium crowd cheering loud"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley smiling under bright arena lights"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/geoff-keighley/voice/s08.wav",
+      "start": 694.5600019999999,
+      "duration": 77.231667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "Filling the Vacuum",
+          "dur": 2.933333333333333,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "2017-2019",
+          "label": "Geoff organizes and hosts E3 Coliseum panel series",
+          "source": "Wikipedia",
+          "dur": 4.233333333333333,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley hosting E3 Coliseum panel discussion",
+          "dur": 6.1,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "empty convention hall floor",
+          "dur": 5.3,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "2020",
+          "label": "Launches Summer Game Fest during global lockdowns",
+          "source": "Wikipedia, 2020",
+          "dur": 4.233333333333333,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley hosting live stream from private studio",
+          "dur": 6.1,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "computer streaming online video",
+          "dur": 5.3,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley on stage hosting Gamescom in Germany",
+          "dur": 6.1,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "2023",
+          "label": "Summer Game Fest expands into an in-person live showcase",
+          "source": "Wikipedia, 2023",
+          "dur": 4.233333333333333,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "auditorium crowd cheering loud",
+          "dur": 5.3,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley smiling under bright arena lights",
+          "dur": 6.1,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "empty convention hall floor",
+          "dur": 5.3,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "computer streaming online video",
+          "dur": 5.3,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "auditorium crowd cheering loud",
+          "dur": 5.3,
+          "chapter": "09 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "empty convention hall floor",
+          "dur": 5.400000000000006,
+          "chapter": "09 / 10"
+        }
+      ]
+    },
+    {
+      "heading": "The Master of Ceremonies",
+      "narration": "That brings us full circle to that turning point in 2020. When Geoff walked away from E3 after a quarter of a century, skeptics wondered if any independent host could survive without the old trade show machine. The answer came on December 11, 2026, when Geoff hosted the star-studded 2026 Game Awards ceremony. Days earlier, on December 7, he released his annual hype trailer centered on the theme of 'Family and Love.' He had heavily teased a mysterious technology called 'Soul' that would 'literally change your future,' which was revealed on stage as a reveal for the game Judas. Outside the venue on December 10, a mobile billboard circled the event bearing the desperate message: 'Geoff, help us save Mass Effect.' While he decided against featuring the Muppets at the 2026 ceremony, his stature as a premier producer remained untouchable, earning him a scheduled keynote alongside Take-Two Interactive Chairman and CEO Strauss Zelnick at C Space. The teenager who wrote jokes for Cybermania '94 had built gaming's undisputed global stage. Geoff Keighley's career leaves us with three powerful life lessons. First, early failure can spark lifelong ambition. When Cybermania '94 crashed, Geoff did not quit; he spent decades studying how to build a credible, Oscar-equivalent awards show for gaming. Second, public embarrassment can be channeled into independence. When the 'Doritosgate' ridicule threatened to destroy his credibility, he transformed that setback into the catalyst to walk away from corporate television and self-fund his own platform. Third, subject-matter expertise earns lasting credibility. When you know your medium inside and out, as Geoff demonstrated during his Fox News Mass Effect appearance, no critic or executive can diminish your authority. Did Geoff Keighley save gaming culture when he walked away from traditional television, or do you miss the chaos of old-school E3? Let us know in the comments below. And stay tuned for our next documentary, where we examine the untold boardroom battle that almost destroyed the creators of Grand Theft Auto.",
+      "visuals": [
+        {
+          "type": "title",
+          "text": "The Master of Ceremonies"
+        },
+        {
+          "type": "stat",
+          "big": "DEC 11 2026",
+          "label": "Geoff hosts The Game Awards 2026 ceremony",
+          "source": "The Game Awards, 2026"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley walking onto stage at The Game Awards 2026"
+        },
+        {
+          "type": "stock",
+          "query": "mobile billboard truck city street"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley speaking into microphone on broadcast"
+        },
+        {
+          "type": "stock",
+          "query": "game graphics explosion futuristic"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley smiling at the audience"
+        },
+        {
+          "type": "stock",
+          "query": "trophy on pedestal gleaming"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley presenting award to game developer"
+        },
+        {
+          "type": "stock",
+          "query": "stage lights shining upward"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley waving goodbye to the arena crowd"
+        },
+        {
+          "type": "stock",
+          "query": "digital video game city neon"
+        }
+      ],
+      "audio": "/home/runner/work/viral-to-legend/viral-to-legend/work/geoff-keighley/voice/s09.wav",
+      "start": 771.791669,
+      "duration": 131.561667,
+      "beats": [
+        {
+          "type": "title",
+          "text": "The Master of Ceremonies",
+          "dur": 2.7666666666666666,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stat",
+          "big": "DEC 11 2026",
+          "label": "Geoff hosts The Game Awards 2026 ceremony",
+          "source": "The Game Awards, 2026",
+          "dur": 4.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley walking onto stage at The Game Awards 2026",
+          "dur": 5.8,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "mobile billboard truck city street",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley speaking into microphone on broadcast",
+          "dur": 5.8,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "game graphics explosion futuristic",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley smiling at the audience",
+          "dur": 5.8,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "trophy on pedestal gleaming",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley presenting award to game developer",
+          "dur": 5.8,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "stage lights shining upward",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "person",
+          "note": "Geoff Keighley waving goodbye to the arena crowd",
+          "dur": 5.8,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "digital video game city neon",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "mobile billboard truck city street",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "game graphics explosion futuristic",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "trophy on pedestal gleaming",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "stage lights shining upward",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "digital video game city neon",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "mobile billboard truck city street",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "game graphics explosion futuristic",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "trophy on pedestal gleaming",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "stage lights shining upward",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "digital video game city neon",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "mobile billboard truck city street",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "game graphics explosion futuristic",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "trophy on pedestal gleaming",
+          "dur": 5.033333333333333,
+          "chapter": "10 / 10"
+        },
+        {
+          "type": "stock",
+          "query": "stage lights shining upward",
+          "dur": 5.166666666666671,
+          "chapter": "10 / 10"
+        }
+      ]
+    }
+  ],
+  "topic": "Geoff Keighley",
+  "person": "Geoff Keighley",
+  "wiki_title": "Geoff Keighley",
+  "minor": false,
+  "research": "TRENDING NOW\n- Hosted the star-studded 2026 Game Awards ceremony on December 11, 2026 [Trend scan, N6].\n- Prior to the event, heavily teased a mysterious technology called \"Soul\" that would \"literally change your future,\" which was revealed at The Game Awards 2026 on December 11 to be a reveal for the game *Judas* [N1, N3, N5, N7, N19, N25].\n- Decided against featuring the Muppets at the 2026 ceremony [N2, N22].\n- Released his annual The Game Awards hype trailer on December 7, 2026, focusing on the theme of \"Family and Love\" [N9].\n- On December 10, 2026, sheep invaded his dressing room ahead of the ceremony [N10].\n- On December 10, 2026, a mobile billboard circled the event venue bearing the message: \"Geoff, help us save Mass Effect.\" [N24].\n\nCHILDHOOD AND EARLY LIFE\n- Born on June 24, 1978 [W].\n- Grew up in suburban Toronto with his younger brother Chris and sister Jennifer [W].\n- Exposed to computers and video games alongside his younger brother at an early age, becoming an avid fan of gaming [W].\n- Formed a friendship during his youth in Toronto with Mark Rein, who later co-founded Epic Games [W].\n- Created the video game review and journalism website GameSlice in 1996 while still a teenager [W].\n- Entered the University of Southern California (USC) in 1997 to pursue a business degree [W].\n- After completing his business degree, enrolled in law school following advice from a *Time* reporter to cover the intersection of business and gaming [W].\n\nFAMILY BACKGROUND\n- Son of Patricia Keighley and David Keighley (1948\u20132025) [W].\n- Siblings are Chris Keighley and Jennifer Keighley [W].\n- Parents were executives at IMAX Corporation, granting them membership in the Academy of Motion Picture Arts and Sciences [W].\n- His father, David, served as IMAX Corporation's first chief quality officer [W].\n- Gained an early appreciation for awards presentations and the Oscars directly through his parents' industry background [W].\n\nCAREER BEGINNING\n- Began video game reporting in 1994 on *Cybermania '94*, the first televised video game awards show; secured the role through his father's connections and wrote nomination announcements delivered by William Shatner [W].\n- While a student at USC, pitched long-form development retrospectives inspired by VH1's *Behind the Music*, publishing his first piece, \"Blinded by Reality: The True Story Behind the Creation of Unreal\", on GameSpot using his connection to Mark Rein [W].\n- Expanded his long-form GameSpot reporting to cover *Daikatana* and *Metal Gear Solid 2*, gaining broad developer contacts, including open access to Valve [W].\n- Began writing articles for *Entertainment Weekly* and *Fortune* around 2002 [W].\n- Hired around 2002 by Victor Lucas as co-host of *The Electric Playground* alongside Tommy Tallarico [W].\n\nSTRUGGLES AND FAILURES\n- *Cybermania '94*, his first awards show experience, was widely regarded as unsuccessful [W].\n- In 2012, faced intense public ridicule and industry backlash known as \"Doritosgate\" (earning him the derogatory nickname \"Dorito Pope\") after presenting *Halo 4* promotional material while seated beside Mountain Dew and Doritos product displays [W].\n- Spike TV rebranded the Video Game Awards into the VGX Awards in 2013, adopting a commercialized, promotional format that Keighley felt abandoned celebrating game achievements; combined with Doritosgate criticism, he left the network [W].\n- Due to major format changes planned by the Entertainment Software Association for E3 2020, Keighley withdrew his participation and dropped his E3 Coliseum program, skipping the convention for the first time in 25 years [W].\n- In November 2026, faced public criticism from gamers alleging bias toward Rockstar, with his public response further angering audiences [N21].\n\nFIRST BREAKTHROUGH\n- Serving as a teenage writer on *Cybermania '94*, an experience that directly inspired his career-long objective to build a credible, Oscar-equivalent awards show for video games [W].\n- Gaining insider access to major developers like Epic Games and Valve through his pioneering *Behind the Music*-style investigative features on GameSpot [W].\n\nTURNING POINT\n- The 2012 \"Doritosgate\" controversy and subsequent 2013 VGX rebranding served as an inflection point, prompting him to pivot away from traditional games journalism toward independent event production and hosting [W].\n- In 2014, independently funded his own awards initiative and secured direct backing from Microsoft, Sony, Nintendo, and top industry leaders to establish The Game Awards [W].\n\nRISE TO FAME\n- Hired by Spike TV in 2003 to host his own television program, *GameTrailers TV with Geoff Keighley* [W].\n- Acted as lead anchor for G4's live E3 press conference coverage, conducting high-profile interviews with CEOs of major companies such as Sony and Electronic Arts [W].\n- Created the concept and co-produced MTV's behind-the-scenes specials *Gears of War: Race to E3* and *Gears of War: Race to Launch* with LivePlanet [W].\n- Served as consulting producer on a five-hour Discovery Channel documentary in 2007 based on his treatment [W].\n- Hosted and co-produced video game launch television specials for Spike TV, including *Madden NFL 08 Kickoff* (featuring Ozzy Osbourne) and *Halo 3: Launched!* (featuring Linkin Park) [W].\n- Earned widespread acclaim from online gaming communities after appearing on a controversial Fox News segment regarding *Mass Effect*, where he was the only panelist who had actually played the title [W].\n- Recruited by Spike's Video Game Awards producers to assist with programming beginning in 2006 [W].\n\nMAJOR ACHIEVEMENTS\n- Created, executive produces, and hosts The Game Awards annually since December 2014 [W].\n- Organized and hosted E3 Coliseum, a multi-day live-streamed panel series for developers and publishers at E3, from 2017 to 2019 [W].\n- Created and launched Summer Game Fest in 2020 in response to pandemic cancellations of major trade events, growing it into an annual summer showcase that expanded to an in-person event in 2023 [W].\n- Served as host for major global industry events, including Gamescom and E3 presentations [W].\n- Authored the in-depth multimedia/app series *The Final Hours*, detailing the development of *Portal 2* (2011), *Mass Effect 3* (2012), *Tomb Raider* (2013), *Titanfall* (2014), and *Half-Life: Alyx* (2020) [W].\n- Featured as a holographic character in the video game *Death Stranding* and received an in-game mask tribute in *Among Us* [W].\n- Appeared as an actor/cameo: Uncle Theodore in *Muppets Haunted Mansion* (2021) and a game awards presenter in *The Matrix Resurrections* [W].\n- Served as a judge for the Viveport Developer Awards in December 2016 [W].\n\nCURRENT SUCCESS\n- Continues to serve as the premier host and executive producer of The Game Awards, delivering the star-studded December 11, 2026 broadcast [Trend scan, N6].\n- Scheduled as a featured industry entrepreneur alongside Take-Two Interactive Chairman/CEO Strauss Zelnick for a keynote address at C Space [N14].\n\nLIFE LESSONS\n- Early failure can spark lifelong ambition: Rather than being discouraged by the critical failure of *Cybermania '94*, Keighley used it as a foundational vision to eventually build a legitimate awards show for the industry [W].\n- Public embarrassment can be channeled into independence: When the \"Doritosgate\" controversy threatened his credibility as a journalist, Keighley transformed the setback into a catalyst to step away from corporate network television and self-fund his own platform [W].\n- Subject-matter expertise earns lasting credibility: As demonstrated during his Fox News *Mass Effect* appearance, having firsthand knowledge of the medium commands respect that corporate commentators cannot match [W].\n- Industry agility creates new opportunities during disruption: When legacy institutions like E3 faltered and the COVID-19 pandemic shut down trade shows, Keighley rapidly filled the industry vacuum by establishing Summer Game Fest [W].\n\nQUOTES\n- \"There's such a lack of investigative journalism. I wish I had more time to do more, sort of, investigation. Really dig into some of these bigger issues, so I could look at like, the 'Red Ring of Death' problem. That's never really been properly reported about, like what really happens.\" \u2014 Geoff Keighley, July 2008 interview on *The Jace Hall Show* [W]\n- \"Geoff Keighley is often described as an industry leader. A games expert. He is one of the most prominent games journalists in the world. And there he sits, right there, beside a table of snacks. He will be sitting there forever, in our minds. That's what he is now. And in a sense, it is what he always was.\" \u2014 Robert Florence, *Eurogamer* review on \"Doritosgate\" (2012) [W]\n- \"a new technology that will literally change your future\" \u2014 Geoff Keighley, teasing tech for The Game Awards 2026 [N5, N7]\n- \"Geoff, help us save Mass Effect.\" \u2014 Message displayed on a mobile billboard outside The Game Awards venue (December 10, 2026) [N24]\n\nVERIFY\n- Pitch target discrepancy: Wikipedia text initially mentions Keighley pitched long-form articles to \"GameStop\", but subsequently refers to them as articles written for \"GameSpot\" [W].\n- *GameTrailers TV* start year: Wikipedia states Spike TV brought him on to host the show in 2003 [W], whereas an IMDb headline lists *GameTrailers TV with Geoff Keighley (2008)* [N13].\n- Allegations of bias toward Rockstar: Sourced only from a single headline [N21] without full factual context.\n- Sheep in dressing room: Sourced only from a single headline [N10]; may be a promotional stunt rather than a serious incident.\n\nNOT FOUND\n- Romantic relationships, marital status, or dating history.\n- Net worth, annual salary, or production budgets.\n- Details regarding completion or graduation from law school.\n- Personal awards or competitive honors won by Geoff Keighley himself.",
+  "grounding_sources": [],
+  "title_candidates": [
+    {
+      "title": "The Geoff Keighley Story: How He Left E3 in 2020",
+      "score": 92
+    },
+    {
+      "title": "Geoff Keighley Story: Why He Walked Away After 25 Years",
+      "score": 92
+    },
+    {
+      "title": "Geoff Keighley Story: Walking Away After 25 Years at E3",
+      "score": 92
+    },
+    {
+      "title": "Geoff Keighley Story: How He Built His Empire After 1994",
+      "score": 92
+    },
+    {
+      "title": "The Geoff Keighley Story: Replacing E3 After 25 Years",
+      "score": 90
+    }
+  ],
+  "search_queries": [
+    "Geoff Keighley story",
+    "Geoff Keighley biography",
+    "how Geoff Keighley created The Game Awards"
+  ],
+  "photo_credits": [
+    "Photo: Dean Takahashi, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Geoff_Keighley,_2013.jpg)",
+    "Photo: Official GDC, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Geoff_Keighley_-_19th_Annual_Game_Developers_Choice_Awards_(D5X_8616).jpg)",
+    "Photo: Official GDC, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Geoff_Keighley_-_19th_Annual_Game_Developers_Choice_Awards_(D5X_8647).jpg)",
+    "Photo: Gamelab Congreso Videojuegos, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Amy_Hennig,_Mark_Cerny,_Geoff_Keighley_at_Gameslab_2018.jpg)",
+    "Photo: Microsoft, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Xbox_One_Launch_Geoff_Keighley.jpg)",
+    "Photo: Official GDC, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Geoff_Keighley_-_19th_Annual_Game_Developers_Choice_Awards_(D5X_8638).jpg)"
+  ]
+}
