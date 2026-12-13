@@ -1,12 +1,2 @@
-  wiki top failed: 404 Client Error: Not Found for url: https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/12/12
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (6024 chars)
-  trends: 15 candidates from Gemini
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 30s
-  [gemini] gemini-3.8-flash ok (4106 chars)
-  skip Robbie Williams: The headlines do not explain a specific trending event.
-  skip Seth Rogen: The headlines do not explain a clear trend.
-  skip Braylon Mullins: The headlines do not explain a specific trend.
-  trends report: trends-2026-12-13.md
-  queued: ['Geoff Keighley', 'Dario Amodei']
-result: success | Sun Dec 13 02:10:47 UTC 2026
+Backup trend run: today's research already exists, nothing to do.
+result: success | Sun Dec 13 04:55:51 UTC 2026
