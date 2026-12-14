@@ -1,3 +1,13 @@
-Backup documentary run: today's documentary was already made, nothing to do.
-result: success | Sun Dec 13 07:46:35 UTC 2026
-result: failure | Mon Dec 14 02:02:52 UTC 2026
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] gemini-3.8-flash ok (5018 chars)
+  trends: 15 candidates from Gemini
+  skip Diego Lopes (fighter): only 1 outlet(s) in the last 7 days
+  rate limited (https://news.google.com/rss/search?q=%22Jos%C3%A9%20Castillo...), waiting 10s
+  rate limited (https://news.google.com/rss/search?q=%22Jos%C3%A9%20Castillo...), waiting 20s
+  [gemini] gemini-3.8-flash ok (3693 chars)
+  skip Daniel Dubois: Headlines do not explain the trend, only discussing future fight speculation and opponent fallout.
+  skip Trevor Gleeson: News is about an abrupt firing and internal team turmoil.
+  skip Mike Tomlin: Headlines do not explain a verified trend, focusing instead on rumors and tampering concerns.
+  trends report: trends-2026-12-14.md
+  queued: ['Martin Bakole', 'Anthony Joshua']
+result: success | Mon Dec 14 04:05:56 UTC 2026
