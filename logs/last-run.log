@@ -1,2 +1,26 @@
-Backup documentary run: today's documentary was already made, nothing to do.
-result: success | Mon Dec 14 08:20:08 UTC 2026
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] gemini-3.8-flash ok (5038 chars)
+  trends: 15 candidates from Gemini
+  skip Diego Lopes (fighter): only 1 outlet(s) in the last 7 days
+  rate limited (https://en.wikipedia.org/w/api.php...), waiting 42s
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.6-flash ok (3895 chars)
+  skip Michael van Gerwen: Trending due to a scandal and fine over inappropriate interview conduct.
+  trends report: trends-2026-12-15.md
+  queued: ['Lee Majors', 'Dick Van Dyke']
+result: success | Tue Dec 15 07:58:09 UTC 2026
