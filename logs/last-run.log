@@ -1,10 +1,2 @@
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (4515 chars)
-  trends: 15 candidates from Gemini
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 6s
-  rate limited (https://news.google.com/rss/search?q=%22Robert%20Downey%20Jr...), waiting 10s
-  [gemini] gemini-3.8-flash ok (4474 chars)
-  skip J.K. Dobbins: News involves team suspension, discipline, and conduct detrimental controversy.
-  trends report: trends-2026-12-16.md
-  queued: ['Jeff Bezos', 'Deen Castronovo']
-result: success | Wed Dec 16 20:02:05 UTC 2026
+Backup trend run: today's research already exists, nothing to do.
+result: success | Wed Dec 16 21:24:40 UTC 2026
