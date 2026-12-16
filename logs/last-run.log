@@ -1,113 +1,10 @@
-Researching: Robert Downey Jr.
 Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] quota hit, switching to key #2
-  [gemini] quota hit, switching to key #1
-  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.
-  [gemini] quota hit, switching to key #2
-  [gemini] quota hit, switching to key #1
-  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.
-  Google Search grounding not available on this key. Using Wikipedia + news only.
-  [gemini] gemini-3.8-flash ok (9908 chars)
-  [gemini] gemini-3.8-flash ok (1043 chars)
-  hook  73 [The Question] I will show you how Mel Gibson secretly rescued Robert Downey Jr.’s career in 2003, but why did he risk his own money?
-  hook  71 [The Question] If you love Robert Downey Jr., you probably never knew he was homeless in 2001; how did he reclaim Hollywood?
-  hook  58 [Someone Else's Result] You won't believe Robert Downey Jr. went from a 1999 prison cell to headlining a 585 million dollar blockbuster; how was that possible?
-Writing script
-  [gemini] gemini-3.8-flash ok (35889 chars)
-Review pass 1 (words=2625)
-  [gemini] gemini-3.8-flash ok (36268 chars)
-  [gemini] gemini-3.8-flash ok (1490 chars)
-  title  94 Robert Downey Jr. Story: Uninsurable Star Saved in 2003  issues=['mobile', 'thumb-length']
-  title  94 Robert Downey Jr. Story: Mel Gibson Paid His Way in 2003  issues=['mobile', 'thumb-length']
-  title  92 Robert Downey Jr. Story: Mel Gibson Rescued Him in 2003  issues=['mobile', 'thumb-length']
-Final words: 2639 sections: 11
-   gemini-3.8-flash-tts: suspicious pace 98 wpm
-  voice s0: gemini gemini-3.1-flash-tts-preview (Charon)
-  voice s0: 81.8s
-  voice s1: gemini gemini-3.8-flash-tts (Charon)
-  voice s1: 113.2s
-   gemini-3.8-flash-tts: suspicious pace 104 wpm
-  voice s2: gemini gemini-3.8-flash-lite-tts (Charon)
-  voice s2: 99.4s
-  voice s3: gemini gemini-3.8-flash-tts (Charon)
-  voice s3: 101.2s
-  voice s4: gemini gemini-3.8-flash-tts (Charon)
-  voice s4: 89.0s
-   gemini-3.8-flash-tts: suspicious pace 95 wpm
-  voice s5: gemini gemini-3.8-flash-lite-tts (Charon)
-  voice s5: 91.3s
-  voice s6: gemini gemini-3.8-flash-tts (Charon)
-  voice s6: 99.2s
-  voice s7: gemini gemini-3.8-flash-tts (Charon)
-  voice s7: 93.5s
-  voice s8: gemini gemini-3.8-flash-tts (Charon)
-  voice s8: 105.0s
-  voice s9: gemini gemini-3.8-flash-tts (Charon)
-  voice s9: 106.6s
-  voice s10: gemini gemini-3.8-flash-tts (Charon)
-  voice s10: 97.3s
-  aligning captions (whisper)
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  captions aligned: 100% of script words matched the audio
-  captions aligned: 96% of script words matched the audio
-  captions aligned: 95% of script words matched the audio
-  captions aligned: 97% of script words matched the audio
-  captions aligned: 98% of script words matched the audio
-  captions aligned: 98% of script words matched the audio
-  captions aligned: 96% of script words matched the audio
-  captions aligned: 97% of script words matched the audio
-  captions aligned: 94% of script words matched the audio
-  captions aligned: 95% of script words matched the audio
-  captions aligned: 96% of script words matched the audio
-  rate limited (https://commons.wikimedia.org/w/api.php...), waiting 41s
-  openverse failed: 401 Client Error: Unauthorized for url: https://api.openverse.org/v1/images/?q=Robert+Downey+Jr.&license=by%2Cby-sa%2Ccc0%2Cpdm&page_size=40&mature=false
-  real photos of Robert Downey Jr.: 12, real clips: 0
-  rate limited (https://upload.wikimedia.org/wikipedia/commons/7/76/Robert_D...), waiting 10s
-  rate limited (https://upload.wikimedia.org/wikipedia/commons/7/76/Robert_D...), waiting 10s
-  rate limited (https://upload.wikimedia.org/wikipedia/commons/7/76/Robert_D...), waiting 10s
-  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/7/76/Robert_Downey_Jr._-_2019_Disney_Legends_Awards_Ceremony_-_D23_EXPO_2019_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-  rate limited (https://upload.wikimedia.org/wikipedia/commons/e/e4/Mel_Gibs...), waiting 10s
-  rate limited (https://upload.wikimedia.org/wikipedia/commons/e/e4/Mel_Gibs...), waiting 10s
-  rate limited (https://upload.wikimedia.org/wikipedia/commons/e/e4/Mel_Gibs...), waiting 10s
-  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Mel_Gibson_%26_Robert_Downey_Jr._%28211164059%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-  visuals s0: 16 beats
-  visuals s1: 22 beats
-  visuals s2: 20 beats
-  visuals s3: 20 beats
-  visuals s4: 18 beats
-  visuals s5: 18 beats
-  visuals s6: 20 beats
-  visuals s7: 18 beats
-  visuals s8: 21 beats
-  visuals s9: 21 beats
-  visuals s10: 19 beats
-[0;93m2026-12-16 08:34:54.243024846 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
-  0%|                                               | 0.00/179M [00:00<?, ?B/s]  4%|█▋                                    | 7.75M/179M [00:00<00:02, 77.5MB/s] 10%|███▋                                  | 17.2M/179M [00:00<00:01, 87.3MB/s] 15%|█████▋                                | 26.7M/179M [00:00<00:01, 90.8MB/s] 20%|███████▋                              | 35.9M/179M [00:00<00:01, 91.5MB/s] 25%|█████████▋                            | 45.3M/179M [00:00<00:01, 92.4MB/s] 31%|███████████▋                          | 54.8M/179M [00:00<00:01, 93.2MB/s] 36%|█████████████▋                        | 64.2M/179M [00:00<00:01, 93.4MB/s] 41%|███████████████▋                      | 73.6M/179M [00:00<00:01, 93.7MB/s] 47%|█████████████████▋                    | 83.1M/179M [00:00<00:01, 94.0MB/s] 52%|███████████████████▋                  | 92.6M/179M [00:01<00:00, 94.2MB/s] 57%|██████████████████████▎                | 102M/179M [00:01<00:00, 94.3MB/s] 62%|████████████████████████▎              | 111M/179M [00:01<00:00, 94.1MB/s] 68%|██████████████████████████▍            | 121M/179M [00:01<00:00, 93.2MB/s] 73%|████████████████████████████▍          | 130M/179M [00:01<00:00, 93.7MB/s] 78%|██████████████████████████████▌        | 140M/179M [00:01<00:00, 94.2MB/s] 84%|████████████████████████████████▌      | 149M/179M [00:01<00:00, 94.3MB/s] 89%|██████████████████████████████████▋    | 159M/179M [00:01<00:00, 94.5MB/s] 94%|████████████████████████████████████▋  | 168M/179M [00:01<00:00, 94.5MB/s]100%|██████████████████████████████████████▊| 178M/179M [00:01<00:00, 94.9MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|████████████████████████████████████████| 179M/179M [00:00<00:00, 878GB/s]
-  [gemini] gemini-3.8-flash ok (666 chars)
-  short 461-484s hook=40 Robert Downey Jr.'s Darkest Chapter
-  short 576-606s hook=44 How Robert Downey Jr. Got Clean
-  short 675-720s hook=46 The Battle to Cast Iron Man
-  short0: 28.6s
-  short1: 36.2s
-  short2: 51.9s
-  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
-Uploading media to Zernio
-Zernio post: 6b224f5472ec759f71acd658
-  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
-Uploading media to Zernio
-Zernio post: 6b2250914dcbb063454fa1fb
-  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
-Uploading media to Zernio
-Zernio post: 6b2251c5d670e4d501bad41c
-  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
-Uploading media to Zernio
-Zernio post: 6b2252fa7063152ee700815e
-DONE Robert Downey Jr. Story: Uninsurable Star Saved in 2003 None
-result: success | Wed Dec 16 09:04:59 UTC 2026
+  [gemini] gemini-3.8-flash ok (4515 chars)
+  trends: 15 candidates from Gemini
+  rate limited (https://en.wikipedia.org/w/api.php...), waiting 6s
+  rate limited (https://news.google.com/rss/search?q=%22Robert%20Downey%20Jr...), waiting 10s
+  [gemini] gemini-3.8-flash ok (4474 chars)
+  skip J.K. Dobbins: News involves team suspension, discipline, and conduct detrimental controversy.
+  trends report: trends-2026-12-16.md
+  queued: ['Jeff Bezos', 'Deen Castronovo']
+result: success | Wed Dec 16 20:02:05 UTC 2026
