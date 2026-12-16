@@ -1,15 +1,2 @@
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (5283 chars)
-  trends: 15 candidates from Gemini
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 30s
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 58s
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 46s
-  [gemini] gemini-3.8-flash ok (3830 chars)
-  skip Denzel Washington: Headlines do not explain the trend
-  skip Mitchell Marsh: News involves controversy and backlash over sports league withdrawal
-  skip Florence Pugh: Headlines do not explain the trend
-  skip Zoe Saldaña: Headlines do not explain the trend
-  skip Jeff Bezos: Headlines cover disparate topics including politics and do not explain the trend
-  trends report: trends-2026-12-16.md
-  queued: ['Robert Downey Jr.', 'Eamonn Holmes']
-result: success | Wed Dec 16 04:56:26 UTC 2026
+Backup trend run: today's research already exists, nothing to do.
+result: success | Wed Dec 16 06:08:34 UTC 2026
