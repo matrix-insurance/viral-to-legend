@@ -1,2 +1,268 @@
-Backup trend run: today's research already exists, nothing to do.
-result: success | Thu Dec 17 18:04:57 UTC 2026
+Researching: Andrew Scott
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.
+  Google Search grounding not available on this key. Using Wikipedia + news only.
+  [gemini] gemini-3.8-flash ok (10076 chars)
+  [gemini] gemini-3.8-flash ok (1070 chars)
+  hook  56 [The Question] Can you explain how Andrew Scott went from dropping out of college after six months to his December 2026 Golden Globe nomination?
+  hook  55 [Unclassified] You probably think Andrew Scott became famous overnight in 2019, but you are ignoring over a decade of grinding in supporting roles.
+  hook  55 [Unclassified] You might think Andrew Scott considered 2015's Spectre his peak, but he actually viewed the James Bond role as a creative failure.
+Writing script
+  [gemini] gemini-3.8-flash ok (31563 chars)
+Review pass 1 (words=2125)
+  [gemini] gemini-3.8-flash ok (30682 chars)
+  [gemini] gemini-3.8-flash ok (1351 chars)
+  title  92 Andrew Scott Life Story: Leaving College at 19  issues=['mobile', 'thumb-length']
+  title  92 Andrew Scott Life Story: His 1995 Dublin Theater Gamble  issues=['mobile', 'thumb-length']
+  title  92 Andrew Scott Life Story: Why He Left Trinity in 1995  issues=['mobile', 'thumb-length']
+Final words: 2200 sections: 10
+   gemini-3.8-flash-tts: suspicious pace 103 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+   gemini-3.8-flash-tts: suspicious pace 97 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+   gemini-3.8-flash-tts: suspicious pace 100 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 102 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 102 wpm
+   gemini-3.8-flash-tts: suspicious pace 90 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+   gemini-3.8-flash-tts: suspicious pace 76 wpm
+  voice s0: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s0: 101.8s
+   gemini-3.8-flash-tts: suspicious pace 106 wpm
+  voice s1: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s1: 110.1s
+   gemini-3.8-flash-tts: suspicious pace 100 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 100 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 100 wpm
+   gemini-3.8-flash-tts: suspicious pace 99 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 103 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 103 wpm
+   gemini-3.8-flash-tts: suspicious pace 100 wpm
+  voice s2: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s2: 104.8s
+   gemini-3.8-flash-tts: suspicious pace 98 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 103 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 103 wpm
+   gemini-3.8-flash-tts: suspicious pace 93 wpm
+  voice s3: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s3: 99.3s
+   gemini-3.8-flash-tts: suspicious pace 94 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+   gemini-3.8-flash-tts: suspicious pace 97 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+   gemini-3.8-flash-tts: suspicious pace 93 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+   gemini-3.8-flash-tts: suspicious pace 97 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 105 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 105 wpm
+   gemini-3.8-flash-tts: suspicious pace 109 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+   gemini-3.8-flash-tts: suspicious pace 62 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 94 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 94 wpm
+   gemini-3.8-flash-tts: suspicious pace 63 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+  voice s4: 83.1s
+   gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+   gemini-3.8-flash-tts: suspicious pace 98 wpm
+  voice s5: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s5: 108.4s
+   gemini-3.8-flash-lite-tts: suspicious pace 90 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 90 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 93 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 93 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+   gemini-3.8-flash-tts: suspicious pace 85 wpm
+  voice s6: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s6: 89.4s
+   gemini-3.8-flash-lite-tts: suspicious pace 92 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 92 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 96 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 96 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 104 wpm
+  voice s7: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s7: 107.5s
+   gemini-3.8-flash-tts: suspicious pace 101 wpm
+  voice s8: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s8: 97.4s
+   gemini-3.8-flash-tts: suspicious pace 74 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 97 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 97 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 95 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 95 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 74 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 103 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 103 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  voice s9: 93.5s
+  aligning captions (whisper)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 92% of script words matched the audio
+  rate limited (https://commons.wikimedia.org/w/api.php...), waiting 32s
+  openverse failed: 401 Client Error: Unauthorized for url: https://api.openverse.org/v1/images/?q=Andrew+Scott&license=by%2Cby-sa%2Ccc0%2Cpdm&page_size=40&mature=false
+  real photos of Andrew Scott: 15, real clips: 0
+  visuals s0: 20 beats
+  visuals s1: 22 beats
+  visuals s2: 21 beats
+  visuals s3: 20 beats
+  visuals s4: 16 beats
+  visuals s5: 21 beats
+  visuals s6: 18 beats
+  visuals s7: 21 beats
+  visuals s8: 19 beats
+  visuals s9: 18 beats
+[0;93m2026-12-17 21:28:04.465007412 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]  5%|██                                    | 9.75M/179M [00:00<00:01, 97.5MB/s] 12%|████▋                                  | 21.6M/179M [00:00<00:01, 110MB/s] 19%|███████▎                               | 33.7M/179M [00:00<00:01, 115MB/s] 26%|█████████▉                             | 45.8M/179M [00:00<00:01, 117MB/s] 32%|████████████▌                          | 57.7M/179M [00:00<00:01, 118MB/s] 39%|███████████████▏                       | 69.7M/179M [00:00<00:00, 119MB/s] 46%|█████████████████▊                     | 81.7M/179M [00:00<00:00, 119MB/s] 52%|████████████████████▍                  | 93.7M/179M [00:00<00:00, 119MB/s] 59%|███████████████████████▋                | 106M/179M [00:00<00:00, 120MB/s] 66%|██████████████████████████▍             | 118M/179M [00:01<00:00, 120MB/s] 73%|█████████████████████████████           | 130M/179M [00:01<00:00, 120MB/s] 79%|███████████████████████████████▊        | 142M/179M [00:01<00:00, 120MB/s] 86%|██████████████████████████████████▍     | 154M/179M [00:01<00:00, 120MB/s] 93%|█████████████████████████████████████   | 166M/179M [00:01<00:00, 120MB/s]100%|███████████████████████████████████████▊| 178M/179M [00:01<00:00, 120MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.07TB/s]
+  [gemini] gemini-3.8-flash ok (719 chars)
+  short 223-255s hook=39 Why Andrew Scott Dropped Out of College
+  short 539-569s hook=39 How Andrew Scott Rebuilt Moriarty
+  short 656-696s hook=37 Andrew Scott Critiques His Own Role
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-lite-tts: suspicious pace 21 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 21 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 21 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 17 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 17 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 19 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 19 wpm
+  short0: 41.2s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.1-flash-tts-preview: suspicious pace 102 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 18 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 18 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 18 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  short hook tts fallback: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  short1: 36.6s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 18 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 17 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  short hook tts fallback: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  short2: 45.6s
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b24593c3ddee1b550a8b586
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b245a79e814963c517779fe
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b245bafb570cfb8db30d2df
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b245ce5ab411ce1cee741ec
+DONE Andrew Scott Life Story: Leaving College at 19 None
+result: success | Thu Dec 17 22:11:48 UTC 2026
