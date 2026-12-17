@@ -1,2 +1,14 @@
-Backup trend run: today's research already exists, nothing to do.
-result: success | Wed Dec 16 21:24:40 UTC 2026
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] gemini-3.8-flash ok (5277 chars)
+  trends: 15 candidates from Gemini
+  rate limited (https://en.wikipedia.org/w/api.php...), waiting 36s
+  rate limited (https://news.google.com/rss/search?q=%22Jensen%20Huang%22+wh...), waiting 10s
+  [gemini] gemini-3.8-flash ok (4800 chars)
+  skip Bevon Jacobs: Headlines do not explain the trend
+  skip Mark Labbett: Medical emergency and accidental fall
+  skip Bucky Irving: Team absence following erratic posts and abrupt retirement hints
+  skip Jeff Bezos: Headlines do not explain the trend
+  skip Jensen Huang: Involves personal scandal and political/congressional inquiries
+  trends report: trends-2026-12-17.md
+  queued: ['Andrew Scott', 'Florence Pugh']
+result: success | Thu Dec 17 16:53:58 UTC 2026
