@@ -1,18 +1,2 @@
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (5925 chars)
-  trends: 15 candidates from Gemini
-  rate limited (https://news.google.com/rss/search?q=%22Sonny%20Baker%22+whe...), waiting 10s
-  skip Chris Evans (actor): only 1 outlet(s) in the last 7 days
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 37s
-  [gemini] gemini-3.8-flash ok (3437 chars)
-  skip Florence Pugh: headlines cover routine promotional interviews without a singular driving news event
-  skip Joe Root: headlines focus on the death of his grandfather and Root himself did not die
-  skip Bucky Irving: abrupt absence from team and erratic social media posts do not fit qualifying angles
-  skip Timothée Chalamet: headlines cover general press tour appearances and movie development talks without a clear trending event
-  skip Joy Behar: stepping back from daily hosting duties due to injury does not fit qualifying angles
-  skip Jaclyn Smith: headlines do not explain why the person is trending
-  skip Lacey Turner: withdrawal from a dance competition due to an injury does not fit qualifying angles
-  skip Dave Ramsey: headlines represent routine financial advice rather than a trending event
-  trends report: trends-2026-12-18.md
-  queued: ['Sonny Baker', 'Quinn Ewers']
-result: success | Fri Dec 18 16:30:20 UTC 2026
+Backup trend run: today's research already exists, nothing to do.
+result: success | Fri Dec 18 17:54:55 UTC 2026
