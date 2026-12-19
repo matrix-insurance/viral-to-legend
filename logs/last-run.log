@@ -1,11 +1,2 @@
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (5798 chars)
-  trends: 15 candidates from Gemini
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 14s
-  [gemini] gemini-3.8-flash ok (4622 chars)
-  skip Lewis Hamilton: Trending topic revolves around politics and political opinions
-  skip Bryce Cotton: Trending due to team fallout, dispute, and scandal surrounding coach sacking
-  skip Timothée Chalamet: The headline trend concerns political controversy and government censorship
-  trends report: trends-2026-12-19.md
-  queued: ['Bucky Irving', 'Denis Villeneuve']
-result: success | Sat Dec 19 15:39:04 UTC 2026
+Backup trend run: today's research already exists, nothing to do.
+result: success | Sat Dec 19 17:17:37 UTC 2026
