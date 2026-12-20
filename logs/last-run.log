@@ -1,2 +1,25 @@
-Backup documentary run: today's documentary was already made, nothing to do.
-result: success | Sat Dec 19 21:43:59 UTC 2026
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] gemini-3.8-flash ok (4689 chars)
+  trends: 15 candidates from Gemini
+  rate limited (https://en.wikipedia.org/w/api.php...), waiting 23s
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.6-flash ok (3820 chars)
+  skip Ranulph Fiennes: News involves legal proceedings and court trial over power of attorney.
+  trends report: trends-2026-12-20.md
+  queued: ['Sylvester Stallone', 'Denzel Ward']
+result: success | Sun Dec 20 15:54:41 UTC 2026
