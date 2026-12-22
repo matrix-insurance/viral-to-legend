@@ -1,2 +1,421 @@
-Backup trend run: today's research already exists, nothing to do.
-result: success | Tue Dec 22 19:49:42 UTC 2026
+Researching: Frankie Valli
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.
+  Google Search grounding not available on this key. Using Wikipedia + news only.
+  [gemini] gemini-3.8-flash ok (11128 chars)
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] fallback: gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.6-flash ok (1160 chars)
+  hook  59 [The Reveal] I am going to show you how a Newark barber named Francesco Castelluccio transformed into music icon Frankie Valli before hitting number one.
+  hook  54 [The Direct Address] If you love music history, you need to know how actor Joe Pesci introduced Frankie Valli to his ultimate songwriting partner back in 1959.
+  hook  51 [Unclassified] Frankie Valli was once rejected by a New Jersey bowling alley before turning its exact name into a legendary musical empire you know today.
+Writing script
+  [gemini] gemini-3.8-flash ok (28284 chars)
+Review pass 1 (words=2310)
+  [gemini] gemini-3.8-flash ok (35509 chars)
+  [gemini] gemini-3.8-flash ok (1353 chars)
+  title  90 Frankie Valli Biography: 1960 Rise of 4 Seasons  issues=['mobile', 'thumb-length']
+  title  90 Frankie Valli Biography: Meeting Bob Gaudio in 1959  issues=['mobile', 'thumb-length']
+  title  90 Frankie Valli Biography: 7 Decades of Hits and Hardship  issues=['mobile', 'thumb-length']
+Final words: 2758 sections: 11
+   gemini-3.8-flash-tts: suspicious pace 96 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 92 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 92 wpm
+   gemini-3.8-flash-tts: suspicious pace 91 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 91 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 91 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 94 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 94 wpm
+   gemini-3.8-flash-tts: suspicious pace 94 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 92 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 92 wpm
+   gemini-3.8-flash-tts: suspicious pace 90 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 100 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 100 wpm
+   gemini-3.8-flash-tts: suspicious pace 78 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 89 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 89 wpm
+   gemini-3.8-flash-tts: suspicious pace 92 wpm
+  voice s0: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s0: 95.6s
+   gemini-3.8-flash-tts: suspicious pace 104 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 106 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 106 wpm
+   gemini-3.8-flash-tts: suspicious pace 99 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 104 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 104 wpm
+   gemini-3.8-flash-tts: suspicious pace 110 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 100 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 100 wpm
+   gemini-3.8-flash-tts: suspicious pace 106 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 104 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 104 wpm
+   gemini-3.8-flash-tts: suspicious pace 110 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 103 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 103 wpm
+   gemini-3.8-flash-tts: suspicious pace 97 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 106 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 106 wpm
+   gemini-3.8-flash-tts: suspicious pace 105 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 109 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 109 wpm
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: suspicious pace 109 wpm
+  edge retry 0 The service closed the connection before it finished sending the audio, so the audio is truncated (c
+  edge retry 1 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  edge retry 2 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  voice s1: 96.5s
+   gemini-3.8-flash-tts: suspicious pace 103 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  voice s2: gemini gemini-3.8-flash-tts (Charon)
+  voice s2: 136.2s
+   gemini-3.8-flash-tts: suspicious pace 102 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+   gemini-3.8-flash-tts: suspicious pace 107 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 105 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 105 wpm
+   gemini-3.8-flash-tts: suspicious pace 102 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 107 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 107 wpm
+   gemini-3.8-flash-tts: suspicious pace 103 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 102 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 102 wpm
+   gemini-3.8-flash-tts: suspicious pace 93 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 103 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 103 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 104 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 104 wpm
+  voice s3: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s3: 118.7s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-lite-tts: suspicious pace 106 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 106 wpm
+   gemini-3.8-flash-tts: suspicious pace 83 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  voice s4: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s4: 113.5s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 104 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  voice s5: 91.6s
+   gemini-3.8-flash-lite-tts: suspicious pace 107 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 107 wpm
+   gemini-3.8-flash-tts: suspicious pace 84 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-lite-tts: suspicious pace 104 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 104 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  voice s6: 125.2s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 108 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  edge retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  edge retry 1 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  edge retry 2 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  edge retry 3 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  voice s7: 97.2s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  voice s8: gemini gemini-3.8-flash-tts (Charon)
+  voice s8: 157.6s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  edge retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  edge retry 1 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  edge retry 2 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  edge retry 3 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  voice s9: 87.4s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-lite-tts: suspicious pace 106 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 106 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  edge retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  voice s10: 104.4s
+  aligning captions (whisper)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  commons search failed: 'query'
+  openverse failed: 401 Client Error: Unauthorized for url: https://api.openverse.org/v1/images/?q=Frankie+Valli&license=by%2Cby-sa%2Ccc0%2Cpdm&page_size=40&mature=false
+  real photos of Frankie Valli: 3, real clips: 0
+  visuals s0: 19 beats
+  visuals s1: 19 beats
+  visuals s2: 27 beats
+  visuals s3: 23 beats
+  visuals s4: 22 beats
+  visuals s5: 18 beats
+  visuals s6: 25 beats
+  visuals s7: 19 beats
+  visuals s8: 31 beats
+  visuals s9: 17 beats
+  visuals s10: 21 beats
+[0;93m2026-12-22 23:15:48.990545495 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.rembg/models/isnet-general-use/isnet-general-use.onnx'.
+isnet-general-use.onnx:   0%|          | 0.00/170M [00:00<?, ?B/s]isnet-general-use.onnx:  12%|█▏        | 21.0M/170M [00:00<00:00, 181MB/s]isnet-general-use.onnx:  24%|██▍       | 41.0M/170M [00:00<00:02, 66.5MB/s]isnet-general-use.onnx:  33%|███▎      | 56.0M/170M [00:00<00:01, 84.5MB/s]isnet-general-use.onnx:  40%|███▉      | 68.0M/170M [00:00<00:01, 86.7MB/s]isnet-general-use.onnx:  49%|████▉     | 84.0M/170M [00:00<00:00, 105MB/s] isnet-general-use.onnx:  60%|█████▉    | 102M/170M [00:01<00:00, 125MB/s] isnet-general-use.onnx:  77%|███████▋  | 131M/170M [00:01<00:00, 161MB/s]isnet-general-use.onnx:  90%|████████▉ | 153M/170M [00:01<00:00, 179MB/s]isnet-general-use.onnx: 100%|██████████| 170M/170M [00:01<00:00, 135MB/s]
+  [gemini] gemini-3.8-flash ok (772 chars)
+  short 402-436s hook=41 Frankie Valli's $50 Million Handshake Deal
+  short 595-634s hook=39 How Frankie Valli Sang While Going Deaf
+  short 283-328s hook=39 Frankie Valli's Brutal Fall Before Fame
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  short0: 43.9s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 24 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 22 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  short hook tts fallback: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  short1: 46.7s
+   gemini-3.8-flash-lite-tts: suspicious pace 18 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 18 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 21 wpm
+   gemini-3.1-flash-tts-preview: suspicious pace 91 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.1-flash-tts-preview: suspicious pace 96 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  short hook tts fallback: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  edge retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  short2: 52.8s
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b2b09828ea0c10254668003
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b2b0acbd42f3f1baedbaa64
+result: cancelled | Tue Dec 22 23:47:04 UTC 2026
