@@ -1,4 +1,6 @@
 id,title,status,date,youtube_url,added,angle,why
+t1222-1,Frankie Valli,pending,,,2026-12-22,tribute,"Frankie Valli, frontman of the Four Seasons, died at age 92 on December 21, 2026."
+t1222-2,John Tuggle,pending,,,2026-12-22,motivational,"The inspiring story of late Giants underdog John Tuggle is featured in the new film 'Mr. Irrelevant' as of December 21, 2026."
 t1221-1,Beau Greaves,pending,,,2026-12-21,comeback,"Beau Greaves won nine consecutive legs in an epic comeback to reach the third round of the World Darts Championship on December 20, 2026."
 t1221-2,Virat Kohli,pending,,,2026-12-21,motivational,"Virat Kohli was reportedly offered a three-year, $50 million contract by a Pakistan Super League franchise on December 19, 2026."
 t1220-1,Sylvester Stallone,scheduled,2026-12-20,6b284eae56278464140e91c8,2026-12-20,motivational,"Sylvester Stallone was celebrated by fellow stars at the Golden Eve event ahead of receiving a Golden Globes honor on December 18, 2026."
@@ -22,7 +24,7 @@ t1213-2,Dario Amodei,pending,,,2026-12-13,breakout,"Named Time's 2026 Person of 
 t1212-1,Manni L. Perez,pending,,,2026-12-12,breakout,"Manni L. Perez won Best Performance at The Game Awards on December 11, 2026"
 t1212-2,Tyson Fury,pending,,,2026-12-12,comeback,"Anthony Joshua defeated Tyson Fury by decision on December 11, 2026"
 t1211-1,Alan Jackson,scheduled,2026-12-11,6b1bb8204574e5504052b81b,2026-12-11,tribute,"On December 8, 2026, Alan Jackson's final concert television special 'The Last Show' aired."
-t1211-2,Don McLean,pending,,,2026-12-11,tribute,"On December 10, 2026, Don McLean, the singer-songwriter famed for 'American Pie,' died at age 81."
+t1211-2,Don McLean,stale,,,2026-12-11,tribute,"On December 10, 2026, Don McLean, the singer-songwriter famed for 'American Pie,' died at age 81."
 t1210-1,Frank Miller,stale,,,2026-12-10,tribute,"On December 8, 2026, legendary comic creator Frank Miller died at the age of 69."
 t1210-2,Nico Hischier,stale,,,2026-12-10,breakout,"On December 8, 2026, Nico Hischier recorded a career-best 5 points as the Devils routed the Rangers 9-2 for their 8th straight win."
 t1208-1,Tommy DeVito (American football),scheduled,2026-12-09,6b18b7df5153b546420c9785,2026-12-08,breakout,"Tommy DeVito helped lead the Patriots in a huge win over the Bills on December 7, 2026."
