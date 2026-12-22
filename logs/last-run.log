@@ -1,21 +1,2 @@
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash: network/timeout ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-  [gemini] gemini-3.8-flash: network/timeout ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] gemini-3.7-flash ok (4598 chars)
-  trends: 13 candidates from Gemini
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 27s
-  rate limited (https://news.google.com/rss/search?q=%22Naman%20Dhir%22+when...), waiting 10s
-  [gemini] gemini-3.8-flash ok (3751 chars)
-  skip Palmer Luckey: news relates to international politics and defense finance
-  skip Naman Dhir: headlines do not sufficiently explain why the person is trending
-  trends report: trends-2026-12-22.md
-  queued: ['Frankie Valli', 'John Tuggle']
-result: success | Tue Dec 22 17:59:22 UTC 2026
+Backup trend run: today's research already exists, nothing to do.
+result: success | Tue Dec 22 19:49:42 UTC 2026
