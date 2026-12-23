@@ -1,22 +1,2 @@
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (5407 chars)
-  trends: 15 candidates from Gemini
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 46s
-  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  [gemini] gemini-3.7-flash ok (4668 chars)
-  skip Cristiano Ronaldo: Headlines include allegations and scandal regarding the mistreatment of a security guard.
-  skip Michelle Yeoh: Headlines do not explain a clear breaking trend or single trending event.
-  skip Tommy DeVito (American football): trend reason not found in headlines
-  skip Keira Knightley: Headlines do not explain a clear breaking trend.
-  skip Michael Jordan: Headlines do not explain a cohesive trend for the individual, spanning auction items and family news.
-  skip Timothée Chalamet: The trend involves political reactions and praise from political figures.
-  trends report: trends-2026-12-23.md
-  queued: ['Lance Henriksen', 'Bobby Shantz']
-result: success | Wed Dec 23 17:36:17 UTC 2026
+Backup trend run: today's research already exists, nothing to do.
+result: success | Wed Dec 23 19:19:18 UTC 2026
