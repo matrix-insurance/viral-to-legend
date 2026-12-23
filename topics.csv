@@ -1,4 +1,6 @@
 id,title,status,date,youtube_url,added,angle,why
+t1223-1,Lance Henriksen,pending,,,2026-12-23,tribute,"Lance Henriksen, veteran actor known for his roles in 'Aliens' and 'Millennium,' died at age 86 on December 21, 2026."
+t1223-2,Bobby Shantz,pending,,,2026-12-23,tribute,"Former AL MVP and the last living Philadelphia Athletics player Bobby Shantz died at age 101 on December 23, 2026."
 t1222-1,Frankie Valli,scheduled,2026-12-22,6b2b09828ea0c10254668003,2026-12-22,tribute,"Frankie Valli, frontman of the Four Seasons, died at age 92 on December 21, 2026."
 t1222-2,John Tuggle,pending,,,2026-12-22,motivational,"The inspiring story of late Giants underdog John Tuggle is featured in the new film 'Mr. Irrelevant' as of December 21, 2026."
 t1221-1,Beau Greaves,pending,,,2026-12-21,comeback,"Beau Greaves won nine consecutive legs in an epic comeback to reach the third round of the World Darts Championship on December 20, 2026."
@@ -21,8 +23,8 @@ t1214-1,Martin Bakole,scheduled,2026-12-14,6b1f8c3f47d2cb17b61604b7,2026-12-14,c
 t1214-2,Anthony Joshua,pending,,,2026-12-14,comeback,"Anthony Joshua defeated Tyson Fury on majority decision to become a three-time heavyweight champion on December 12, 2026."
 t1213-1,Geoff Keighley,scheduled,2026-12-13,6b1e4438649e88032379314a,2026-12-13,motivational,"Hosted the star-studded 2026 Game Awards on December 11, 2026."
 t1213-2,Dario Amodei,pending,,,2026-12-13,breakout,"Named Time's 2026 Person of the Year on December 10, 2026."
-t1212-1,Manni L. Perez,pending,,,2026-12-12,breakout,"Manni L. Perez won Best Performance at The Game Awards on December 11, 2026"
-t1212-2,Tyson Fury,pending,,,2026-12-12,comeback,"Anthony Joshua defeated Tyson Fury by decision on December 11, 2026"
+t1212-1,Manni L. Perez,stale,,,2026-12-12,breakout,"Manni L. Perez won Best Performance at The Game Awards on December 11, 2026"
+t1212-2,Tyson Fury,stale,,,2026-12-12,comeback,"Anthony Joshua defeated Tyson Fury by decision on December 11, 2026"
 t1211-1,Alan Jackson,scheduled,2026-12-11,6b1bb8204574e5504052b81b,2026-12-11,tribute,"On December 8, 2026, Alan Jackson's final concert television special 'The Last Show' aired."
 t1211-2,Don McLean,stale,,,2026-12-11,tribute,"On December 10, 2026, Don McLean, the singer-songwriter famed for 'American Pie,' died at age 81."
 t1210-1,Frank Miller,stale,,,2026-12-10,tribute,"On December 8, 2026, legendary comic creator Frank Miller died at the age of 69."
