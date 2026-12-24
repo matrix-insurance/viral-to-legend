@@ -1,2 +1,16 @@
-Backup trend run: today's research already exists, nothing to do.
-result: success | Wed Dec 23 19:19:18 UTC 2026
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] gemini-3.8-flash ok (5288 chars)
+  trends: 15 candidates from Gemini
+  wiki search failed: 'query'
+  rate limited (https://en.wikipedia.org/w/api.php...), waiting 45s
+  wiki search failed: 'query'
+  [gemini] gemini-3.8-flash ok (3825 chars)
+  skip Chris Jericho: Headlines do not explain a significant trend and do not fit required categories.
+  skip Kamindu Mendis: Headlines do not explain why Mendis is trending and center on an opponent's disciplinary fine.
+  skip Kieran Culkin: Headlines do not explain a clear trend.
+  skip Mason McTavish: Headlines do not explain a clear trend.
+  skip Alan Shearer: Headlines do not explain why Alan Shearer is trending directly.
+  skip Richard Portnow: Death by suicide.
+  trends report: trends-2026-12-24.md
+  queued: ['Clint Eastwood', 'Jerome Barkum']
+result: success | Thu Dec 24 17:29:05 UTC 2026
