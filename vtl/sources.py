@@ -323,3 +323,17 @@ def commons_videos(name, n=6):
     except Exception as e:
         print("  commons videos failed:", e)
     return out
+
+
+def news_topics(topics=("ENTERTAINMENT", "SPORTS", "TECHNOLOGY", "BUSINESS"), per=25):
+    """Today's top headlines per Google News section (what is happening now; less death-heavy than Wikipedia)."""
+    out = []
+    for t in topics:
+        try:
+            root = ET.fromstring(_get(f"https://news.google.com/rss/headlines/section/topic/{t}?hl=en-US&gl=US&ceid=US:en",
+                                      headers={"User-Agent": "Mozilla/5.0"}).content)
+            for it in list(root.iter("item"))[:per]:
+                out.append({"section": t.lower(), "title": html.unescape(it.findtext("title", ""))})
+        except Exception as e:
+            print("  news section failed", t, e)
+    return out

@@ -12,7 +12,7 @@ from .script import _json, generate
 
 GEOS = ("US", "GB", "CA", "AU")
 NEW_PER_DAY = 2          # new people added to the queue per day
-STALE_DAYS = 10          # pending topics older than this are dropped (we only cover what is trending now)
+STALE_DAYS = 5          # pending topics older than this are dropped (we only cover what is trending now)
 
 PICK_PROMPT = """You are the trend researcher for "Viral to Legend", an English YouTube channel that makes cinematic,
 motivational biography documentaries ONLY about people who are trending right now (worldwide audience: USA, UK,
@@ -25,17 +25,25 @@ Most-read Wikipedia articles (last 2 days, views):
 Google Trends "trending now" (country: query [traffic] -> headlines):
 {trends}
 
+Top news headlines right now (section: headline):
+{news}
+
 Pick up to 15 PEOPLE (not teams, films, events or companies) who appear in these signals.
 Any category: footballers, cricketers, other athletes, TikTokers, YouTubers, Instagram influencers, streamers,
 actors, singers, entrepreneurs, other viral personalities.
-EXCLUDE: active politicians and election candidates; anyone whose news is a crime, trial, arrest, abuse or violent
-death (suspects or victims); people only known for a scandal; fictional characters.
-A respectful tribute to someone who died of natural causes is allowed (mark angle "tribute").
+ONLY people who are ACTIVE NOW and whose best years are now or ahead: athletes playing today, creators,
+streamers and influencers posting today, actors/singers/entrepreneurs with a hit, record, launch, award, transfer,
+viral moment or big release in the last few days. Young and rising beats old and famous.
+EXCLUDE: deaths, obituaries, tributes, memorials and death anniversaries (we never make these); retired people or
+anyone whose fame is mainly from before 2010 unless they have a brand-new project that is the news; active
+politicians and election candidates; anyone whose news is a crime, trial, arrest, abuse or scandal; fictional
+characters.
 For each person say why they trend, using ONLY what the signals show (if unclear, say "unclear").
 Return ONLY JSON:
 {{"people": [{{"name": "full name as on Wikipedia", "category": "...", "why": "one line from the signals",
   "event": "the recent event in a few words", "story_arc": 1-10 (how strong is the struggle-to-success life story),
-  "angle": "motivational|tribute|comeback|breakout", "minor": true/false (under 18?),
+  "angle": "motivational|comeback|breakout", "minor": true/false (under 18?),
+  "born": year or null, "active_now": true/false,
   "title_idea": "documentary title under 70 chars"}}]}}"""
 
 
@@ -72,15 +80,17 @@ def collect_signals():
         trends += sources.google_trends(g)
     trend_lines = "\n".join(f"- {t['geo']}: {t['query']} [{t['traffic']}] -> {' | '.join(t['news'])}"
                             for t in trends[:160])
-    return best, trends, wiki_lines, trend_lines
+    news_lines = "\n".join(f"- {n['section']}: {n['title']}" for n in sources.news_topics())
+    return best, trends, wiki_lines, trend_lines, news_lines
 
 
 def run():
     today = date.today()
-    best, trends, wiki_lines, trend_lines = collect_signals()
+    best, trends, wiki_lines, trend_lines, news_lines = collect_signals()
     if not best and not trends:
         raise SystemExit("No trend signals could be loaded today.")
-    prompt = PICK_PROMPT.format(today=today, wiki=wiki_lines or "(none)", trends=trend_lines or "(none)")
+    prompt = PICK_PROMPT.format(today=today, wiki=wiki_lines or "(none)", trends=trend_lines or "(none)",
+                                news=news_lines or "(none)")
     raw, _ = generate(prompt, json_mode=True, temperature=0.3)
     people = _json(raw).get("people", [])
     print(f"  trends: {len(people)} candidates from Gemini")
@@ -123,11 +133,11 @@ def run():
 WHY_PROMPT = """For each person below you get their news headlines from the last 7 days.
 Say WHY they are trending, using ONLY these headlines. Return ONLY JSON:
 {{"people": [{{"name": "...", "why": "one factual line from the headlines, with the date",
-  "event": "few words", "angle": "motivational|tribute|comeback|breakout",
-  "skip": true/false, "skip_reason": "..."}}]}}
-angle "tribute" ONLY if a headline clearly says the person died.
-skip = true if the headlines do not explain the trend, or the news is a crime, arrest, trial, abuse, scandal,
-politics, or a death by violence/accident/suicide.
+  "event": "few words", "angle": "motivational|comeback|breakout", "born": year or null,
+  "active_now": true/false, "skip": true/false, "skip_reason": "..."}}]}}
+skip = true if: the headlines do not explain the trend; the person died or the news is a tribute, obituary,
+memorial or death anniversary; the person is retired or not active now; their fame is mainly from before 2010 and
+the news is not a brand-new project of theirs; or the news is a crime, arrest, trial, abuse, scandal or politics.
 
 {people}"""
 
@@ -147,10 +157,18 @@ def _explain(scored):
     out = []
     for p in scored:
         x = info.get(p["name"].lower())
+        if x and (x.get("active_now") is False or re.search(r"\b(died|death|dies|obituary|tribute|passed away|"
+                                                             r"funeral|memorial|anniversary of)\b", x.get("why", ""), re.I)):
+            x["skip"], x["skip_reason"] = True, "not active now / death or tribute news"
         if not x or x.get("skip") or "unclear" in x.get("why", "").lower():
             print(f"  skip {p['name']}: {(x or {}).get('skip_reason', 'trend reason not found in headlines')}")
             continue
-        p.update(why=x["why"], event=x.get("event", p.get("event", "")), angle=x.get("angle", p.get("angle")))
+        p.update(why=x["why"], event=x.get("event", p.get("event", "")), angle=x.get("angle", p.get("angle")),
+                 born=x.get("born") or p.get("born"))
+        try:  # younger and rising first: -1 point per year over 35, up to -25
+            p["score"] = p["score"] - min(25, max(0, date.today().year - int(p["born"]) - 35))
+        except (TypeError, ValueError):
+            pass
         out.append(p)
     return out
 
