@@ -1,14 +1,2 @@
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (5860 chars)
-  trends: 15 candidates from Gemini
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 45s
-  rate limited (https://news.google.com/rss/search?q=%22George%20Michael%22+...), waiting 10s
-  [gemini] gemini-3.8-flash ok (4754 chars)
-  skip James Maddison: headlines focus on routine match play and referee controversy
-  skip Mitchell Marsh: headlines focus on sports contract dispute and backlash
-  skip Zach Ertz: headlines center on missing a record milestone and coaching controversy
-  skip Ben Brereton Díaz: headlines describe routine regular-season match play
-  skip James Stewart: headlines do not explain a distinct trend beyond routine seasonal retrospectives and unrelated namesake obituaries
-  trends report: trends-2026-12-26.md
-  queued: ['George Michael', 'Macaulay Culkin']
-result: success | Sat Dec 26 16:42:30 UTC 2026
+Backup trend run: today's research already exists, nothing to do.
+result: success | Sat Dec 26 17:51:45 UTC 2026
