@@ -1,4 +1,6 @@
 id,title,status,date,youtube_url,added,angle,why
+t1226-1,George Michael,pending,,,2026-12-26,tribute,"George Michael was remembered across the globe 10 years on from the pop icon's death on December 25, 2026."
+t1226-2,Macaulay Culkin,pending,,,2026-12-26,comeback,"Macaulay Culkin is returning as an adult Kevin McCallister in a new Disney 'Home Alone' sequel announced around December 21, 2026."
 t1225-1,Cédric Doumbé,pending,,,2026-12-25,breakout,"Cédric Doumbé knocked out Jake Paul in the sixth round of their Christmas Eve boxing match on December 24, 2026."
 t1225-2,Richard Curtis,pending,,,2026-12-25,comeback,"Richard Curtis returned on Christmas Day with a new animal-themed rom-com project on December 25, 2026."
 t1224-1,Clint Eastwood,scheduled,2026-12-24,6b2da5b219858c9d676a2a69,2026-12-24,tribute,"Oscar-winning director and actor Clint Eastwood died at the age of 96 on December 23, 2026."
@@ -21,8 +23,8 @@ t1216-1,Jeff Bezos,pending,,,2026-12-16,motivational,"On December 10, 2026, Jeff
 t1216-2,Deen Castronovo,pending,,,2026-12-16,tribute,"On December 13, 2026, longtime Journey drummer Deen Castronovo died at the age of 62."
 t1216-1,Robert Downey Jr.,scheduled,2026-12-16,6b224f5472ec759f71acd658,2026-12-16,motivational,"Robert Downey Jr. received a star on the Hollywood Walk of Fame on December 15, 2026."
 t1216-2,Eamonn Holmes,pending,,,2026-12-16,tribute,"Eamonn Holmes, prolific daytime TV host, died at age 67 on December 10, 2026."
-t1215-1,Lee Majors,pending,,,2026-12-15,tribute,"Lee Majors, star of The Six Million Dollar Man and The Fall Guy, died at age 87 on December 13, 2026."
-t1215-2,Dick Van Dyke,pending,,,2026-12-15,motivational,"Dick Van Dyke celebrated his 101st birthday on December 13, 2026."
+t1215-1,Lee Majors,stale,,,2026-12-15,tribute,"Lee Majors, star of The Six Million Dollar Man and The Fall Guy, died at age 87 on December 13, 2026."
+t1215-2,Dick Van Dyke,stale,,,2026-12-15,motivational,"Dick Van Dyke celebrated his 101st birthday on December 13, 2026."
 t1214-1,Martin Bakole,scheduled,2026-12-14,6b1f8c3f47d2cb17b61604b7,2026-12-14,comeback,"Martin Bakole fought Deontay Wilder in a heavyweight showdown on December 12, 2026."
 t1214-2,Anthony Joshua,stale,,,2026-12-14,comeback,"Anthony Joshua defeated Tyson Fury on majority decision to become a three-time heavyweight champion on December 12, 2026."
 t1213-1,Geoff Keighley,scheduled,2026-12-13,6b1e4438649e88032379314a,2026-12-13,motivational,"Hosted the star-studded 2026 Game Awards on December 11, 2026."
