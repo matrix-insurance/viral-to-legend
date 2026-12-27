@@ -1,2 +1,220 @@
-Backup trend run: today's research already exists, nothing to do.
-result: success | Sun Dec 27 18:15:13 UTC 2026
+Researching: Dominic McLaughlin
+  news rss failed "Dominic McLaughlin" 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Dominic%20McLaughlin%22+when:30d&hl=en-US&gl=US&ceid=US:en
+  news rss failed "Dominic McLaughlin" 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Dominic%20McLaughlin%22+when:30d&hl=en-US&gl=US&ceid=US:en
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.
+  Google Search grounding not available on this key. Using Wikipedia + news only.
+  [gemini] gemini-3.8-flash: network/timeout HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=480)
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] gemini-3.7-flash ok (5025 chars)
+  [gemini] gemini-3.8-flash ok (1165 chars)
+  hook  64 [The Question] How did Dominic McLaughlin beat 40,000 actors to become Harry Potter when you have never seen his name on screen before?
+  hook  60 [The Question] If you watched HBO this Christmas, you saw Dominic McLaughlin lead 2.7 million viewers, but how did an unknown auditionee land it?
+  hook  56 [The Statistic] In the next eight minutes, you will discover how Dominic McLaughlin went from 40,000 audition hopefuls to HBO's 170-million-dollar Harry Potter.
+Writing script
+  [gemini] gemini-3.8-flash ok (29454 chars)
+Review pass 1 (words=1997)
+  [gemini] gemini-3.8-flash ok (31630 chars)
+  [gemini] gemini-3.8-flash ok (1546 chars)
+  title  92 How Dominic McLaughlin Won the Harry Potter Role with 1 Poem  issues=['mobile', 'thumb-length']
+  title  92 Dominic McLaughlin: From Glasgow to HBO's 2026 Harry Potter  issues=['mobile', 'thumb-length']
+  title  92 How Dominic McLaughlin Won HBO's Harry Potter Lead in 2025  issues=['mobile', 'thumb-length']
+Final words: 2341 sections: 10
+   gemini-3.8-flash-tts: suspicious pace 100 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+   gemini-3.8-flash-tts: suspicious pace 99 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+   gemini-3.8-flash-tts: suspicious pace 88 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+   gemini-3.8-flash-tts: suspicious pace 74 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 89 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 89 wpm
+   gemini-3.8-flash-tts: suspicious pace 105 wpm
+  voice s0: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s0: 108.2s
+   gemini-3.8-flash-tts: suspicious pace 78 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+   gemini-3.8-flash-tts: suspicious pace 102 wpm
+  voice s1: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s1: 118.7s
+   gemini-3.8-flash-tts: suspicious pace 107 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+   gemini-3.8-flash-tts: suspicious pace 100 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 100 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 100 wpm
+   gemini-3.8-flash-tts: suspicious pace 80 wpm
+  voice s2: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s2: 112.7s
+   gemini-3.8-flash-tts: suspicious pace 94 wpm
+  voice s3: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s3: 108.9s
+   gemini-3.8-flash-tts: suspicious pace 68 wpm
+  voice s4: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s4: 103.7s
+   gemini-3.8-flash-tts: suspicious pace 107 wpm
+  voice s5: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s5: 128.0s
+   gemini-3.8-flash-tts: suspicious pace 100 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 98 wpm
+   gemini-3.8-flash-tts: suspicious pace 81 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 99 wpm
+  voice s6: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s6: 111.8s
+   gemini-3.8-flash-tts: suspicious pace 100 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 107 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 107 wpm
+   gemini-3.8-flash-tts: suspicious pace 98 wpm
+  voice s7: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s7: 101.3s
+  voice s8: gemini gemini-3.8-flash-lite-tts (Charon)
+  voice s8: 111.5s
+   gemini-3.8-flash-lite-tts: suspicious pace 94 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 94 wpm
+   gemini-3.8-flash-tts: suspicious pace 94 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 93 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 93 wpm
+   gemini-3.8-flash-tts: suspicious pace 91 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 94 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 94 wpm
+   gemini-3.8-flash-tts: suspicious pace 92 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 101 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 95 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 95 wpm
+   gemini-3.8-flash-tts: suspicious pace 75 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 90 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 90 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 93 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 93 wpm
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: suspicious pace 93 wpm
+  voice s9: 91.0s
+  aligning captions (whisper)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 99% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 93% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  captions aligned: 98% of script words matched the audio
+  commons search failed: 'query'
+  openverse failed: 401 Client Error: Unauthorized for url: https://api.openverse.org/v1/images/?q=Dominic+McLaughlin&license=by%2Cby-sa%2Ccc0%2Cpdm&page_size=40&mature=false
+  real photos of Dominic McLaughlin: 0, real clips: 0
+  visuals s0: 21 beats
+  visuals s1: 23 beats
+  visuals s2: 22 beats
+  visuals s3: 21 beats
+  visuals s4: 20 beats
+  visuals s5: 25 beats
+  visuals s6: 22 beats
+  visuals s7: 20 beats
+  visuals s8: 22 beats
+  visuals s9: 18 beats
+  [gemini] gemini-3.8-flash ok (733 chars)
+  short 236-281s hook=37 How an Unknown Kid Stole the Show
+  short 711-742s hook=38 The $170M Gamble on an Untested Actor
+  short 462-507s hook=42 The Secret Code Name Behind Harry Potter
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 21 wpm
+  short0: 52.9s
+   gemini-3.8-flash-tts: suspicious pace 24 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 22 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 22 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 24 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 24 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 21 wpm
+   gemini-3.1-flash-tts-preview: suspicious pace 100 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 18 wpm
+   gemini-3.1-flash-tts-preview: suspicious pace 108 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 20 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 20 wpm
+   gemini-3.8-flash-tts: suspicious pace 19 wpm
+  short1: 40.9s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 21 wpm
+   gemini-3.1-flash-tts-preview: suspicious pace 103 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 21 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 21 wpm
+   gemini-3.8-flash-tts: suspicious pace 22 wpm
+   gemini-3.8-flash-lite-tts: suspicious pace 20 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 20 wpm
+   gemini-3.1-flash-tts-preview: suspicious pace 108 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-lite-tts: suspicious pace 18 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 18 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  short hook tts fallback: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  edge retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  edge retry 1 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  edge retry 2 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  edge retry 3 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  short2: 52.6s
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b318472dcff51eb4d6ad4da
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b3185b7132de2357c5ea308
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b3186f382c8ebede9522440
+  zernio account: youtube | Viral To Legend | id=6b10850098437cfdc75460be
+Uploading media to Zernio
+Zernio post: 6b31882d132de2357c5ea831
+DONE How Dominic McLaughlin Won the Harry Potter Role with 1 Poem None
+result: success | Sun Dec 27 21:56:05 UTC 2026
