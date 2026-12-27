@@ -1,2 +1,480 @@
-Backup trend run: today's research already exists, nothing to do.
-result: success | Sat Dec 26 17:51:45 UTC 2026
+Researching: Macaulay Culkin
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.
+  [gemini] quota hit, switching to key #2
+  [gemini] quota hit, switching to key #1
+  [gemini] fallback: gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.
+  Google Search grounding not available on this key. Using Wikipedia + news only.
+  [gemini] fallback: gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  [gemini] quota hit, switching to key #2
+  [gemini] gemini-3.7-flash ok (8743 chars)
+  [gemini] gemini-3.8-flash ok (1035 chars)
+  hook  55 [The Question] Why did Macaulay Culkin walk away after earning 4.5 million dollars for Home Alone 2 when you thought he had everything?
+  hook  54 [The Impossible Claim] VH1 ranked Macaulay Culkin the second-greatest child star ever, but you never knew the dark price behind his 1990 breakout.
+  hook  52 [The Statistic] If you love Home Alone, you probably never knew Macaulay Culkin earned only $110,000 for that legendary role.
+Writing script
+  [gemini] gemini-3.8-flash ok (32925 chars)
+Review pass 1 (words=2428)
+  [gemini] gemini-3.8-flash ok (37935 chars)
+  [gemini] gemini-3.8-flash ok (1390 chars)
+  title  92 Macaulay Culkin Story: How He Survived Kit at 14  issues=['mobile', 'thumb-length']
+  title  92 The Macaulay Culkin Story: Escaping Hollywood at 14  issues=['mobile', 'thumb-length']
+  title  92 The Macaulay Culkin Story: Surviving Abuse at Age 14  issues=['mobile', 'thumb-length']
+Final words: 2445 sections: 12
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  voice s0: 77.0s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 97 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  voice s1: 81.5s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  edge retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  voice s2: 78.7s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  voice s3: 79.8s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  voice s4: 84.3s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  edge retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  edge retry 1 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  voice s5: 81.5s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  voice s6: 78.2s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  edge retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  voice s7: 95.3s
+   gemini-3.8-flash-tts: suspicious pace 91 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-lite-tts: suspicious pace 96 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 96 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-lite-tts: suspicious pace 90 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 90 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  voice s8: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s8: 101.6s
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-tts: suspicious pace 69 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  voice s9: gemini gemini-3.1-flash-tts-preview (Charon)
+  voice s9: 91.0s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+   gemini-3.8-flash-lite-tts: suspicious pace 96 wpm
+  gemini tts retry in 15s: gemini-3.8-flash-lite-tts: suspicious pace 96 wpm
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  edge retry 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, r
+  voice s10: 75.1s
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  gemini tts retry in 65s: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+  !! falling back to edge-tts for this section: Gemini TTS failed: gemini-3.8-flash-lite-tts: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information
+  voice s11: 81.2s
+  aligning captions (whisper)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  captions aligned: 93% of script words matched the audio
+  captions aligned: 99% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 94% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 94% of script words matched the audio
+  captions aligned: 93% of script words matched the audio
+  captions aligned: 97% of script words matched the audio
+  captions aligned: 96% of script words matched the audio
+  captions aligned: 95% of script words matched the audio
+  captions aligned: 92% of script words matched the audio
+  rate limited (https://commons.wikimedia.org/w/api.php...), waiting 1s
+  openverse failed: 401 Client Error: Unauthorized for url: https://api.openverse.org/v1/images/?q=Macaulay+Culkin&license=by%2Cby-sa%2Ccc0%2Cpdm&page_size=40&mature=false
+  real photos of Macaulay Culkin: 14, real clips: 0
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/a/a2/Macaulay...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/a/a2/Macaulay...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/a/a2/Macaulay...), waiting 10s
+  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Macaulay_Culkin_1991_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/8/89/Macaulay...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/8/89/Macaulay...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/8/89/Macaulay...), waiting 10s
+  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/8/89/Macaulay_Culkin_%282075857757%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/8/87/Macaulay...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/8/87/Macaulay...), waiting 10s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/8/87/Macaulay...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/8/87/Macaulay_Culkin_1991_-_no_red_eyes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/7/7c/Me_with_...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/7/7c/Me_with_...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/7/7c/Me_with_...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Me_with_Macaulay_Culkin_%28255233471%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/1/19/Jim_and_...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/1/19/Jim_and_...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/1/19/Jim_and_...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/1/19/Jim_and_Macaulay_Culkin_%282075810467%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/1/1f/Alan_Lig...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/1/1f/Alan_Lig...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/1/1f/Alan_Lig...), waiting 60s
+  photo download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/1/1f/Alan_Light_and_Macaulay_Culkin_%282075857407%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/e/e5/Macaulay...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/e/e5/Macaulay...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/e/e5/Macaulay...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Macaulay_Culkin_singing_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/2/2a/Ken_with...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/2/2a/Ken_with...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/2/2a/Ken_with...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Ken_with_Macaulay_Culkin_%28255233472%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/2/2c/Macaulay...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/2/2c/Macaulay...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/2/2c/Macaulay...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/2/2c/Macaulay_Culkin_%282076597658%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  visuals s0: 15 beats
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/fe/Macaulay...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/fe/Macaulay...), waiting 60s
+  rate limited (https://upload.wikimedia.org/wikipedia/commons/f/fe/Macaulay...), waiting 60s
+  photo download failed: 429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: https://upload.wikimedia.org/wikipedia/commons/f/fe/Macaulay_Culkin_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  visuals s1: 16 beats
+  visuals s2: 16 beats
+  visuals s3: 16 beats
+  visuals s4: 17 beats
+  visuals s5: 16 beats
+  visuals s6: 16 beats
+  visuals s7: 19 beats
+result: cancelled | Sun Dec 27 01:17:44 UTC 2026
