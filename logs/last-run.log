@@ -1,2 +1,9 @@
-Backup documentary run: today's documentary was already made, nothing to do.
-result: success | Sun Dec 27 22:41:04 UTC 2026
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] gemini-3.8-flash ok (4307 chars)
+  trends: 10 candidates from Gemini
+  wiki search failed: 'query'
+  [gemini] gemini-3.8-flash ok (3378 chars)
+  skip Luke Humphries: Headlines cover routine match previews and background articles rather than a distinct trending event.
+  trends report: trends-2026-12-28.md
+  queued: ['Aaron Taylor-Johnson', 'Paul Skenes']
+result: success | Mon Dec 28 20:59:09 UTC 2026
