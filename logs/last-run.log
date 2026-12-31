@@ -1,2 +1,11 @@
-Backup trend run: today's research already exists, nothing to do.
-result: success | Wed Dec 30 19:55:42 UTC 2026
+Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
+  [gemini] gemini-3.8-flash ok (6047 chars)
+  trends: 13 candidates from Gemini
+  rate limited (https://en.wikipedia.org/w/api.php...), waiting 27s
+  skip Diógenes (footballer, born 2001): only 0 outlet(s) in the last 7 days
+  [gemini] gemini-3.8-flash ok (4359 chars)
+  skip Dario Amodei: The news involves congressional politics and routine financial transactions.
+  skip Alexandr Wang: The news is a scandal involving offensive comments and public apologies.
+  trends report: trends-2026-12-31.md
+  queued: ['Chizaram Ezenwata', 'Aaron Philo']
+result: success | Thu Dec 31 18:07:32 UTC 2026
