@@ -1,11 +1,2 @@
-Gemini models (in order): ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.1-pro-preview-customtools', 'gemini-3.1-pro-preview']
-  [gemini] gemini-3.8-flash ok (6732 chars)
-  trends: 15 candidates from Gemini
-  rate limited (https://en.wikipedia.org/w/api.php...), waiting 21s
-  skip Diógenes (footballer, born 2001): only 0 outlet(s) in the last 7 days
-  [gemini] gemini-3.8-flash ok (5362 chars)
-  skip Alexandr Wang: The news concerns a scandal and controversy over offensive remarks.
-  skip James Pearce Jr.: The news involves an internal team scandal and disciplinary altercation.
-  trends report: trends-2027-01-01.md
-  queued: ['Hank Brown', 'Cam Crabtree']
-result: success | Fri Jan  1 18:29:03 UTC 2027
+Backup trend run: today's research already exists, nothing to do.
+result: success | Fri Jan  1 20:30:33 UTC 2027
